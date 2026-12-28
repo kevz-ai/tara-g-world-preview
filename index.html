@@ -324,6 +324,33 @@ body[data-app=me]{background:var(--sand)}[data-sky=night] body[data-app=me]{back
 .stbt{text-align:left}@media(max-width:700px){.kdl{flex-wrap:wrap}.kdl>.f1{flex:1 1 200px}.kdl>.btn{flex:1 1 100%}}
 
 .mnv a{position:relative}.mnv .bdg{position:absolute;top:2px;left:calc(50% + 12px)}
+/* Featured Avatar Collections in Avatar Store */
+.stcol-sub{font-weight:800;font-size:14.5px;color:#5A2E00;margin-top:4px}[data-sky=night] .stcol-sub{color:rgba(255,255,255,.85)}
+.stcol-sw{margin-bottom:16px}
+.stcol-tabs{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;margin-bottom:14px;scrollbar-width:none}.stcol-tabs::-webkit-scrollbar{display:none}
+.stcol-tab{display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:0 14px 3px;border-radius:99px;background:var(--paper);color:var(--ink2);font:400 14.5px/1 var(--pop);box-shadow:inset 0 -4px 0 var(--edge);flex:none}
+.stcol-tab.on{background:var(--sea);color:#fff;box-shadow:inset 0 -4px 0 var(--sea-d)}
+.stcol-tab .bdg{position:static;background:rgba(15,43,89,.12);color:inherit;font-size:12px;padding:2px 7px;min-width:0;height:auto}
+.stcol-tab.on .bdg{background:rgba(255,255,255,.24);color:#fff}
+.stcol-sec{display:flex;flex-direction:column;gap:14px;margin-bottom:18px}.stcol-sec:last-child{margin-bottom:0}
+.stcol-hero{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;border-radius:24px;padding:18px 20px 20px;background-size:cover;background-position:center;color:#fff;border-left:8px solid var(--cc,var(--sea));box-shadow:inset 0 -6px 0 rgba(0,0,0,.28)}
+.stcol-htxt{flex:1 1 280px;min-width:0;display:flex;flex-direction:column;gap:6px}
+.stcol-htxt h2{font-size:clamp(22px,2.8vw,30px);color:#fff}
+.stcol-htxt p{font-weight:700;font-size:14px;line-height:1.4;color:rgba(255,255,255,.9)}
+.stcol-pill{display:inline-flex;align-items:center;gap:6px;align-self:flex-start;background:rgba(255,255,255,.18);backdrop-filter:blur(4px);border-radius:99px;padding:4px 11px;font:800 11.5px/1 var(--rnd);letter-spacing:.05em}
+.stcol-hact{display:flex;flex-direction:column;gap:8px;align-items:flex-end;flex:none}
+.stcol-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(204px,1fr));gap:14px;align-items:stretch}
+.stcol-card{display:flex;flex-direction:column;gap:6px;background:var(--paper);border-radius:22px;padding:9px 9px 13px;box-shadow:inset 0 -5px 0 var(--edge);transition:transform .18s var(--boing)}
+.stcol-card:hover{transform:translateY(-4px)}
+.stcol-card>b{font:400 17px/1.2 var(--pop);padding:0 4px}
+.stcol-card>small{font-weight:700;font-size:12.5px;padding:0 4px}
+.stcol-pic{position:relative;aspect-ratio:210/230;border-radius:16px;overflow:hidden;background:var(--paper2) center/cover;margin-bottom:2px}
+.stcol-pic>img{position:absolute;left:0;right:0;bottom:0;margin:auto;width:100%;height:92%;object-fit:contain}
+.stcol-pic>img.stcol-bgimg{height:100%;object-fit:cover}
+.stcol-tag{position:absolute;left:7px;top:7px}
+.stcol-left{position:absolute;right:7px;bottom:7px;background:rgba(255,255,255,.94);color:#14305C;font:800 11.5px/1 var(--rnd);border-radius:99px;padding:5px 9px 6px}
+.stcol-acts{display:flex;gap:6px;margin-top:auto;padding-top:4px}.stcol-acts .btn.s{min-width:0;padding-inline:10px}
+@media(max-width:700px){.stcol-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.stcol-hero{padding:14px 14px 16px}.stcol-hact{width:100%;align-items:stretch}.stcol-hact .btn{width:100%}.stcol-card>b{font-size:14.5px;line-height:1.2}.stcol-acts .btn.s{padding-inline:8px;font-size:13.5px}}
 
 /* ---------- hq.css ---------- */
 /* ===== Host HQ ===== */
@@ -695,12 +722,8 @@ body[data-app=kiosk],body[data-app=phone]{background:#5CC8F7!important;overflow-
 .wsv{display:none}.phst .li small,.phst .li b{display:block}
 @media(max-width:760px){.wsv{display:block;position:absolute;left:10px;top:10px}}
 .wcol>.seg{align-self:flex-start}
-.wpair-b{position:absolute;left:12px;top:12px;display:inline-flex;align-items:center;gap:6px;padding:7px 13px 9px;border-radius:99px;background:rgba(20,48,92,.82);color:#fff;font:800 13px/1 var(--rnd);box-shadow:0 6px 14px rgba(0,0,0,.22)}
-@media(max-width:760px){.wpair-b{left:auto;right:56px;top:10px;font-size:12px;padding:6px 10px 8px}}
-.wcol-ai{display:flex;align-items:center;gap:12px;background:var(--mango-t);border-radius:20px;padding:11px 14px 13px;box-shadow:inset 0 -4px 0 rgba(168,98,0,.18)}.wcol-ai b{display:block;font:400 16px/1.2 var(--pop)}.wcol-ai small{display:block;font-weight:700;color:var(--ink2);line-height:1.3}
 .wcol-hd{display:flex;flex-direction:column;gap:5px;padding:13px 16px 15px;border-radius:22px;background:var(--paper2);box-shadow:inset 0 -5px 0 var(--line),inset 5px 0 0 var(--cc,var(--ube))}.wcol-top{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
 .wcol-tag{display:inline-flex;align-items:center;gap:6px;padding:4px 11px 5px;border-radius:99px;background:var(--cc,var(--ube));color:#fff;font:800 12px/1 var(--rnd);letter-spacing:.03em}.wcol-hd h3{font:400 20px/1.2 var(--pop);margin:2px 0 0}.wcol-hd p{font-weight:700;color:var(--ink2);font-size:14px;line-height:1.35;margin:0}
-@media(max-width:760px){.wcol-ai{flex-wrap:wrap}.wcol-ai .f1{min-width:180px}}
 
 /* ---------- kudos.css ---------- */
 /* skills and kudos */
@@ -1182,6 +1205,20 @@ body[data-page=organize-plan] :is(.wn,.wf,.dock){display:none}body[data-page=org
 @media(max-width:700px){.it-stats{gap:8px}.it-stats .stat{flex-direction:column;text-align:center;gap:2px;padding:10px 6px 13px}.it-stats .stat b{font-size:17px;max-width:100%}.it-stats .stat small{font-size:12px;white-space:normal;line-height:1.25}.it-fil{margin:0;width:100%}.it-fil .inp{width:auto;flex:1 1 0}.it-bar .seg{display:flex;width:100%}.it-bar .seg button{flex:1;min-height:44px}
  .it-shelf{grid-template-columns:minmax(0,1fr)}.it-card{flex-direction:row;gap:8px;align-items:stretch}.it-pic{width:124px;flex:none;aspect-ratio:auto;margin:0;box-shadow:none}.it-pic>img{height:auto!important;max-height:80%;top:0;bottom:0}.it-pic>img.it-bgp{height:100%!important;max-height:none}.it-top{left:6px;top:6px}.it-top .pill{font-size:11.5px;padding:4px 8px}.it-days{left:6px;right:6px;bottom:6px;text-align:center;font-size:11.5px;padding:5px 4px 6px}
  .it-steps span{display:none}.it-opts{grid-template-columns:minmax(0,1fr)}.it-two{gap:8px}.it-opt{padding-block:8px 11px}}
+.itcol-box{gap:12px}
+.itcol-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px}
+.itcol-card{display:flex;align-items:center;gap:6px;background:var(--paper2);border-radius:18px;padding:7px 8px 10px 10px;border-left:6px solid var(--cc,var(--sea));box-shadow:inset 0 -4px 0 var(--line);transition:transform .15s var(--boing)}
+.itcol-card:hover{transform:translateY(-2px)}
+.itcol-card.on{background:var(--mango-t);box-shadow:inset 0 -4px 0 var(--mango-d)}
+.itcol-main{flex:1;min-width:0;display:flex;align-items:center;gap:9px;text-align:left}
+.itcol-ic{flex:none;width:40px;height:40px;border-radius:13px;background:var(--paper);display:grid;place-items:center;box-shadow:inset 0 -3px 0 var(--line)}
+.itcol-meta{min-width:0;display:flex;flex-direction:column;gap:2px}
+.itcol-meta b{font:400 15px/1.2 var(--pop);white-space:nowrap}
+.itcol-meta small{font-weight:800;font-size:12px;color:var(--ink2);white-space:nowrap}
+.it-aibar{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;background:var(--mango-t);border-radius:18px;padding:10px 13px 13px;box-shadow:inset 0 -4px 0 var(--mango-d)}
+.it-aibar>span{display:flex;align-items:center;gap:9px;min-width:0;flex:1 1 200px;flex-wrap:wrap}
+.it-aibar b{font:400 15px/1.2 var(--pop)}
+.it-aibar small{font-weight:700;font-size:12.5px}
 
 /* ---------- dock.css ---------- */
 /* ---- the console with a slot on top ---- */
@@ -2943,7 +2980,7 @@ span.rkb.shn::after{content:"";position:absolute;inset:2% 4% 6%;border-radius:50
 .avp-pinin{width:116px;letter-spacing:6px;text-align:center;font:800 17px var(--rnd)!important;padding:8px 10px!important}
 .avp-meta{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;font:700 12px var(--rnd);color:var(--ink)}
 .avp-act{display:flex;gap:8px;flex-wrap:wrap;align-items:center;justify-content:space-between;padding-top:4px}
-.avp-save{display:grid;grid-template-columns:minmax(0,1fr) 142px auto;gap:8px;align-items:center}
+.avp-save{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:center}
 [data-sky=night] .avp-stage{background:linear-gradient(180deg,#162647 0%,#1F3763 70%,#274375 100%)}
 [data-sky=night] .avp-badge{background:rgba(21,35,64,.92);color:#F1F6FF}
 @media(max-width:860px){
@@ -4010,7 +4047,7 @@ vec3 tone(vec3 c){c=max(c,0.);c=c*(1.+c*.12)/(1.+c*.30);return sqrt(c);}`;
 const VS_A=`precision highp float;attribute vec4 aP,aN,aC,aM;attribute vec2 aU;uniform mat4 uVP;uniform vec4 uB[33];uniform vec3 uT[12];uniform vec4 uTr;uniform vec4 uF[6];uniform vec4 uG[6];uniform vec4 uSh;
 varying vec3 vN,vW;varying vec4 vC;varying vec2 vU;varying vec2 vK;
 void main(){vec3 p=aP.xyz*8.,n=aN.xyz,w,q;int b=int(aM.x*255.+.5);int f=int(aM.z*255.+.5);vec2 u=aU;
- if(f>0){vec4 F=uF[f-1],G=uG[f-1];vec2 c=(u-.5)*G.yz;float cs=cos(G.x),sn=sin(G.x);c=vec2(c.x*cs-c.y*sn,c.x*sn+c.y*cs);u=F.xy+(clamp(c,-.49,.49)+.5)*vec2(.125,.0625);p.xy+=F.zw;}
+ if(f>0){vec4 F=uF[f-1],G=uG[f-1];vec2 c=(u-.5)*G.yz;float cs=cos(G.x),sn=sin(G.x);c=vec2(c.x*cs-c.y*sn,c.x*sn+c.y*cs);u=F.xy+(clamp(c,-.49,.49)+.5)*vec2(.0625,.0625);p.xy+=F.zw;}
  if(b<10||b>13){int i=b<10?b*3:(b-4)*3;vec4 h=vec4(p,1.);w=vec3(dot(uB[i],h),dot(uB[i+1],h),dot(uB[i+2],h));q=vec3(dot(uB[i].xyz,n),dot(uB[i+1].xyz,n),dot(uB[i+2].xyz,n));
   if(aN.w>.004){int j=b==2?27:24;vec3 l=vec3(dot(uB[j],h),dot(uB[j+1],h),dot(uB[j+2],h));w=mix(w,l,aN.w);}}
  else{int t=(b-10)*3;vec3 a=uT[t],c=uT[t+1],e=uT[t+2];float s=p.x,m=1.-s;vec3 o=m*m*a+2.*m*s*c+s*s*e;vec3 d=normalize(2.*m*(c-a)+2.*s*(e-c)+vec3(0.,1e-4,0.));vec3 r=normalize(cross(d,vec3(.12,.16,1.)));vec3 g=cross(r,d);float k=b==10?uTr.x:b==11?uTr.y:b==12?uTr.z:uTr.w;w=o+(r*p.y+g*p.z)*k;q=r*n.y+g*n.z+d*n.x;}
@@ -4111,14 +4148,23 @@ const EYES=['dot','round','lash','iris','narrow','sleepy','bold','small','hazel'
  MOUTHS=['smile','grin','smirk','little','flat','lips','kit','teeth'],MOUTHX=['open','wow','sad','wail','grit','tongue','shout','kiss'],BROWS=['normal','thick','arch','straight','bushy','short','soft','slit'],
  MARKS=['blush','freckles','mole','dimples','stubble','flag','stripes','lines','tear','sweat','plaster','glow'];
 const CELL={};[...EYES,...EYEX].forEach((n,i)=>CELL['e_'+n]=i);[...MOUTHS,...MOUTHX].forEach((n,i)=>CELL['m_'+n]=24+i);BROWS.forEach((n,i)=>CELL['b_'+n]=40+i);MARKS.forEach((n,i)=>CELL['k_'+n]=48+i);
-CELL.e_almond=60;CELL.e_amber=61;CELL.k_eyeblack=62;CELL.k_beauty=63;EYES.splice(4,0,'almond','amber');MARKS.push('eyeblack','beauty');
-const cellUV=n=>{const i=CELL[n]??0;return[(i%8)*.125,Math.floor(i/8)*.0625];},cellBox=(n,p=.004)=>{const[u,v]=cellUV(n);return[u+p,v+p/2,.125-2*p,.0625-p];};
+CELL.e_almond=60;CELL.e_amber=61;CELL.k_eyeblack=62;CELL.k_beauty=63;
+CELL.e_pinoy=64;CELL.e_asian=65;CELL.e_chinito=66;CELL.e_south=67;CELL.e_euro=68;CELL.e_fox=69;
+EYES.splice(1,0,'pinoy','asian','chinito','almond','amber','south','euro','fox');MARKS.push('eyeblack','beauty');
+const cellUV=n=>{const i=CELL[n]??0;return i<64?[(i%8)*.0625,Math.floor(i/8)*.0625]:[.5+((i-64)%8)*.0625,Math.floor((i-64)/8)*.0625];},cellBox=(n,p=.002)=>{const[u,v]=cellUV(n);return[u+p,v+p,.0625-2*p,.0625-2*p];};
 function drawFaceCell(x,n){/* 128 x 128, middle at 64,64. 320 px = 1 unit of the head */
  const INK='#1b1829',el=(a,b,rx,ry,c,r=0)=>{x.fillStyle=c;x.beginPath();x.ellipse(a,b,rx,ry,r,0,7);x.fill();},ln=(w,c,f)=>{x.strokeStyle=c;x.lineWidth=w;x.lineCap=x.lineJoin='round';x.beginPath();f();x.stroke();},shine=(k=1)=>{el(55,46,11*k,12*k,'#fff');el(75,84,6*k,6*k,'rgba(255,255,255,.75)');};
  const [t,k]=[n[0],n.slice(2)];
  if(t==='e'){const lash=()=>{ln(6,INK,()=>{x.moveTo(90,34);x.lineTo(106,22);x.moveTo(97,48);x.lineTo(114,41);});},iris=(c1,c2)=>{el(64,64,38,44,'#fff');el(66,66,27,33,c1);el(66,70,19,23,c2);el(66,66,14,17,INK);el(56,50,10,11,'#fff');el(76,82,5,5,'rgba(255,255,255,.8)');ln(8,INK,()=>{x.moveTo(26,52);x.quadraticCurveTo(64,4,102,50);});};
   if(k==='dot'){el(64,64,32,46,INK);shine();}if(k==='round'){el(64,64,38,40,INK);el(53,50,13,13,'#fff');el(78,80,7,7,'rgba(255,255,255,.75)');}if(k==='lash'){el(62,66,31,45,INK);el(54,48,11,12,'#fff');el(73,86,6,6,'rgba(255,255,255,.75)');lash();}
   if(k==='iris')iris('#7a4a2a','#4d2c18');if(k==='hazel')iris('#5c8a4a','#2f5a3a');
+  /* Racial & ethnic eye contours */
+  if(k==='pinoy'){x.save();x.beginPath();x.moveTo(15,66);x.quadraticCurveTo(64,16,113,60);x.quadraticCurveTo(66,108,15,66);x.fillStyle='#fff';x.fill();x.clip();el(64,65,29,33,'#3e2012');el(64,69,21,24,'#221008');el(64,65,14,16,INK);el(54,50,10.5,11,'#fff');el(75,80,5.5,5.5,'rgba(255,255,255,.84)');x.restore();ln(4.2,'rgba(82,42,24,.44)',()=>{x.moveTo(22,34);x.quadraticCurveTo(64,4,106,32);});ln(9.5,INK,()=>{x.moveTo(15,66);x.quadraticCurveTo(64,16,113,59);});ln(4.5,'rgba(27,24,41,.46)',()=>{x.moveTo(24,74);x.quadraticCurveTo(66,104,106,66);});}
+  if(k==='asian'){x.save();x.beginPath();x.moveTo(12,68);x.quadraticCurveTo(64,34,116,58);x.quadraticCurveTo(68,94,12,68);x.fillStyle='#fff';x.fill();x.clip();el(65,64,25,24,'#241614');el(65,64,14,15,INK);el(56,55,8.5,8.5,'#fff');el(74,74,4.2,4.2,'rgba(255,255,255,.8)');x.restore();ln(9,INK,()=>{x.moveTo(10,69);x.quadraticCurveTo(64,33,118,57);});ln(3,'rgba(27,24,41,.36)',()=>{x.moveTo(24,75);x.quadraticCurveTo(68,91,108,65);});}
+  if(k==='chinito'){x.save();x.beginPath();x.moveTo(12,72);x.quadraticCurveTo(64,36,116,54);x.quadraticCurveTo(70,86,12,72);x.fillStyle='#fff';x.fill();x.clip();el(65,64,24,22,'#2a1812');el(65,64,13,13,INK);el(57,57,8,7.5,'#fff');x.restore();ln(9.5,INK,()=>{x.moveTo(10,73);x.quadraticCurveTo(64,35,119,52);});ln(3.5,'rgba(80,44,30,.32)',()=>{x.moveTo(26,84);x.quadraticCurveTo(68,94,108,72);});}
+  if(k==='south'){x.save();x.beginPath();x.moveTo(14,66);x.quadraticCurveTo(64,12,114,60);x.quadraticCurveTo(64,114,14,66);x.fillStyle='#fff';x.fill();x.clip();el(64,64,30,34,'#2f160d');el(64,68,21,25,'#190a06');el(64,64,14,16,INK);el(54,49,10,11,'#fff');el(76,81,5.5,5.5,'rgba(255,255,255,.85)');x.restore();ln(5,'rgba(64,28,18,.48)',()=>{x.moveTo(20,30);x.quadraticCurveTo(64,0,108,28);});ln(11,INK,()=>{x.moveTo(14,66);x.quadraticCurveTo(64,12,114,58);x.lineTo(122,50);});ln(6,INK,()=>{x.moveTo(22,74);x.quadraticCurveTo(64,110,108,66);});}
+  if(k==='euro'){x.save();x.beginPath();x.moveTo(16,66);x.quadraticCurveTo(64,16,112,64);x.quadraticCurveTo(64,112,16,66);x.fillStyle='#fff';x.fill();x.clip();el(64,65,28,33,'#3c7eb8');el(64,69,20,24,'#224d78');el(64,65,12,15,INK);el(54,50,10,10.5,'#fff');el(75,80,5,5,'rgba(255,255,255,.85)');x.restore();ln(4.5,'rgba(72,48,38,.42)',()=>{x.moveTo(22,30);x.quadraticCurveTo(64,2,106,30);});ln(8,INK,()=>{x.moveTo(16,66);x.quadraticCurveTo(64,16,112,64);});ln(3,'rgba(27,24,41,.35)',()=>{x.moveTo(28,78);x.quadraticCurveTo(64,106,102,74);});}
+  if(k==='fox'){x.save();x.beginPath();x.moveTo(12,76);x.quadraticCurveTo(66,26,116,44);x.quadraticCurveTo(74,98,12,76);x.fillStyle='#fff';x.fill();x.clip();el(66,64,26,28,'#56341c');el(66,64,14,15,INK);el(56,54,9,9,'#fff');el(76,74,4.5,4.5,'rgba(255,255,255,.85)');x.restore();ln(9.5,INK,()=>{x.moveTo(12,76);x.quadraticCurveTo(66,26,116,44);x.lineTo(124,32);});ln(4,'rgba(27,24,41,.42)',()=>{x.moveTo(26,82);x.quadraticCurveTo(74,96,110,54);});}
   if(k==='almond'){x.save();x.beginPath();x.moveTo(16,68);x.quadraticCurveTo(64,20,112,62);x.quadraticCurveTo(68,108,16,68);x.fillStyle='#fff';x.fill();x.clip();el(65,64,27,31,'#4d2a18');el(65,68,20,23,'#2b150b');el(65,64,13,16,INK);el(56,51,9.5,10,'#fff');el(75,79,5,5,'rgba(255,255,255,.82)');x.restore();ln(3.5,'rgba(72,36,24,.36)',()=>{x.moveTo(24,38);x.quadraticCurveTo(64,10,104,35);});ln(8.5,INK,()=>{x.moveTo(16,68);x.quadraticCurveTo(64,20,112,60);x.lineTo(121,50);});ln(3.5,'rgba(27,24,41,.42)',()=>{x.moveTo(26,76);x.quadraticCurveTo(68,104,106,66);});}
   if(k==='amber'){x.save();x.beginPath();x.moveTo(18,68);x.quadraticCurveTo(64,16,110,62);x.quadraticCurveTo(66,110,18,68);x.fillStyle='#fff';x.fill();x.clip();el(65,65,28,33,'#8e5726');el(65,69,20,24,'#593214');el(65,65,13.5,16.5,INK);el(55,50,10.5,11,'#fff');el(76,81,5.5,5.5,'rgba(255,255,255,.85)');x.restore();ln(8.5,INK,()=>{x.moveTo(18,68);x.quadraticCurveTo(64,16,110,60);});ln(5.5,INK,()=>{x.moveTo(96,42);x.lineTo(113,28);x.moveTo(105,54);x.lineTo(121,44);});ln(3.5,'rgba(27,24,41,.40)',()=>{x.moveTo(28,78);x.quadraticCurveTo(66,106,104,68);});}
   if(k==='narrow'){el(64,68,33,27,INK);el(54,59,9,8,'#fff');ln(7,INK,()=>{x.moveTo(26,60);x.quadraticCurveTo(62,28,102,54);});}
@@ -4165,63 +4211,93 @@ function drawPrint(x,n){const R='#f00',G_='#0f0',W=256;x.fillStyle=R;if(n==='str
  if(n==='leaves'){const r=rng('lf');for(let i=0;i<26;i++){x.save();x.translate(r()*W,r()*W);x.rotate(r()*6.3);x.fillStyle=i%3?R:G_;x.beginPath();x.moveTo(0,-26);x.quadraticCurveTo(20,0,0,26);x.quadraticCurveTo(-20,0,0,-26);x.fill();x.restore();}}if(n==='split')x.fillRect(128,0,128,W);
  if(n==='rays'){x.save();x.translate(128,W);for(let i=0;i<14;i++){x.rotate(Math.PI/14);x.fillStyle=i%2?R:'#000';if(i%2){x.beginPath();x.moveTo(0,0);x.lineTo(-300,-34);x.lineTo(-300,34);x.fill();}}x.restore();}
  if(n==='camo'){const r=rng('cm');for(let i=0;i<34;i++){x.fillStyle=i%2?R:G_;x.beginPath();x.ellipse(r()*W,r()*W,14+r()*24,9+r()*12,r()*3,0,7);x.fill();}}if(n==='fade'){const q=x.createLinearGradient(0,90,0,W);q.addColorStop(0,'rgba(255,0,0,0)');q.addColorStop(1,'rgba(255,0,0,1)');x.fillStyle=q;x.fillRect(0,0,W,W);}}
-const printBox=n=>{const i=PRINTS.indexOf(n);return[(i%4)*.25+.002,.5+Math.floor(i/4)*.125+.001,.246,.123];};
+const printBox=n=>{const i=PRINTS.indexOf(n);return[(i%4)*.125+.001,.5+Math.floor(i/4)*.125+.001,.123,.123];};
 /* logos: 2nd sheet, 1024 x 1024. top left 512 = racket strings, the rest = 256 x 128 boxes */
 const LOGOS={},LGC={};let _lgc=null,_lgt=0,_lgn=0;
+/* Spoof sports shoe brands (original spoof names & emblems for 3D shoes + store) */
+const SHOE_BRANDS=[
+ {id:'nyke',n:'NYKE',tag:'Vapor Pro 12',sh:'#E2F64B',sh2:'#161820',sh3:'#D8F53C',shk:'run',draw(x,w,h){x.fillStyle='#161820';x.beginPath();x.moveTo(w*.14,h*.64);x.quadraticCurveTo(w*.34,h*.84,w*.88,h*.28);x.quadraticCurveTo(w*.42,h*.62,w*.26,h*.52);x.closePath();x.fill();}},
+ {id:'asicks',n:'A-SICKS',tag:'Gel-Res 9',sh:'#FFFFFF',sh2:'#0EA5A4',sh3:'#FF5563',shk:'run',draw(x,w,h){x.strokeStyle='#0EA5A4';x.lineWidth=14;x.lineCap='round';for(let i=0;i<2;i++){x.beginPath();x.moveTo(w*(.22+i*.16),h*.24);x.lineTo(w*(.38+i*.16),h*.78);x.stroke();}x.beginPath();x.moveTo(w*.18,h*.54);x.quadraticCurveTo(w*.52,h*.36,w*.84,h*.52);x.stroke();}},
+ {id:'adidaz',n:'ADIDAZ',tag:'Barricade X',sh:'#FFFFFF',sh2:'#181C24',sh3:'#E5EAF2',shk:'shoe',draw(x,w,h){x.fillStyle='#181C24';for(let i=0;i<3;i++){x.save();x.translate(w*(.26+i*.19),h*.52);x.rotate(-.28);x.fillRect(-10,-36,20,72);x.restore();}}},
+ {id:'oncourt',n:'ON-COURT',tag:'The Ace Pro',sh:'#F8FAFC',sh2:'#38BDF8',sh3:'#FFC21F',shk:'run',draw(x,w,h){x.strokeStyle='#14305C';x.lineWidth=15;x.beginPath();x.arc(w*.36,h*.52,28,0,7);x.stroke();x.beginPath();x.moveTo(w*.58,h*.74);x.lineTo(w*.58,h*.28);x.lineTo(w*.82,h*.74);x.lineTo(w*.82,h*.28);x.stroke();}},
+ {id:'newcourt',n:'NEW COURT',tag:'Fuel 996v6',sh:'#1E3A5F',sh2:'#CBD5E1',sh3:'#FFFFFF',shk:'shoe',draw(x,w,h){x.fillStyle='#1E3A5F';x.font='900 76px "TG Pop",sans-serif';x.textAlign='center';x.textBaseline='middle';x.fillText('NC',w/2,h*.54);}},
+ {id:'babopro',n:'BABO-PRO',tag:'Jet Mach 3',sh:'#232836',sh2:'#D8F53C',sh3:'#17AEE8',shk:'run',draw(x,w,h){x.fillStyle='#D8F53C';x.fillRect(w*.16,h*.34,w*.68,16);x.fillRect(w*.24,h*.58,w*.52,16);}}
+];
+SHOE_BRANDS.forEach(b=>{LOGOS['sb_'+b.id]=(x,w,h)=>b.draw(x,w,h);});
 const lgSpot=i=>i<8?[512+(i%2)*256,Math.floor(i/2)*128]:[((i-8)%4)*256,512+Math.floor((i-8)/4)*128];
 function logoBox(id){if(!id||!LOGOS[id])return null;if(LGC[id]===undefined){if(_lgn>23)_lgn=0;for(const k in LGC)if(LGC[k]===_lgn)delete LGC[k];LGC[id]=_lgn++;const[a,b]=lgSpot(LGC[id]),x=_lgc.getContext('2d');x.save();x.beginPath();x.rect(a,b,256,128);x.clip();x.clearRect(a,b,256,128);x.translate(a+4,b+4);x.scale(248/256,120/128);LOGOS[id](x,256,128);x.restore();_lgt=1;}const[a,b]=lgSpot(LGC[id]);return[(a+3)/1024,(b+3)/1024,250/1024,122/1024];}
 const logoSync=()=>{if(_lgt){_lgt=0;G3.logos=G3.texture(_lgc,{t:G3.logos||undefined});}};
 function drawStrings(x,S=512){x.save();x.beginPath();x.ellipse(S/2,S/2,S*.492,S*.492,0,0,7);x.clip();x.lineWidth=S/118;const ln=(c,f)=>{x.strokeStyle=c;x.beginPath();f();x.stroke();};x.globalCompositeOperation='lighter';ln('#f00',()=>{for(let i=0;i<16;i++){const a=(i+.75)*S/16.5;x.moveTo(a,0);x.lineTo(a,S);}});ln('#0f0',()=>{for(let i=0;i<19;i++){const a=(i+.75)*S/19.5;x.moveTo(0,a);x.lineTo(S,a);}});x.restore();}
-function makeSheets(){if(typeof avBuildMeshes==='function')avBuildMeshes();const c=document.createElement('canvas');c.width=1024;c.height=2048;const x=c.getContext('2d');for(const n in CELL){const i=CELL[n];x.save();x.beginPath();x.rect((i%8)*128,Math.floor(i/8)*128,128,128);x.clip();x.translate((i%8)*128,Math.floor(i/8)*128);drawFaceCell(x,n);x.restore();}
+function makeSheets(){if(typeof avBuildMeshes==='function')avBuildMeshes();const c=document.createElement('canvas');c.width=2048;c.height=2048;const x=c.getContext('2d');for(const n in CELL){const i=CELL[n],ox=i<64?(i%8)*128:1024+((i-64)%8)*128,oy=i<64?Math.floor(i/8)*128:Math.floor((i-64)/8)*128;x.save();x.beginPath();x.rect(ox,oy,128,128);x.clip();x.translate(ox,oy);drawFaceCell(x,n);x.restore();}
  PRINTS.forEach((n,i)=>{x.save();x.beginPath();x.rect((i%4)*256,1024+Math.floor(i/4)*256,256,256);x.clip();x.translate((i%4)*256,1024+Math.floor(i/4)*256);drawPrint(x,n);x.restore();});G3.atlas=G3.texture(c);c.width=c.height=0;_lgc=document.createElement('canvas');_lgc.width=_lgc.height=1024;drawStrings(_lgc.getContext('2d'));G3.logos=G3.texture(_lgc);}
 /* ---- from a look to one mesh ---- */
-const HC=.82,RX=.8944,RY=.8428,RZ=.8084,HIP=.78;
-const FSHAPE={round:[0,0,1],oval:[-.10,0,1.03],square:[.09,.0,1],long:[-.06,-.02,1.08],heart:[-.17,.04,1],wide:[.06,.07,.97]};
-function headWarp(L){const[j,c,h]=FSHAPE[L.fs]||FSHAPE.round;if(!j&&!c&&h===1)return null;return p=>{const u=(p[1]-HC)/RY,a=G3.ss(0,-1,u),b=Math.exp(-((u+.2)**2)/.12);p[0]*=1+j*a+c*b;p[2]*=1+j*a*.45+c*b*.3;p[1]=HC+(p[1]-HC)*h;return p;};}
-const UNDER={cap:[.34,1.05],cap2:[.34,1.05],bucket:[.30,1.0],beanie:[.28,1.05],salakot:[.40,1.03],santa:[.36,1.0],visor:[.32,1.09,.62],band:[.32,1.085,.62],knot:[.32,1.085,.62],crown:[.40,1.06],party:[.52,1.08],flower:[.34,1.09,.60],doomhood:[.22,1.01]};
+const HC=.82,RX=.8944,RY=.8428,RZ=.8084,HIP=.95;
+/* Dramatic sculpted face shapes: [jawTaper, cheekFull, heightScale, widthScale, squareCorner] */
+const FSHAPE={round:[.08,.12,.93,1.06,0],oval:[-.14,-.03,1.11,.91,0],square:[.22,.03,.99,1.03,.15],long:[-.14,-.07,1.18,.85,0],heart:[-.28,.13,1.04,.99,0],wide:[.18,.16,.92,1.14,.06]};
+function headWarp(L){const[j,c,h,w,sq]=FSHAPE[L.fs]||FSHAPE.round,bw=bodyWeightOf(L),full=Math.max(0,(bw-64)/36);if(!j&&!c&&h===1&&w===1&&!sq&&!full)return null;
+ return p=>{const u=(p[1]-HC)/RY,a=G3.ss(.05,-.95,u),b=Math.exp(-(((u+.12)/.42)**2)),chin=G3.ss(-.55,-1.0,u);
+  let wx=w+j*a+c*b+full*(.12*a+.08*b);if(sq)wx+=sq*Math.exp(-(((u+.58)/.24)**2));
+  if(j<-.20)wx-=chin*.11;
+  p[0]*=wx;p[2]*=1+(j*a*.34+c*b*.26+full*.08*a);p[1]=HC+(p[1]-HC)*h;return p;};}
+const UNDER={cap:[.30,1.01],cap2:[.30,1.01],bucket:[.26,.98],beanie:[.24,1.00],salakot:[.38,1.01],santa:[.32,.98],visor:[.30,1.05,.58],band:[.30,1.05,.58],knot:[.30,1.05,.58],crown:[.38,1.04],party:[.50,1.05],flower:[.32,1.06,.58],doomhood:[.18,.98]};
 const old={e:{specs:'round'},hat:{},f:{}};
 const onHead=(x,y,o=.01)=>{const a=x/RX,b=(y-HC)/RY,z=RZ*Math.sqrt(Math.max(.02,1-a*a-b*b)),n=G3.norm([x/(RX*RX),(y-HC)/(RY*RY),z/(RZ*RZ)]);return[x+n[0]*o,y+n[1]*o,z+n[2]*o,n[0],n[1],n[2]];};
 const facePatch=(W,cx,cy,w,h,o=.01)=>(u,v)=>{const p=onHead(cx+(u-.5)*2*w,cy+(.5-v)*2*h,o);if(W){const q=W([p[0],p[1],p[2]]);p[0]=q[0];p[1]=q[1];p[2]=q[2];}return p;};
-const BODY={slim:[.88,.98],medium:[1,1],regular:[1,1],strong:[1.12,1.02],big:[1.22,1],round:[1.22,1]};
+const BODY={slim:[.84,.98],medium:[1,1],regular:[1,1],strong:[1.14,1.02],big:[1.28,1],round:[1.28,1]};
+function bodyWeightOf(L){if(typeof L.bw==='number')return clamp(L.bw,0,100);return{slim:14,medium:46,regular:46,strong:64,big:92,round:92}[L.bt]??46;}
 function bodySpec(L){
- const fem=L.gn==='F',bt=L.bt==='round'?'big':(!L.bt||L.bt==='regular')?'medium':L.bt;
+ const fem=L.gn==='F',bw=bodyWeightOf(L),t=bw/100;
  if(fem){
-  if(bt==='slim')return{fem:1,shW:.84,waistW:.67,hipW:.98,bustZ:.088,bellyZ:-.022,armK:.80,legK:.87,legH:1.01,shX:.86,hipX:.92};
-  if(bt==='big')return{fem:1,shW:1.12,waistW:1.14,hipW:1.25,bustZ:.11,bellyZ:.095,armK:1.16,legK:1.18,legH:.99,shX:1.12,hipX:1.15};
-  return{fem:1,shW:.92,waistW:.79,hipW:1.03,bustZ:.068,bellyZ:0,armK:.90,legK:.95,legH:1,shX:.93,hipX:.97};
+  const curve=Math.max(0,1-t*1.32),full=Math.max(0,(t-.38)/.62);
+  return{fem:1,bw,shW:.78+.48*t,waistW:.50+.90*t,hipW:1.22-.14*Math.sin(t*Math.PI)+.26*full,
+   bustZ:.26*curve+.13*(1-curve)+.08*full,buttZ:.27*curve+.12*(1-curve)+.14*full,bellyZ:-.05*curve+.30*full,
+   armK:.74+.62*t,legK:.88+.50*t,legH:1.03-.04*full,shX:.80+.44*t,hipX:.98+.28*full,neckK:.84+.34*t};
  }
- if(bt==='slim')return{fem:0,shW:.96,waistW:.77,hipW:.84,bustZ:.034,bellyZ:-.02,armK:.87,legK:.90,legH:1.01,shX:.95,hipX:.88};
- if(bt==='big')return{fem:0,shW:1.20,waistW:1.25,hipW:1.22,bustZ:.055,bellyZ:.135,armK:1.22,legK:1.20,legH:1,shX:1.18,hipX:1.16};
- if(bt==='strong')return{fem:0,shW:1.14,waistW:.93,hipW:.98,bustZ:.05,bellyZ:0,armK:1.12,legK:1.08,legH:1.02,shX:1.12,hipX:1.02};
- return{fem:0,shW:1.01,waistW:.93,hipW:.96,bustZ:.024,bellyZ:0,armK:1,legK:1,legH:1,shX:1,hipX:1};
+ const full=Math.max(0,(t-.36)/.64),ath=Math.exp(-(((t-.58)/.24)**2));
+ return{fem:0,bw,shW:.90+.44*t+.08*ath,waistW:.68+.76*t,hipW:.80+.58*t,
+  bustZ:.05+.07*ath+.04*full,buttZ:.04+.10*t,bellyZ:-.02+.34*full,
+  armK:.82+.58*t+.06*ath,legK:.84+.54*t,legH:1.01-.03*full,shX:.90+.40*t+.06*ath,hipX:.86+.36*t,neckK:.95+.32*t};
 }
 function torsoWarpOf(bs){
  return p=>{
-  const y=p[1],nk=G3.ss(.67,.83,y),wBell=Math.exp(-(((y-.26)/.19)**2)),hi=G3.ss(.20,.56,y);
-  const w0=G3.mix(bs.hipW,bs.shW,hi)*(1-wBell)+bs.waistW*wBell,wx=G3.mix(w0,1,nk),wz=G3.mix(G3.mix(bs.hipW*.98,bs.shW*.96,hi)*(1-wBell*.75)+bs.waistW*.95*(wBell*.75),1,nk);
+  const y=p[1],nk=G3.ss(.69,.85,y),wBell=Math.exp(-(((y-.26)/.18)**2)),hi=G3.ss(.18,.58,y);
+  const w0=G3.mix(bs.hipW,bs.shW,hi)*(1-wBell)+bs.waistW*wBell,wx=G3.mix(w0,1,nk);
+  const z0=G3.mix(bs.hipW*.95,bs.shW*.92,hi)*(1-wBell*.80)+bs.waistW*.88*(wBell*.80),wz=G3.mix(z0,1,nk);
   let x=p[0]*wx,z=p[2]*wz;
   if(z>0){
-   const bBell=Math.exp(-(((y-.53)/.145)**2))*Math.max(0,1-(p[0]/.47)**2)*(bs.fem?(.82+.28*Math.sin(Math.min(1,Math.abs(p[0])/.22)*1.57)):1);
-   const mBell=Math.exp(-(((y-.23)/.21)**2))*Math.max(0,1-(p[0]/.52)**2);
-   z+=(bs.bustZ*bBell+bs.bellyZ*mBell)*(1-nk);
+   const bY=Math.exp(-(((y-.50)/.135)**2));
+   const bX=bs.fem?(.44+.82*Math.exp(-(((Math.abs(p[0])-.175)/.16)**2)))*Math.max(0,1-(p[0]/.50)**2):Math.max(0,1-(p[0]/.48)**2);
+   const mBell=Math.exp(-(((y-.20)/.22)**2))*Math.max(0,1-(p[0]/.54)**2);
+   z+=(bs.bustZ*bY*bX+bs.bellyZ*mBell)*(1-nk);
+  }else if(z<0&&bs.buttZ>0){
+   const gY=Math.exp(-(((y-.02)/.22)**2)),gX=.52+.64*Math.exp(-(((Math.abs(p[0])-.17)/.19)**2));
+   z-=bs.buttZ*gY*gX*(1-nk);
   }
   return[x,y,z];
  };
 }
-/* Pair uniforms: one item ID renders a fitted women's silhouette on Female avatars and a tailored men's silhouette on Male avatars */
+function bottomWarpOf(bs){
+ return p=>{
+  const x=p[0]*bs.hipW;let z=p[2]*bs.hipW*.98;
+  if(z<0&&bs.buttZ>0){const gY=Math.exp(-(((p[1]+.01)/.22)**2)),gX=.54+.60*Math.exp(-(((Math.abs(p[0])-.18)/.21)**2));z-=bs.buttZ*gY*gX*1.12;}
+  if(z>0&&bs.bellyZ>0){const mY=Math.exp(-(((p[1]-.06)/.20)**2));z+=bs.bellyZ*mY*.55;}
+  return[x,p[1],z];
+ };
+}
+/* Gender-adaptive uniform cuts: one uniform ID renders a women's silhouette on Female avatars and a men's silhouette on Male avatars */
 const PAIR_UNI={
- u_slam:{n:'Manila Slam Pair',F:{top:'alex125',sl:'none',bk:'alex125',dr:1},M:{top:'vee',sl:'short',bk:'shorts',dr:0}},
- u_club:{n:'Club Crest Pair',F:{top:'polo',sl:'none',bk:'pleat',dr:0},M:{top:'polo',sl:'short',bk:'shorts',dr:0}},
- u_tropics:{n:"Summer '26 Pair",F:{top:'slam',sl:'none',bk:'wrap',dr:0,tp:'waves'},M:{top:'tank',sl:'none',bk:'two',dr:0,tp:'waves'}},
- u_pro:{n:'99% Tour Pair',F:{top:'slam',sl:'none',bk:'pleat',dr:1},M:{top:'tee',sl:'short',bk:'shorts',dr:0}},
- u_heritage:{n:'Filipiniana Pair',F:{top:'terno',sl:'short',bk:'skirt',dr:0},M:{top:'barong',sl:'long',bk:'pants',dr:0}},
- u_doom:{n:'Iron Monarch Pair',F:{top:'hood',sl:'long',bk:'pleat',dr:0},M:{top:'hood',sl:'long',bk:'pants',dr:0}}
+ u_slam:{n:'Manila Slam Kit',F:{top:'alex125',sl:'none',bk:'alex125',dr:1},M:{top:'vee',sl:'short',bk:'shorts',dr:0}},
+ u_club:{n:'Club Crest Kit',F:{top:'polof',sl:'none',bk:'pleat',dr:0},M:{top:'polo',sl:'short',bk:'shorts',dr:0}},
+ u_tropics:{n:"Summer '26 Kit",F:{top:'slam',sl:'none',bk:'wrap',dr:0,tp:'waves'},M:{top:'tank',sl:'none',bk:'two',dr:0,tp:'waves'}},
+ u_pro:{n:'99% Tour Kit',F:{top:'slam',sl:'none',bk:'pleat',dr:1},M:{top:'tee',sl:'short',bk:'shorts',dr:0}},
+ u_heritage:{n:'Filipiniana Kit',F:{top:'terno',sl:'short',bk:'skirt',dr:0},M:{top:'barong',sl:'long',bk:'pants',dr:0}},
+ u_doom:{n:'Doomsday Armor',F:{top:'hood',sl:'long',bk:'pleat',dr:0},M:{top:'hood',sl:'long',bk:'pants',dr:0}}
 };
 /* rounder outlines for soft shapes: every triangle becomes four, bent along its normals */
 function smoother(m){if(m.hi)return m.hi;const E_=new Map(),P=[...m.P],N=[...m.N],A=[...m.A],S=[...m.S],W=m.W?[...m.W]:null,I=[];const mid=(a,b)=>{const k=a<b?a*65536+b:b*65536+a;let i=E_.get(k);if(i!==undefined)return i;i=A.length;const p=[0,1,2].map(q=>(m.P[a*3+q]+m.P[b*3+q])/2),pr=j=>{let d=0;for(let q=0;q<3;q++)d+=(p[q]-m.P[j*3+q])*m.N[j*3+q]/127;return p.map((v,q)=>v-d*m.N[j*3+q]/127);},x=pr(a),y=pr(b);for(let q=0;q<3;q++)P.push(p[q]*.2+(x[q]+y[q])*.4);const n=[0,1,2].map(q=>m.N[a*3+q]+m.N[b*3+q]),l=127/(Math.hypot(...n)||1);n.forEach(v=>N.push(v*l));A.push((m.A[a]+m.A[b])/2);S.push(m.S[a]);if(W)W.push((m.W[a]+m.W[b])/2);E_.set(k,i);return i;};
  for(let i=0;i<m.I.length;i+=3){const a=m.I[i],b=m.I[i+1],c=m.I[i+2],x=mid(a,b),y=mid(b,c),z=mid(c,a);I.push(a,x,z,b,y,x,c,z,y,x,y,z);}return m.hi={n:A.length,P,N,A,S,W,U:null,I};}
 const HEAD_ACC=new Set(['studs','hoops','samp','sclip','pearls','dangle','nasal','mask','headmic']);
-function buildLook(L){const B=G3.Bld,M=G3.S.M.people;B.reset();const W=headWarp(L),bs=bodySpec(L),tWarp=torsoWarpOf(bs),bw=bs.shX,sk=L.s||'#E9A874',hc=L.hc||'#1F1A24',hat=L.hat==='cap'&&L.cb?'capb':L.hat;
+function buildLook(L){const B=G3.Bld,M=G3.S.M.people;B.reset();const W=headWarp(L),bs=bodySpec(L),tWarp=torsoWarpOf(bs),bWarp=bottomWarpOf(bs),bw=bs.shX,sk=L.s||'#E9A874',hc=L.hc||'#1F1A24',hat=L.hat==='cap'&&L.cb?'capb':L.hat;
  /* head */B.add(M.head,{bone:2,col:[sk],kind:5,warp:W});const nose=M['n_'+(L.n||'button')];B.add(nose,{bone:2,col:[shadeHex(sk,-.035)],kind:5,gl:.2,warp:W});
  const un=UNDER[L.hat],hVol=1+(L.hv||0)*.038,hLift=(L.hl||0)*.028,hw=p=>{
   /* Natural temple hug so hair sits like real hair instead of a wide helmet */
@@ -4233,28 +4309,39 @@ function buildLook(L){const B=G3.Bld,M=G3.S.M.people;B.reset();const W=headWarp(
  if(hat&&M['x_'+(hat==='capb'?'cap':hat)]){const c=L.hatc||'#FF5563',rot=hat==='capb'?[0,Math.PI,0]:null,id=hat==='capb'?'cap':hat;B.add(M['x_'+id],{bone:2,col:[c,L.hatc2||(id==='visor'||id==='cap'?c:shadeHex(c,-.25)),'#ffffff','#26304F','#FFC83D'],gl:id==='doomhood'?[.22,.18,.1,.4,.8]:[.16,.2,.1,.4,.75],rot,warp:rot?null:W});}
  const e=old.e[L.e]||L.e;if(e&&M['e_'+e]){const isMask=e==='doommask';B.add(M['e_'+e],{bone:2,col:[L.ec||(isMask?'#A8B4C8':'#26304F'),L.ec||(isMask?'#7A869A':'#26304F'),'#ffffff',L.lc||(e==='heart'?'#FF5C86':e==='shield'?'#17AEE8':isMask?'#141824':'#20264A'),'#FFC83D'],gl:isMask?[.88,.75,.5,.2,.92]:[.58,.5,.4,.95,.9],warp:W});}
  for(const a of L.a||[])if(M['a_'+a]){const hd=HEAD_ACC.has(a),t=a==='towel'||a==='samp'||a==='sclip'||a==='lei'||a==='pearls'||a==='wings'?'#ffffff':a==='nasal'?'#F3C9A0':a==='mask'||a==='bag'||a==='headmic'?'#26304F':a==='cape'?'#E0263C':a==='medal'?'#FF4F5E':'#FFC83D';B.add(M['a_'+a],{bone:hd?2:1,col:[(L.ac||{})[a]||t,a==='lei'?'#43C435':shadeHex((L.ac||{})[a]||t,a==='wings'?-.12:-.22),'#ffffff','#26304F','#FFC83D'],gl:[hd?(a==='mask'||a==='nasal'?.22:.9):.18,.2,.2,.3,.92],warp:hd?W:(a==='chain'||a==='clasp'?tWarp:null),s:hd?[1,1,1]:(a==='chain'||a==='clasp'?[1,1,1]:[bw,1,bw])});}
- /* body & gender-adaptive pair uniforms */
+ /* body & automatic Female/Male clothing adaptation (e.g. cropped female polo vs regular male polo; male skirt -> shorts) */
  const pu=PAIR_UNI[L.tt],uCut=pu?(bs.fem?pu.F:pu.M):null;
- const top=uCut?uCut.top:(L.tt||'tee'),t1=L.t||'#17AEE8',t2=L.t2||shadeHex(t1,-.28),t3=L.t3||'#ffffff',tpKey=top==='alex125'?'':(L.tp||(uCut?.tp||'')),pb=tpKey&&PRINTS.includes(tpKey)?printBox(tpKey):null;
+ let top=uCut?uCut.top:(L.tt||'tee');
+ if(!uCut&&bs.fem&&top==='polo')top='polof';
+ if(!uCut&&!bs.fem&&top==='dress')top='tee';
+ const t1=L.t||'#17AEE8',t2=L.t2||shadeHex(t1,-.28),t3=L.t3||'#ffffff',tpKey=top==='alex125'?'':(L.tp||(uCut?.tp||'')),pb=tpKey&&PRINTS.includes(tpKey)?printBox(tpKey):null;
  const slMode=uCut?uCut.sl:(L.sl||''),long=slMode==='long'||(!uCut&&(top==='barong'||top==='zip'||top==='hood')),none=slMode==='none'||(!uCut&&(top==='tank'||top==='dress'||top==='jersey'||top==='slam'||top==='alex125'));
  const tm=M['t_'+(top==='tank'||top==='dress'||top==='jersey'?'tee':top)]||M.t_tee;
  B.add(tm,{bone:1,col:[t1,top==='ruf'?shadeHex(t1,.10):t2,top==='barong'?shadeHex(t1,-.10):top==='terno'?t1:top==='ruf'?t2:'#ffffff',top==='alex125'?'#151822':'#26304F',top==='alex125'?t3:'#FFC83D'],warp:tWarp,kinds:pb?[2,0,0,0,0]:null,uv:pb?(x,y,z)=>[pb[0]+(Math.atan2(x,z)/6.2832+.5)*pb[2],pb[1]+clamp(1-(y+.08)/.96,0,1)*pb[3]]:null});
- B.patch((u,v)=>{const a=u*6.2832,r=.205;return[Math.sin(a)*r,.72+v*.32,Math.cos(a)*r*.95,Math.sin(a),0,Math.cos(a)];},{bone:1,kind:5,c:sk,nx:12,ny:1,ao:.55});
+ /* exposed sleek skin midriff when wearing female cropped polo */
+ if(top==='polof')B.patch((u,v)=>{const a=u*6.2832,y=.02+v*.15,wp=tWarp([Math.sin(a)*.45,y,Math.cos(a)*.37]);return[wp[0],wp[1],wp[2],Math.sin(a),0,Math.cos(a)];},{bone:1,kind:5,c:sk,nx:16,ny:2,ao:.90});
+ /* natural sculpted visible neck connecting torso to raised head */
+ B.patch((u,v)=>{const a=u*6.2832,taper=1-.20*Math.sin(v*Math.PI),r=.192*bs.neckK*taper;return[Math.sin(a)*r,.70+v*.36,Math.cos(a)*r*.94,Math.sin(a),0,Math.cos(a)];},{bone:1,kind:5,c:sk,nx:14,ny:4,ao:.76});
  if(top==='slam')B.patch((u,v)=>{const x=(u-.5)*.42*(1-.78*(1-v)),y=.54+v*.23,wp=tWarp([x,y,.415-.125*v]);return[wp[0],wp[1],wp[2],x*.5,.18,1];},{bone:1,kind:5,c:sk,nx:6,ny:4,ao:.96});
- /* bottoms: dresses and female slam uniforms carry a coordinated skirt; male pair uniforms adapt to court shorts/pants */
- const dr=top==='dress'||!!uCut?.dr,bk=uCut?uCut.bk:(dr?'pleat':L.bk||'shorts'),skirt=SKIRTS.has(bk);
+ /* bottoms: dresses & female skirts render sporty shorter skirts; Male automatically gets tailored court shorts */
+ const dr=(top==='dress'&&bs.fem)||!!uCut?.dr;
+ let bk=uCut?uCut.bk:(dr?'pleat':L.bk||'shorts');
+ if(!bs.fem&&SKIRTS.has(bk))bk='shorts';
+ const skirt=SKIRTS.has(bk),fitSkirt=bk==='alex125'||bk==='pleat'||bk==='skirt';
  const b1=dr?t1:(L.b||(uCut?(bs.fem&&skirt?'#FFFFFF':shadeHex(t1,-.48)):'#1B2C5E')),b2=dr?t2:(L.b2||(uCut?t2:shadeHex(b1,.18)));
- B.add(M[skirt?'b_'+bk:'b_shorts']||M.b_skirt,{bone:1,col:[b1,skirt?b2:shadeHex(b1,-.2),bk==='alex125'?'#151822':shadeHex(b1,-.35)],s:[bs.hipW,1,bs.hipW*.98]});
- const wb=L.wb,so=L.so||'#ffffff',ak=bs.armK,lk=bs.legK;
+ B.add(M[skirt?'b_'+bk:'b_shorts']||M.b_skirt,{bone:1,col:[b1,skirt?b2:shadeHex(b1,-.2),bk==='alex125'?'#151822':shadeHex(b1,-.35)],at:skirt&&!fitSkirt?[0,.08,0]:[0,0,0],s:skirt&&!fitSkirt?[.92,.68,.92]:[1,1,1],warp:bWarp});
+ const wb=L.wb,so=L.so||'#ffffff',ak=bs.armK,lk=bs.legK,thK=bs.fem?1.12:1;
  for(const i of[0,1]){const arm=[[0,.13*ak,sk,.6],[.3,.122*ak,sk,.6],[.5,.118*ak,sk,.85],[.72,.112*ak,sk],[.86,.108*ak,sk],[1,.105*Math.max(.86,ak*.95),sk]];B.tube(10+i,arm,10,.1,5);if(long)B.tube(10+i,[[0,.03,t1],[.02,.12*ak,t1],[.07,.175*ak,t1],[.25,.19*ak,t1],[.6,.168*ak,t1],[.9,.15*ak,t1],[.93,.158*ak,t2],[.97,.156*ak,t2],[.975,.11*ak,t2,.4]],10,.1);else if(!none)B.tube(10+i,[[0,.03,t1],[.02,.12*ak,t1],[.07,.175*ak,t1],[.16,.198*ak,t1],[.32,.196*ak,t1],[.47,.202*ak,t1],[.475,.203*ak,t2],[.54,.203*ak,t2],[.545,.12*ak,t2,.4]],14,.1);else if(top!=='alex125'&&top!=='slam')B.tube(10+i,[[0,.03,t1],[.02,.105*ak,t1],[.05,.142*ak,t1],[.10,.146*ak,t2],[.14,.112*ak,t2,.5]],12,.1);
   if(wb)B.tube(10+i,[[.76,.11*ak,wb,.7],[.765,.142*ak,wb],[.88,.140*ak,wb],[.885,.10*ak,wb,.7]],10,.08);
-  if(bk==='two')B.tube(12+i,[[.40,.12*lk,b2,.6],[.42,.172*lk,b2],[.80,.150*lk,b2],[.84,.150*lk,b2],[.845,.11*lk,b2,.4]],11,.1);const full=bk==='leggings'||bk==='pants',pr=(bk==='pants'?.215:.155)*lk;B.tube(12+i,[[0,.152*lk,sk,.5],[.4,.138*lk,sk,.7],[.7,.124*lk,sk],[1,.118*Math.max(.88,lk*.94),sk]],10,.1,5);
-  if(L.tape&&i===0)B.tube(12+i,[[.18,.154*lk,'#F2F5FA',.8],[.20,.166*lk,'#FFFFFF'],[.46,.155*lk,'#FFFFFF'],[.48,.142*lk,'#DCE3EE',.7]],10,.06);
-  if(!skirt)B.tube(12+i,full?[[0,.245*lk,b1,.7],[.3,(bk==='pants'?.235:.185)*lk,b1],[.9,pr,b1],[.95,pr,b1],[.955,.11*lk,b1,.4]]:bk==='long'?[[0,.25*lk,b1,.7],[.3,.255*lk,b1],[.72,.250*lk,b1],[.74,.252*lk,b2],[.81,.250*lk,b2],[.815,.13*lk,b2,.35]]:bk==='mini'?[[0,.25*lk,b1,.7],[.3,.258*lk,b1],[.44,.268*lk,b1],[.445,.268*lk,b2],[.49,.268*lk,b2],[.495,.15*lk,b2,.35]]:[[0,.25*lk,b1,.7],[.3,.255*lk,b1],[.58,.262*lk,b1],[.6,.262*lk,b2],[.66,.262*lk,b2],[.665,.14*lk,b2,.35]],12,.1);
-  if(!(full&&bk==='pants'))B.tube(12+i,[[.74,.13*lk,so,.8],[.75,.146*lk,so],[.98,.142*Math.max(.9,lk*.95),so]],10,.06);
-  B.add(M.hand,{bone:3+i,col:[sk],kind:5,mir:!!i});const sh=L.sh||'#ffffff';B.add(M[L.shk]&&SHOES.has(L.shk)?M[L.shk]:M.shoe,{bone:5+i,mir:!!i,col:[sh,L.sh2||(lum(sh)>.6?'#FF5563':'#ffffff'),L.sh3||'#ffffff',so,'#FFC83D'],gl:[.3,.3,.2,.05,.4]});}
+  if(bk==='two')B.tube(12+i,[[.34,.12*lk,b2,.6],[.36,.172*lk,b2],[.72,.150*lk,b2],[.76,.150*lk,b2],[.765,.11*lk,b2,.4]],11,.1);const full=bk==='leggings'||bk==='pants',pr=(bk==='pants'?.215:.155)*lk;B.tube(12+i,[[0,.164*lk*thK,sk,.5],[.26,.154*lk*thK,sk,.65],[.52,.132*lk,sk,.8],[.76,.122*lk,sk],[1,.114*Math.max(.88,lk*.94),sk]],10,.1,5);
+  if(L.tape&&i===0)B.tube(12+i,[[.16,.162*lk*thK,'#F2F5FA',.8],[.18,.172*lk*thK,'#FFFFFF'],[.42,.155*lk,'#FFFFFF'],[.44,.140*lk,'#DCE3EE',.7]],10,.06);
+  if(!skirt)B.tube(12+i,full?[[0,.245*lk,b1,.7],[.3,(bk==='pants'?.235:.185)*lk,b1],[.9,pr,b1],[.95,pr,b1],[.955,.11*lk,b1,.4]]:bk==='long'?[[0,.24*lk,b1,.7],[.28,.245*lk,b1],[.64,.240*lk,b1],[.66,.242*lk,b2],[.72,.240*lk,b2],[.725,.13*lk,b2,.35]]:bk==='mini'?[[0,.24*lk,b1,.7],[.26,.248*lk,b1],[.36,.255*lk,b1],[.365,.255*lk,b2],[.41,.255*lk,b2],[.415,.15*lk,b2,.35]]:[[0,.24*lk,b1,.7],[.28,.245*lk,b1],[.50,.252*lk,b1],[.52,.252*lk,b2],[.58,.252*lk,b2],[.585,.14*lk,b2,.35]],12,.1);
+  if(!(full&&bk==='pants'))B.tube(12+i,[[.76,.13*lk,so,.8],[.77,.146*lk,so],[.98,.142*Math.max(.9,lk*.95),so]],10,.06);
+  B.add(M.hand,{bone:3+i,col:[sk],kind:5,mir:!!i});const sh=L.sh||'#ffffff';B.add(M[L.shk]&&SHOES.has(L.shk)?M[L.shk]:M.shoe,{bone:5+i,mir:!!i,col:[sh,L.sh2||(lum(sh)>.6?'#FF5563':'#ffffff'),L.sh3||'#ffffff',so,'#FFC83D'],gl:[.3,.3,.2,.05,.4]});
+  /* Spoof shoe brand emblem stamped onto the outer side of each shoe */
+  if(L.shb){const sq=logoBox('sb_'+L.shb);if(sq){const sd=i?-1:1;B.patch((u,v)=>[sd*.205,-.06+(.5-v)*.11,.02+(u-.5)*.22*sd,sd,0,0],{bone:5+i,kind:7,cell:sq,nx:2,ny:1});}}}
  /* chest and back pictures follow the sculpted torso surface */
- const chest=(id,back,w=.22,h=.11,cy=.52)=>{const q=logoBox(id);if(!q)return;B.patch((u,v)=>{const x0=(u-.5)*2*w,y=cy+(.5-v)*2*h,k=1-(x0/.575)**2-((y-.44)/.53)**2,z0=.455*Math.sqrt(Math.max(.05,k)),wp=tWarp([back?-x0:x0,y,back?-z0:z0]),n=G3.norm([wp[0]/.33,(y-.44)/.28,wp[2]/.2]);return[wp[0]+n[0]*.015,wp[1],wp[2]+n[2]*.015,n[0],n[1],n[2]];},{bone:1,kind:7,cell:q,nx:6,ny:3});};
+ const chest=(id,back,w=.22,h=.11,cy=.52)=>{const q=logoBox(id);if(!q)return;B.patch((u,v)=>{const x0=(u-.5)*2*w,y=cy+(.5-v)*2*h,k=1-(x0/.575)**2-((y-.44)/.53)**2,z0=.455*Math.sqrt(Math.max(.05,k)),wp=tWarp([back?-x0:x0,y,back?-z0:z0]),n=G3.norm([wp[0]/.33,(y-.44)/.28,wp[2]/.2]);return[wp[0]+n[0]*.022,wp[1],wp[2]+n[2]*.022,n[0],n[1],n[2]];},{bone:1,kind:7,cell:q,nx:6,ny:3});};
  if(L.lg)chest(L.lg);if(L.lb)chest(L.lb,true,.27,.135,.50);if(L.lh&&hat&&hat!=='capb'){const q=logoBox(L.lh);if(q&&(L.hat==='cap'||L.hat==='visor'||L.hat==='band'||L.hat==='knot')){const cap=L.hat==='cap',cy=cap?HC+.60:HC+.48,hh=cap?.10:.075,k=cap?1.115:1.125;B.patch((u,v)=>{const x=(u-.5)*.40,y=cy+(.5-v)*2*hh,c=cap?.17:.04,a=x/(RX*k),b=(y-HC-c)/(RY*k),z=RZ*k*Math.sqrt(Math.max(.05,1-a*a-b*b))-(cap?.05:.02),n=G3.norm([a,b,z]);return[x+n[0]*.014,y+n[1]*.014,z+n[2]*.014,n[0],n[1],n[2]];},{bone:2,kind:7,cell:q,nx:5,ny:2});}}
  /* the free hand: a drink, a fan, a flag... It stays upright */if(L.it&&ITEMS[L.it]){const q=ITEMS[L.it],c=PCOL.slice();for(const k in q.c)c[k]=q.c[k];if(L.itc)c[q.m??0]=L.itc;const z=q.k||1.45;B.add(G3.S.M.props?.['i_'+L.it],{bone:14,col:c,gl:PGL,at:[0,q.y??.05,.12],s:[z,z,z]});if(L.itl&&q.r){const l=logoBox(L.itl);if(l)B.patch((u,v)=>{const a=(u-.5)*1.9,r=q.r*z+.006;return[Math.sin(a)*r,(q.y??.05)+(q.ly+(.5-v)*.13)*z,.12+Math.cos(a)*r,Math.sin(a),0,Math.cos(a)];},{bone:14,kind:7,cell:l,nx:6,ny:1});}}
  /* gear */const gear=L.g;if(gear==='racket')gearRacket(L,7);else if(gear==='paddle')gearPaddle(L,7);
@@ -4340,16 +4427,16 @@ const MIRN=[0,3,4,8,9,12,13,39,40,41];
 const mirP=(p,o)=>{o.set(p);for(const i of MIRN)o[i]=-p[i];const sw=(a,b)=>{for(const[x,y]of[[a,b],[b,a]]){o[x]=-p[y];o[x+1]=p[y+1];o[x+2]=p[y+2];}};sw(16,22);sw(28,33);for(const[x,y]of[[19,25],[25,19]]){o[x]=p[y];o[x+1]=-p[y+1];o[x+2]=-p[y+2];}o[31]=p[36];o[36]=p[31];o[32]=-p[37];o[37]=-p[32];return o;};
 /* the numbers one drawn avatar needs */
 class Rig{constructor(L){this.L=L;this.B=new Float32Array(132);this.T=new Float32Array(36);this.Tr=new Float32Array(4);this.F=new Float32Array(24);this.G=new Float32Array(24);const c=h=>G3.hx(h).map(v=>v/255);this.c2=c(L.t2||shadeHex(L.t||'#17AEE8',-.28));this.c3=c(L.t3||'#ffffff');const pd=L.g==='paddle';this.s1=c(pd?(L.gc2||'#ffffff'):(L.s1||'#ffffff'));this.s2=c(pd?(L.gc3||L.gr||'#26304F'):(L.s2||L.s1||'#ffffff'));this.lagH=null;const bs=bodySpec(L);this.bw=bs.shX;this.hw=bs.hipX;this.lg=bs.legH;}
- pose(p,R,dt){const lf=this.L.hd==='L';if(lf)p=mirP(p,this.mp||=new Float32Array(PN));const E=G3.E,mul=G3.mul,pt=G3.pt,s=R.s||1,I=PI_,B=this.B,T=this.T,bw=this.bw,hw=this.hw,lg=this.lg*(this.L.tall||1);const root=mul(E(R.x||0,R.y||0,R.z||0,R.p||0,(R.yaw||0),R.r||0,s),E(p[0],p[1],p[2],0,p[3],0));const hip=HIP*lg,sq=p[I.sq];
-  const T0=mul(root,E(p[4],hip+p[5],p[6],p[7],p[8],p[9])),TT=mul(T0,E(0,0,0,0,0,0,1-sq*.5,1+sq)),H=mul(T0,E(0,.84*(1+sq)+p[I.hy],0,p[11],p[12],p[13],1-p[14]*.5,1+p[14]));
-  const hd=(i,r)=>mul(T0,E(p[i],p[i+1],p[i+2],p[r],p[r+1],p[r+2])),HL=hd(I.l,I.lr),HR_=hd(I.r,I.rr),FL=mul(root,E(p[28],p[29],p[30],p[31],p[32],0)),FR=mul(root,E(p[33],p[34],p[35],p[36],p[37],0)),RK=mul(lf?HL:HR_,E(0,0,0,p[I.k],p[I.k+1],p[I.k+2]));
+ pose(p,R,dt){const lf=this.L.hd==='L';if(lf)p=mirP(p,this.mp||=new Float32Array(PN));const E=G3.E,mul=G3.mul,pt=G3.pt,s=R.s||1,I=PI_,B=this.B,T=this.T,bw=this.bw,hw=this.hw,tl=this.L.tall||1,ll=this.L.leg||1,lg=this.lg*tl*ll,ty=.88+(tl-.80)*.54;const root=mul(E(R.x||0,R.y||0,R.z||0,R.p||0,(R.yaw||0),R.r||0,s),E(p[0],p[1],p[2],0,p[3],0));const hip=HIP*lg,sq=p[I.sq];
+  const T0=mul(root,E(p[4],hip+p[5],p[6],p[7],p[8],p[9])),TT=mul(T0,E(0,0,0,0,0,0,1-sq*.5,(1+sq)*ty)),H=mul(T0,E(0,.98*(1+sq)*ty+p[I.hy],0,p[11],p[12],p[13],1-p[14]*.5,1+p[14]));
+  const hd=(i,r)=>mul(T0,E(p[i],p[i+1]*ty,p[i+2],p[r],p[r+1],p[r+2])),HL=hd(I.l,I.lr),HR_=hd(I.r,I.rr),FL=mul(root,E(p[28],p[29],p[30],p[31],p[32],0)),FR=mul(root,E(p[33],p[34],p[35],p[36],p[37],0)),RK=mul(lf?HL:HR_,E(0,0,0,p[I.k],p[I.k+1],p[I.k+2]));
   const put=(i,m)=>{for(let k=0;k<12;k++)B[i*12+k]=m[k];};put(0,root);put(1,TT);put(2,H);put(3,HL);put(4,HR_);put(5,FL);put(6,FR);put(7,RK);if(this.L.it){const h=lf?HR_:HL,q=Float32Array.from(root);q[3]=h[3];q[7]=h[7];q[11]=h[11];put(10,q);}
   const O=[root[3],root[7],root[11]],rel=m=>{const q=Float32Array.from(m);q[3]-=O[0];q[7]-=O[1];q[11]-=O[2];return q;};/* hair and cloth follow the body, not the road */if(dt===undefined||!this.lagH){this.lagH=rel(H);this.vH=new Float32Array(12);this.lagT=rel(TT);this.vT=new Float32Array(12);}
   else{const d=Math.min(dt,.033);const sp=this.O?[0,1,2].map(i=>clamp((O[i]-this.O[i])/Math.max(dt,.004),-3,3)*-.022*s):[0,0,0];this.O=O;for(const[l,v,m]of[[this.lagH,this.vH,rel(H)],[this.lagT,this.vT,rel(TT)]])for(let k=0;k<12;k++){const g_=k%4===3?sp[k>>2]:0;v[k]+=((m[k]+g_-l[k])*170-v[k]*13)*d;l[k]+=v[k]*d;}}
   const abs_=l=>{const q=Float32Array.from(l);q[3]+=O[0];q[7]+=O[1];q[11]+=O[2];return q;};put(9,abs_(this.lagH));put(8,abs_(this.lagT));
   const tube=(i,a,b,dir,L0,k)=>{const d=[b[0]-a[0],b[1]-a[1],b[2]-a[2]],l=Math.hypot(...d),q=k*Math.sqrt(Math.max(0,(L0*s)**2-l*l))+.03*s;T.set(a,i*9);T.set([(a[0]+b[0])/2+dir[0]*q,(a[1]+b[1])/2+dir[1]*q,(a[2]+b[2])/2+dir[2]*q],i*9+3);T.set(b,i*9+6);this.Tr[i]=s*clamp(Math.sqrt(L0*s/Math.max(l,.01)),.74,1.05);},ax=(m,x,y,z)=>G3.norm([m[0]*x+m[1]*y+m[2]*z,m[4]*x+m[5]*y+m[6]*z,m[8]*x+m[9]*y+m[10]*z]);
-  tube(0,pt(T0,.33*bw,.635,0),pt(HL,0,.02,0),ax(T0,.8,-.45,-.45),.82,.55);tube(1,pt(T0,-.33*bw,.635,0),pt(HR_,0,.02,0),ax(T0,-.8,-.45,-.45),.82,.55);
-  const z=p[I.sit]?[.5,.7]:[.18,1];tube(2,pt(T0,.24*hw,-.05,0),pt(FL,0,.05,-.02),ax(root,z[0],0,z[1]),.56*lg,.62);tube(3,pt(T0,-.24*hw,-.05,0),pt(FR,0,.05,-.02),ax(root,-z[0],0,z[1]),.56*lg,.62);this.H=H;this.HR=lf?HL:HR_;this.HF=lf?HR_:HL;this.RK=RK;this.root=root;this.T0=T0;return this;}
+  tube(0,pt(T0,.33*bw,.635*ty,0),pt(HL,0,.02,0),ax(T0,.8,-.45,-.45),.82*ty,.55);tube(1,pt(T0,-.33*bw,.635*ty,0),pt(HR_,0,.02,0),ax(T0,-.8,-.45,-.45),.82*ty,.55);
+  const z=p[I.sit]?[.5,.7]:[.18,1];tube(2,pt(T0,.23*hw,-.04,0),pt(FL,0,.05,-.02),ax(root,z[0],0,z[1]),.72*lg,.62);tube(3,pt(T0,-.23*hw,-.04,0),pt(FR,0,.05,-.02),ax(root,-z[0],0,z[1]),.72*lg,.62);this.H=H;this.HR=lf?HL:HR_;this.HF=lf?HR_:HL;this.RK=RK;this.root=root;this.T0=T0;return this;}
  face(md,o={}){const L=this.L,m=MOOD[md]||MOOD.smile,F=this.F,G=this.G,open=o.open??1,gx=o.gx||0,gy=o.gy||0,rest='e_'+(L.ey||'dot'),ex=m[0];const eye=(i,s)=>{let c=ex==='W'?(s>0?'e_happy':rest):ex?'e_'+ex:rest;const live=c===rest||ex==='angry'||ex==='sadlid'||ex==='wide'||ex==='half';const[u,v]=cellUV(c);F.set([u,v,live?gx:0,live?-gy:0],i*4);G.set([0,s>0?1:-1,live?1/Math.max(.07,open):1,0],i*4);};eye(0,-1);eye(1,1);
   const[bu,bv]=cellUV('b_'+(L.br||'normal')),a=m[2]||0,h=(m[3]||0)+(o.brow||0);F.set([bu,bv,0,h],8);G.set([a,-1,1,0],8);F.set([bu,bv,0,h],12);G.set([-a,1,1,0],12);const q=m[1]||MOUTHOLD[L.m]||L.m||'smile',[mu,mv]=cellUV('m_'+(MOUTHS.includes(q)||MOUTHX.includes(q)?q:'smile'));F.set([mu,mv,0,0],16);G.set([0,1,1/(o.talk||1),0],16);return this;}}
 const poseAt=(name,t=0,v=0,out)=>{const p=out||new Float32Array(PN);p.set(REST);const m=MOVE[name]||MOVE.stand;m[1](p,m[0]?Math.min(t,m[0]):t,v);return p;};
@@ -4363,7 +4450,7 @@ class Actor{constructor(L,o={}){this.L=L;this.rig=new Rig(L);this.v=L.mi??o.v??h
   this.bt-=dt;if(this.bt<-.13)this.bt=1.6+Math.random()*3.6;const o=this.bt<0?ab(this.bt+.065)/.065:1;this.rig.pose(this.p,this.R,dt);this.rig.face(this.mood||MOVE[this.mv]?.[2]||'smile',{open:o,gx:this.p[41]+(this.gx||0),gy:this.p[42]+(this.gy||0),brow:this.p[43],talk:this.talk});return this;}
  draw(o){G3.mesh(meshOf(this.L),this.rig,o);}}
 /* ---- still pictures, used by every small avatar in the app ---- */
-const CAMS={full:[1.80,4.10,420,520],bust:[2.40,2.02,252,252],face:[2.46,1.66,208,208],head:[2.62,2.34,288,288],tall:[2.78,3.0,288,288],half:[1.95,2.90,420,420]};
+const CAMS={full:[2.02,4.55,420,520],bust:[2.66,2.10,252,252],face:[2.74,1.72,208,208],head:[2.88,2.40,288,288],tall:[3.04,3.05,288,288],half:[2.20,3.10,420,420]};
 const POSEOLD={stand:'stand',up:'up'};
 function shotCanvas(L,{pose='stand',crop='full',h=520,shirt,mood,gear=true,yaw,t,v,light,zoom=1,cy}={}){const C_=CAMS[crop]||CAMS.full,w=Math.round(h*C_[2]/C_[3]),c=document.createElement('canvas');c.width=w;c.height=h;let Q=L;if(shirt||!gear||crop==='face'||crop==='bust'||crop==='head'||crop==='tall'){Q={...L};if(shirt){Q.t=shirt;delete Q.t2;}if(!gear||crop!=='full')delete Q.g;}
  if(!G3.S.ok){flatFace(c,Q,mood);return c;}const m=meshOf(Q),r=new Rig(Q),p=poseAt(pose==='stand'?'idle':pose,t??(crop==='full'?1.1:0),v??0);if(Q.it&&HOLDM.has(pose==='stand'?'idle':pose))holdP(p,1);r.pose(p,{x:0,y:0,z:0,yaw:yaw??(crop==='full'?-.16:.12),s:1});r.face(mood||(pose==='up'?'happy':'smile'),{});const k=Math.min(h<200?2:1.5,2048/Math.max(h,w)),H=C_[1]/zoom,d=H/2/Math.tan(8*Math.PI/180),y=(cy??C_[0]);G3.begin(w*k,h*k,{light:light||'studio'});G3.cam([0,y+d*.085,d],[0,y,0],{fov:16});G3.mesh(m,r);const x=c.getContext('2d');x.imageSmoothingQuality='high';G3.copy(x,0,0,w,h);return c;}
@@ -4496,9 +4583,11 @@ function avMakeMesh(fn){
   for(let j=0;j<=nv;j++){
    const rf=[],rb=[],vf=j/nv;
    for(let i=0;i<=nu;i++){
-    const uf=i/nu,p=fn(uf,vf),pu=fn(Math.min(1,uf+.01),vf),pv=fn(uf,Math.min(1,vf+.01));
-    let n=G3.norm(G3.cross([pv[0]-p[0],pv[1]-p[1],pv[2]-p[2]],[pu[0]-p[0],pu[1]-p[1],pu[2]-p[2]]));
-    if(!Number.isFinite(n[0]))n=[0,0,1];
+    const uf=i/nu,p=fn(uf,vf),d=.005;
+    const p0u=closeU?p:(uf>1-d?fn(uf-d,vf):p),p1u=closeU?fn((uf+d)%1,vf):(uf>1-d?p:fn(uf+d,vf));
+    const p0v=vf>1-d?fn(uf,vf-d):p,p1v=vf>1-d?p:fn(uf,vf+d);
+    let n=G3.norm(G3.cross([p1v[0]-p0v[0],p1v[1]-p0v[1],p1v[2]-p0v[2]],[p1u[0]-p0u[0],p1u[1]-p0u[1],p1u[2]-p0u[2]]));
+    if(!(G3.len(n)>.1))n=[0,0,1];
     const tap=Math.sin(Math.PI*clamp(vf*.88+.08,0,1)),th=(typeof thick==='function'?thick(uf,vf):thick)*tap*.5,sw=swFn?swFn(uf,vf):0,a=ao*(.75+.25*(1-vf*.4));
     const sf=typeof slot==='function'?slot(uf,vf,p):slot,sb=typeof slotBack==='function'?slotBack(uf,vf,p):(slotBack??sf);
     rf.push(v(p[0]+n[0]*th,p[1]+n[1]*th,p[2]+n[2]*th,n[0],n[1],n[2],sf,a,sw));
@@ -4837,24 +4926,44 @@ function avBuildMeshes(){
  /* a_chain: Athletic Gold Court Chain & Pendant (Bone 1 torso space!) */
  M.a_chain=avMakeMesh(b=>{
   const pts=[];
-  for(let i=0;i<=20;i++){const a=i/20*Math.PI*2,x=Math.sin(a)*.245,f=Math.cos(a),z=f>0?f*.33:f*.23,y=.74-(f>0?Math.pow(f,1.6)*.22:0);pts.push([x,y,z]);}
-  b.lock(pts,.022,.022,{steps:24,slot:4,bulge:1});
-  b.ball(0,.49,.355,.052,.064,.026,{slot:0});
+  for(let i=0;i<=20;i++){const a=i/20*Math.PI*2,x=Math.sin(a)*.255,f=Math.cos(a),z=f>0?f*.38:f*.25,y=.76-(f>0?Math.pow(f,1.6)*.20:0);pts.push([x,y,z]);}
+  b.lock(pts,.020,.020,{steps:22,slot:4,bulge:1});
+  b.ball(0,.54,.41,.048,.058,.024,{slot:0});
  });
  /* a_clasp: Iron Monarch Twin Golden Cloak Clasps & Collar Tunic Trim (Bone 1 torso space!) */
  M.a_clasp=avMakeMesh(b=>{
   for(const s of[-1,1]){
-   b.ball(s*.23,.65,.34,.085,.085,.036,{slot:4,nu:14,nv:8});
-   b.ring(s*.23,.65,.355,.065,.018,{slot:0,nu:14,nv:6});
+   b.ball(s*.24,.66,.39,.082,.082,.034,{slot:4,nu:12,nv:7});
+   b.ring(s*.24,.66,.405,.062,.016,{slot:0,nu:12,nv:6});
   }
-  b.lock([[-.21,.64,.36],[0,.58,.39],[.21,.64,.36]],.026,.026,{steps:8,slot:4,bulge:1});
+  b.lock([[-.22,.65,.41],[0,.59,.44],[.22,.65,.41]],.024,.024,{steps:8,slot:4,bulge:1});
  });
 
  /* ---------- FEMALE & PAIR-UNIFORM SCULPTED TOPS (Bone 1 torso space: y=-0.06..0.94) ---------- */
+ /* t_polof: Female Cropped Athletic Polo Shirt (shorter cropped waist hem + crisp folded collar & V-placket) */
+ M.t_polof=avMakeMesh(b=>{
+  b.sheet((u,v)=>{
+   const a=u*Math.PI*2,sa=Math.sin(a),ca=Math.cos(a),y=G3.mix(.14,.76,v);
+   const w=G3.mix(.46,.45,v)-.035*Math.sin(v*Math.PI),d=G3.mix(.38,.365,v);
+   return[sa*w,y,ca*d];
+  },26,12,{thick:.036,slot:0},true);
+  /* Crisp folded polo collar */
+  b.sheet((u,v)=>{
+   const a=u*Math.PI*2,sa=Math.sin(a),ca=Math.cos(a),r=G3.mix(.24,.33,v),y=G3.mix(.82,.72,v)-(ca>0?.04*v:0);
+   return[sa*r,y,ca*r*.92];
+  },20,4,{thick:.028,slot:1},true);
+  /* Front polo placket & buttons */
+  b.lock([[-.06,.74,.34],[0,.56,.40],[.06,.74,.34]],.026,.022,{steps:8,slot:1,bulge:1});
+  b.ball(0,.68,.385,.022,.022,.018,{slot:2,nu:8,nv:6});
+  b.ball(0,.60,.405,.022,.022,.018,{slot:2,nu:8,nv:6});
+  /* Cropped contrast bottom hem band */
+  b.ring(0,.145,0,.445,.024,{slot:1,nu:22,nv:6});
+ });
+
  /* t_slam: Sculpted Women's Slam Racerback V-Bodice with crisp contrast V-neck trim (Camille orange/white dress) */
  M.t_slam=avMakeMesh(b=>{
   b.sheet((u,v)=>{
-   const a=u*Math.PI*2,sa=Math.sin(a),ca=Math.cos(a),y=G3.mix(-.06,.75,v);
+   const a=u*Math.PI*2,sa=Math.sin(a),ca=Math.cos(a),y=G3.mix(-.04,.75,v);
    const topCut=ca>0?.19*Math.exp(-((sa/.34)**2)):.16*(1-Math.exp(-((sa/.32)**2)));
    const yy=Math.min(y,.76-topCut*G3.ss(.62,1,v));
    const w=G3.mix(.515,.455,v)-.055*Math.sin(v*Math.PI),d=G3.mix(.405,.365,v);
@@ -4868,7 +4977,7 @@ function avBuildMeshes(){
  /* t_alex125: Color-blocked high mock-neck half-zip athletic bodice (royal indigo left, periwinkle right, black diagonal waist, volt lime armhole piping, white front zip) */
  M.t_alex125=avMakeMesh(b=>{
   b.sheet((u,v)=>{
-   const a=u*Math.PI*2,sa=Math.sin(a),ca=Math.cos(a),y=G3.mix(-.04,.77,v);
+   const a=u*Math.PI*2,sa=Math.sin(a),ca=Math.cos(a),y=G3.mix(-.02,.77,v);
    const w=G3.mix(.515,.455,v)-.055*Math.sin(v*Math.PI),d=G3.mix(.405,.365,v);
    return[sa*w,y,ca*d];
   },32,16,{thick:.036,slot:(uf,vf,p)=>{
@@ -4884,7 +4993,7 @@ function avBuildMeshes(){
   }},true);
   /* High standing mock-neck collar */
   b.sheet((u,v)=>{
-   const a=u*Math.PI*2,r=G3.mix(.27,.245,v);
+   const a=u*Math.PI*2,r=G3.mix(.26,.235,v);
    return[Math.sin(a)*r,.74+v*.15,Math.cos(a)*r*.92];
   },18,5,{thick:.032,slot:(uf,vf,p)=>p[0]<0?0:1},true);
   /* Front center half-zip line + pull */
@@ -4896,18 +5005,38 @@ function avBuildMeshes(){
   }
  });
 
- /* b_alex125: 3-panel color-blocked flared athletic tennis skirt (light periwinkle left, jet black center front, royal indigo right) */
+ /* b_alex125: Sporty shorter 3-panel color-blocked flared tennis skirt (light periwinkle left, jet black center front, royal indigo right) */
  M.b_alex125=avMakeMesh(b=>{
   b.sheet((u,v)=>{
-   const a=u*Math.PI*2,sa=Math.sin(a),ca=Math.cos(a),y=G3.mix(-.30,.12,v);
-   const flare=1-v,pleat=.028*flare*Math.sin(a*12);
-   const rw=.49+flare*.28+pleat,rd=.40+flare*.25+pleat;
+   const a=u*Math.PI*2,sa=Math.sin(a),ca=Math.cos(a),y=G3.mix(-.14,.14,v);
+   const flare=(1-v)**1.45,pleat=.022*(1-v)*Math.sin(a*12);
+   const rw=.455+flare*.19+pleat,rd=.385+flare*.16+pleat;
    return[sa*rw,y,ca*rd];
-  },32,10,{thick:.034,slot:(uf,vf,p)=>{
+  },32,10,{thick:.030,slot:(uf,vf,p)=>{
    const[x,,z]=p;
    if(z>0&&x>-.20&&x<.20)return 2;
    return x<0?1:0;
   }},true);
+ });
+
+ /* b_pleat: Modern hip-hugging short athletic knife-pleat tennis skirt (hugs waist/hips/glutes on upper yoke, crisp pleats at hem) */
+ M.b_pleat=avMakeMesh(b=>{
+  b.sheet((u,v)=>{
+   const a=u*Math.PI*2,sa=Math.sin(a),ca=Math.cos(a),y=G3.mix(-.13,.15,v);
+   const low=Math.max(0,(.68-v)/.68),flare=low**1.35,pleat=.026*low*Math.sin(a*16);
+   const rw=.45+flare*.18+pleat,rd=.38+flare*.15+pleat;
+   return[sa*rw,y,ca*rd];
+  },36,10,{thick:.028,slot:(uf,vf)=>vf>.80?1:0},true);
+ });
+
+ /* b_skirt: Sleek form-fitting short A-line court skort (hugs hips & glutes cleanly, subtle athletic hem trim) */
+ M.b_skirt=avMakeMesh(b=>{
+  b.sheet((u,v)=>{
+   const a=u*Math.PI*2,sa=Math.sin(a),ca=Math.cos(a),y=G3.mix(-.12,.15,v);
+   const low=Math.max(0,(.65-v)/.65),flare=low**1.4;
+   const rw=.45+flare*.14,rd=.38+flare*.12;
+   return[sa*rw,y,ca*rd];
+  },28,9,{thick:.028,slot:(uf,vf)=>vf<.14||vf>.82?1:0},true);
  });
 }
 
@@ -5662,8 +5791,8 @@ let PLAYERS=[
  mk('ed','Ed Morales','M','C+','',3.20,0,14,0,50,52,lk_(4,'side',5,4,{f:'beard',gc:CLO[0]}),'#BFF1E9','Taguig','nt')];
 const XPL=new Map();/* people who are not in the player lists: the maker of the app, Rizal showcase stars, and pretend tournament players */
 XPL.set('kev',mk('kev','Kev','M','C+','3.5',3.4,3.4,20,20,55,60,lk_(3,'side',0,1,{e:'specs',m:'open',t:'#26304F'}),'#CBEA3C','Naga City','',['owner']));
-XPL.set('alex',mk('alex','Alex','F','A+','4.0',4.85,3.80,42,0,78,320,{gn:'F',bt:'slim',tall:1.035,hd:'L',s:'#C98C5E',fs:'oval',n:'button',ey:'almond',ez:.10,eh:.02,br:'arch',brc:'#17151C',m:'grin',bl:1,h:'alexpony',hc:'#17151C',hc2:'#1E1A26',hc3:'#2D2736',hs:.48,hv:0,hl:0,hat:'',a:['hoops','chain'],ac:{hoops:'#E8EEF5',chain:'#F2C14E'},wb:'#6B60E8',tape:1,tt:'u_slam',t:'#3E2EE6',t2:'#9E96F5',t3:'#D8F53C',tp:'',sh:'#E2F64B',sh2:'#161820',sh3:'#D8F53C',so:'#161820',g:'racket',gk:'tour',gc:'#252A33',gc2:'#D8F53C',gr:'#FFFFFF',s1:'#222630',s2:'#222630',dp:'#D8F53C'},'#C6BEFF','Manila',''));
-XPL.set('camille',mk('camille','Camille','F','A+','4.0',4.82,3.75,40,0,76,310,{gn:'F',bt:'slim',tall:.995,hd:'',s:'#D89C6E',fs:'heart',n:'up',ey:'amber',ez:.12,br:'arch',brc:'#2E1B16',m:'grin',mk:['dimples'],bl:1,h:'camipony',hc:'#4A3020',hc2:'#1DA852',hc3:'#9A6D3E',hs:.46,hv:0,hl:0,hat:'visor',hatc:'#FF6400',hatc2:'#FF6400',a:['hoops','chain'],ac:{hoops:'#F2C14E',chain:'#F2C14E'},wb:'#FF6400',tt:'u_pro',t:'#FF6400',t2:'#FFFFFF',tp:'',sh:'#FFFFFF',sh2:'#181C24',sh3:'#FFFFFF',so:'#FFFFFF',g:'racket',gk:'classic',gc:'#428BE8',gc2:'#152442',gr:'#FFFFFF',s1:'#232B3A',s2:'#232B3A',dp:'#152442'},'#FFD1A8','Manila',''));
+XPL.set('alex',mk('alex','Alex','F','A+','4.0',4.85,3.80,42,0,78,320,{gn:'F',bt:'slim',bw:14,tall:1.06,leg:1.04,hd:'L',s:'#C98C5E',fs:'oval',n:'button',ey:'pinoy',ez:.10,eh:.02,br:'arch',brc:'#17151C',m:'grin',bl:1,h:'alexpony',hc:'#17151C',hc2:'#1E1A26',hc3:'#2D2736',hs:.48,hv:0,hl:0,hat:'',a:['hoops','chain'],ac:{hoops:'#E8EEF5',chain:'#F2C14E'},wb:'#6B60E8',tape:1,tt:'u_slam',t:'#3E2EE6',t2:'#9E96F5',t3:'#D8F53C',tp:'',shk:'run',shb:'nyke',sh:'#E2F64B',sh2:'#161820',sh3:'#D8F53C',so:'#161820',g:'racket',gk:'tour',gc:'#252A33',gc2:'#D8F53C',gr:'#FFFFFF',s1:'#222630',s2:'#222630',dp:'#D8F53C'},'#C6BEFF','Manila',''));
+XPL.set('camille',mk('camille','Camille','F','A+','4.0',4.82,3.75,40,0,76,310,{gn:'F',bt:'slim',bw:18,tall:1.01,leg:1.03,hd:'',s:'#D89C6E',fs:'heart',n:'up',ey:'amber',ez:.12,br:'arch',brc:'#2E1B16',m:'grin',mk:['dimples'],bl:1,h:'camipony',hc:'#4A3020',hc2:'#1DA852',hc3:'#9A6D3E',hs:.46,hv:0,hl:0,hat:'visor',hatc:'#FF6400',hatc2:'#FF6400',a:['hoops','chain'],ac:{hoops:'#F2C14E',chain:'#F2C14E'},wb:'#FF6400',tt:'u_pro',t:'#FF6400',t2:'#FFFFFF',tp:'',shk:'shoe',shb:'adidaz',sh:'#FFFFFF',sh2:'#181C24',sh3:'#FFFFFF',so:'#FFFFFF',g:'racket',gk:'classic',gc:'#428BE8',gc2:'#152442',gr:'#FFFFFF',s1:'#232B3A',s2:'#232B3A',dp:'#152442'},'#FFD1A8','Manila',''));
 const PL=id=>PLAYERS.find(p=>p.id===id||p.n===id)||XPL.get(id)||null,nick=id=>PL(id)?.nick||id;
 PL('carlo').strikes=1;PL('ivy').strikes=3;PL('ivy').st='paused';PL('sam').strikes=4;PL('sam').st='banned';PL('ken').strikes=1;PL('migs').wallet=850;PL('tess').wallet=850;PL('mae').wallet=550;PL('migs').gp=340;
 let ME='migs';/* who is using the app now; log in and sign up change it */
@@ -6251,7 +6380,7 @@ const scoreStrip=(c,o={})=>{const S=c.S,m=c.m,s=S?shown(S):['0','0'],pk=c.sp==='
 /* ---------- parts3.js ---------- */
 /* ===== shared parts of version 2.1: posters, face to face, live podium, live courts in cards ===== */
 /* richer looks for the sample players */
-{const X={migs:{h:'pomp',tt:'polo',t2:'#FFC21F',lg:'tg',gk:'tour',gc2:'#1B2C5E',s1:'#FFC21F',s2:'#FFFFFF',wb:'#FFFFFF',bk:'shorts'},ana:{h:'wavy',tt:'tee',lg:'sp_racket',bk:'skirt',b:'#FFFFFF',a:['studs']},paolo:{gb:'sw_racket',gbc:'#E8283C',wb:'#FFC21F',tt:'zip'},kat:{h:'hipony',b:'#FFFFFF',bk:'skirt',tp:'side',t2:'#FFFFFF',a:['hoops']},leo:{h:'slick',lg:'pinas',t2:'#FFFFFF',wb:'#1B2C5E'},rob:{h:'fade',tt:'tank',wb:'#FFFFFF'},joy:{h:'lob',lg:'sw_water',a:['studs']},jeric:{h:'messy',tp:'waves',t2:'#FFFFFF',t3:'#FFC21F'},tess:{h:'space',b:'#5A2FC4'},bong:{lh:'tg',h:'crop',f:'goatee',tp:'stripes',t2:'#FFFFFF'},bea:{h:'pig',tp:'sun',t2:'#FFC21F',t3:'#FFFFFF'},nico:{h:'curtain'},carlo:{h:'two',a:['towel']},mae:{h:'tbraid',lg:'sp_bread'},ivy:{h:'bangs',hc2:'#FF9BC2'},sam:{h:'dreads'},ria:{h:'sbraid',tp:'sash',t2:'#FFFFFF',gp:'waves',gc2:'#FFFFFF'},dan:{h:'under',tt:'polo'},ken:{h:'spiky',gp:'bolt',gc2:'#1B2C5E'},lia:{h:'afro',hc:'#5A2F1D',a:['hoops']},gio:{cb:1,h:'mullet'},amina:{gp:'banig',gc2:'#FF7FB4',sl:'long'},mark:{h:'wolf',f:'stubble'},pia:{h:'long',lh:'sw_coffee'},toni:{h:'bun',tp:'dots',t2:'#FFFFFF'},rex:{h:'mohawk',hc2:'#FF5563'},abby:{h:'half',tt:'vee',lg:'sp_gym',bk:'leggings'},paul:{h:'caesar'},carla:{h:'curly',tp:'zigzag',t2:'#FFFFFF'},jun:{h:'rows',lg:'sw_gym'},hana:{h:'bobb'},ed:{h:'manbun',tt:'polo'}};for(const p of PLAYERS)if(X[p.id])Object.assign(p.look,X[p.id]);}
+{const X={migs:{h:'pomp',tt:'polo',t2:'#FFC21F',lg:'',gk:'tour',gc2:'#1B2C5E',s1:'#FFC21F',s2:'#FFFFFF',wb:'#FFFFFF',bk:'shorts',shb:'nyke'},ana:{h:'wavy',tt:'tee',lg:'',bk:'pleat',b:'#FFFFFF',a:['studs'],shb:'asicks'},paolo:{wb:'#FFC21F',tt:'zip',shb:'adidaz'},kat:{h:'hipony',b:'#FFFFFF',bk:'pleat',tp:'side',t2:'#FFFFFF',a:['hoops'],shb:'oncourt'},leo:{h:'slick',t2:'#FFFFFF',wb:'#1B2C5E'},rob:{h:'fade',tt:'tank',wb:'#FFFFFF'},joy:{h:'lob',a:['studs']},jeric:{h:'messy',tp:'waves',t2:'#FFFFFF',t3:'#FFC21F'},tess:{h:'space',b:'#5A2FC4'},bong:{h:'crop',f:'goatee',tp:'stripes',t2:'#FFFFFF'},bea:{h:'pig',tp:'sun',t2:'#FFC21F',t3:'#FFFFFF'},nico:{h:'curtain'},carlo:{h:'two',a:['towel']},mae:{h:'tbraid'},ivy:{h:'bangs',hc2:'#FF9BC2'},sam:{h:'dreads'},ria:{h:'sbraid',tp:'sash',t2:'#FFFFFF',gp:'waves',gc2:'#FFFFFF'},dan:{h:'under',tt:'polo'},ken:{h:'spiky',gp:'bolt',gc2:'#1B2C5E'},lia:{h:'afro',hc:'#5A2F1D',a:['hoops']},gio:{cb:1,h:'mullet'},amina:{gp:'banig',gc2:'#FF7FB4',sl:'long'},mark:{h:'wolf',f:'stubble'},pia:{h:'long'},toni:{h:'bun',tp:'dots',t2:'#FFFFFF'},rex:{h:'mohawk',hc2:'#FF5563'},abby:{h:'half',tt:'vee',bk:'leggings'},paul:{h:'caesar'},carla:{h:'curly',tp:'zigzag',t2:'#FFFFFF'},jun:{h:'rows'},hana:{h:'bobb'},ed:{h:'manbun',tt:'polo'}};for(const p of PLAYERS)if(X[p.id])Object.assign(p.look,X[p.id]);}
 /* ---- a live court in a card ---- */
 const courtFull=c=>{if(c?.cs||c?.cc)return c;const v=c?.ev&&VN(EV(c.ev)?.v),q=v?.courts.find(x=>x.n===c.n);return q?{...c,sf:q.sf,cs:q.cs,cc:q.cc,txt:q.txt,sp:c.sp||q.sp}:c||{};};
 const evSpons=e=>spEv(e).map(s=>s.id);
@@ -6348,7 +6477,7 @@ const aiJSON=t=>{const s=String(t),a=s.indexOf('{'),b=s.lastIndexOf('}');if(a<0|
 P['hq-ai']=()=>{const L=[...AIL].sort((a,b)=>b.d-a.d),pg=pageOf(L,'aip',8),K=Object.keys(AIK),u=aiUsed(),c=sum(AIL.filter(a=>a.d>-30),a=>aiCost(a.in,a.out)),own=PL(ME).roles.includes('owner');
  return phd('AI use','AI runs only when the owner presses a button and types the password.','')+`<div class="grid g4 keep">${stat('chip',aiN(u),'Tokens this month')}${stat('coins',aiPeso(c),'Price this month')}${stat('castle',AIL.filter(a=>a.k==='venue'&&a.st==='ok').length,'Venue designs')}${stat('videoi',AIL.filter(a=>a.k==='shots'&&a.st==='ok').length,'Matches checked')}</div>
  <div class="hg a"><section class="board"><div class="bh">${ic('clipboard',40)}<h2>Every use</h2><span class="cnt">${L.length}</span></div><div class="tw"><table class="tbl"><thead><tr><th>What</th><th class="hidem">Who</th><th>Tokens</th><th class="hidem">Price</th><th>Result</th></tr></thead><tbody>${pg.rows.map(a=>`<tr data-k="${a.id}"><td><span class="row">${ic(AIK[a.k][2],36)}<span style="min-width:0"><b class="el" style="display:block">${a.t}</b><small class="mut el" style="display:block">${esc(a.s)}, ${fS(day(a.d))}</small></span></span></td><td class="hidem">${nick(a.by)}</td><td class="num nw">${a.in+a.out?aiN(a.in+a.out):'0'}</td><td class="num nw hidem">${a.in+a.out?aiPeso(aiCost(a.in,a.out)):'Free'}</td><td>${pill({ok:'Done',sample:'Sample',stop:'Stopped',bad:'No answer'}[a.st],{ok:'leaf',sample:'sea',stop:'',bad:'coral'}[a.st])}</td></tr>`).join('')}</tbody></table></div>${pg.nav}</section>
- <section class="board"><div class="bh">${ic('gear',40)}<h2>Limits and price</h2></div>${aiMeter()}<div class="grid g2 keep">${fld('Most tokens a month',inp(AIC.cap,'aic:cap',{t:'number',a:'min="0" step="50000"'+(own?'':' disabled')}))}${fld('Pesos for 1 dollar',inp(AIC.fx,'aic:fx',{t:'number',a:'min="1" step="0.5"'}))}${fld('Dollars, 1 million in',inp(AIC.in,'aic:in',{t:'number',a:'min="0" step="0.1"'}))}${fld('Dollars, 1 million out',inp(AIC.out,'aic:out',{t:'number',a:'min="0" step="0.1"'}))}</div><small class="mut bf">Model: ${esc(AIC.m)}. Studio 4-digit PIN: <b>${esc(AIC.pin||'2026')}</b>. Check prices before going live.</small><div class="grid g2 keep">${btn('Password','aipwc','w',{i:'lock-simple'})}${btn('4-digit PIN','aipinc','w',{i:'sparkle'})}</div></section></div>
+ <section class="board"><div class="bh">${ic('gear',40)}<h2>Limits and price</h2></div>${aiMeter()}<div class="grid g2 keep">${fld('Most tokens a month',inp(AIC.cap,'aic:cap',{t:'number',a:'min="0" step="50000"'+(own?'':' disabled')}))}${fld('Pesos for 1 dollar',inp(AIC.fx,'aic:fx',{t:'number',a:'min="1" step="0.5"'}))}${fld('Dollars, 1 million in',inp(AIC.in,'aic:in',{t:'number',a:'min="0" step="0.1"'}))}${fld('Dollars, 1 million out',inp(AIC.out,'aic:out',{t:'number',a:'min="0" step="0.1"'}))}</div><small class="mut bf">Model: ${esc(AIC.m)}. Studio 4-digit PIN: <b>${esc(AIC.pin||'2026')}</b>. Check prices before going live.</small><div class="grid g2 keep">${btn('Password','aipwc','w',{i:'lock-simple'})}${btn('4-digit PIN','aipinc','w',{i:'sparkle'})}</div>${own?`<div class="bf">${btn('Open AI 3D Avatar Studio','avStudio','sun w',{i:'sparkle'})}</div>`:''}</section></div>
  <div class="tip leaf">${ic('scale',40)}<span><b>Never AI:</b> matches in the queue, draws, raffles, ratings, scores and money. Those are open rules that anyone can check.</span></div>`;};META['hq-ai']={app:'hq',title:'AI use'};
 Object.assign(A,{aic(v,k){const n=+v;if(!(n>=0))return;AIC[k]=n;store.set('aicfg',AIC);clearTimeout(A.aic.t);A.aic.t=setTimeout(()=>{toast('Saved','ok','gear');log('AI','Changed the AI limits',k==='cap'?aiN(n)+' tokens a month':k+': '+n);upd();},700);},
  aipwc(){dlg({title:'Change the admin password',icon:'lock',body:`${fld('Password now','<input class="inp" type="password" id="apw0" autocomplete="off">')}${fld('New password','<input class="inp" type="password" id="apw1" autocomplete="off">','6 letters or more')}<div class="tip sea">${ic('info',34)}<span>Only for this prototype. Do not use a password that you use anywhere else.</span></div>`,foot:btn('Save the password','aipwc2','go w')});},
@@ -6660,7 +6789,7 @@ function drawStory(x,W,H,o){const S=o.sp?[shadeHex(o.sp.c1,-.05),shadeHex(o.sp.c
 
 /* ---------- me.js ---------- */
 /* ===== My account ===== */
-const MNAV=[['me','Home','jeep'],['me-tickets','Tickets','ticket'],['me-matches','Matches','chartup'],['me-wallet','Wallet','wallet'],['me-store','Reward Store','chest'],['me-badges','Stamps','star'],['me-look','Avatar','crew'],['me-gear','Rackets','racketi'],['me-chats','Chats','chat'],['me-alerts','Alerts','bell'],['me-details','Details','clipboard'],['me-strikes','Strikes','cards'],['me-privacy','Privacy','lock']];
+const MNAV=[['me','Home','jeep'],['me-tickets','Tickets','ticket'],['me-matches','Matches','chartup'],['me-wallet','Wallet','wallet'],['me-store','Avatar Store','chest'],['me-badges','Stamps','star'],['me-look','Avatar','crew'],['me-gear','Rackets','racketi'],['me-chats','Chats','chat'],['me-alerts','Alerts','bell'],['me-details','Details','clipboard'],['me-strikes','Strikes','cards'],['me-privacy','Privacy','lock']];
 const MeU=()=>PL(ME);
 /* small red numbers on Chats and Alerts */
 const meUn=k=>{const n=k==='me-chats'?sum(Object.entries(CT.un).filter(([e])=>!CT.mute[e]&&EV(e)?.joined?.includes(ME)),x=>x[1]):k==='me-alerts'?ALERTS.filter(a=>a.un).length:0;return n?`<span class="bdg">${n>9?'9+':n}</span>`:'';};
@@ -6689,9 +6818,32 @@ P['me-matches']=()=>{U.mmS??='tennis';const p=MeU(),sp=U.mmS,M_=matchesOf(ME).fi
 const kcard=(k,o={})=>`<${o.do?'button':'div'} class="kc ${o.on?'on':''} ${k.on===false?'off':''}" style="--k:${k.col}" ${o.do?`data-do="${o.do}" aria-pressed="${!!o.on}"`:''}><b class="nw el">${k.n}</b><span class="kci">${ic(k.ic,o.s||92)}</span><small>${k.q}</small>${o.x||''}</${o.do?'button':'div'}>`;
 /* wallet */
 P['me-wallet']=()=>{const p=MeU();return mhd('Wallet','Credit from cancelled games. Use it for any game.')+`<div class="grid side"><section class="board"><div class="bh">${ic('scroll',38)}<h2>What happened</h2></div>${WAL.map(w=>`<div class="li">${ic(w.amt>0?'coins':'ticket',42)}<span class="f1"><b style="display:block;line-height:1.3">${w.n}</b><small class="mut">${w.d?fD(day(w.d)):'Today'}</small></span><b class="num nw ${w.amt>0?'up':''}" style="font-size:19px">${w.amt>0?'+':''}${peso(w.amt)}</b></div>`).join('')}</section><aside class="col gap20"><section class="board walb">${ic('wallet',120)}<small>You have</small><b class="num">${peso(p.wallet)}</b><span class="pill mango">${peso(Math.min(p.wallet,850))} ends on ${fD(day(100))}</span>${lk('Use it on a game','play','sun w')}</section><div class="tip sea">${ic('info',38)}<span>Credit lasts 4 months. It can’t be turned into cash.</span></div></aside></div>`;};META['me-wallet']={app:'me',title:'Wallet'};
-/* reward store: a sari-sari store */
+/* reward & avatar store: featured superhero & tour collections + sari-sari prizes */
 let CODES=[{c:'R-7K2M9Q',n:'Cold drink',d:-6,st:'Used'}];
-P['me-store']=()=>{const p=MeU(),pg=pageOf(REWARDS.filter(r=>r.on),'rsp',8);return `<section class="store"><div class="awn"></div><div class="stoh"><h1 class="ltr big">G! Reward Store</h1><span class="gpb">${ic('gcoin',54)}<b class="num">${p.gp}</b><small>G points</small></span></div><div class="grid g4 keep stg2">${pg.rows.map(r=>{const can=p.gp>=r.p&&r.stock!==0;return `<div class="rw ${can?'':'no'}"><span class="rwi">${ic(r.ic,92)}${r.stock!==null?pill(r.stock+' left'):''}</span><b class="el">${r.n}</b><small class="cl2 mut">${r.d}</small><small class="mut nw el rwb">${r.by}</small><button class="btn s w ${can?'sun':''}" data-do="redeem:${r.id}" ${can?'':`aria-disabled="true" data-why="You need ${r.p-p.gp} more points"`}>${ic('gcoin',22)}${r.p}</button></div>`;}).join('')}</div>${pg.nav}</section><div class="grid g2" style="margin-top:22px">${board('Ways to earn','gcoin',WAYS.map(w=>`<div class="li">${ic(w[0],42)}<span class="f1"><b>${w[1]}</b><small class="mut" style="display:block">${w[2]}</small></span></div>`).join('')+`<div class="row bf">${btn('Invite a friend','inv','go',{i:'user-plus'})}</div>`)}${board('My codes','ticket',CODES.map(c=>`<div class="li">${ic('ticket',42)}<span class="f1"><b class="num" style="font-size:18px">${c.c}</b><small class="mut" style="display:block">${c.n}</small></span>${pill(c.st,c.st==='Ready'?'leaf':'')}</div>`).join('')+`<p class="mut sm">Show a code to the host to get your prize.</p>`)}</div>`;};META['me-store']={app:'me',title:'Reward Store'};
+function stColCard(d){
+ const lock=!owned(d),cl=colOf(d.col),base=lookOf(ME),L={...base,...d.look,a:d.look.a||[],mk:base.mk};
+ const pic=d.cat==='gear'?gearPic(d.look,220,d.n):d.cat==='bg'?`<img class="stcol-bgimg" alt="${esc(d.n)}" src="${bgURL(d.bg,210,260)}">`:d.cat==='hat'||d.cat==='hair'?lookThumb({...L,...(d.cat==='hair'?{hat:''}:{})},{crop:'head',h:220},d.n):lookThumb(L,{crop:'full',h:260,pose:'star',t:1},d.n);
+ const stBg=bgURL(d.by?'sp:'+d.by+'!':cl.bg||'city',220,260);
+ return `<article class="stcol-card"><div class="stcol-pic" style="background-image:url(${stBg})">${pic}<span class="stcol-tag">${pill(lock?howTxt(d):'Free',lock?'mango':'leaf')}</span>${dropEnd(d)&&lock?`<span class="stcol-left nw">${dropEnd(d)}</span>`:''}</div>
+  <b>${esc(d.n)}</b><small class="mut">${d.got?d.got+' players':esc(cl.n)}</small>
+  <div class="stcol-acts">${lock?`${btn('Unlock','wget:'+d.id,'sun s f1')}${btn('Try','stWear:'+d.id,'s')}`:btn('Wear it','stWear:'+d.id,'go s w',{i:'hangeri'})}</div></article>`;}
+function stColsView(){
+ U.stC??=COLLS[0]?.id||'doom26';
+ const cid=U.stC==='all'||COLLS.some(c=>c.id===U.stC)?U.stC:(COLLS[0]?.id||'all');
+ const tabs=[...COLLS.map(c=>[c.id,c.n,DROPS.filter(d=>(d.col||'partner')===c.id&&dropLive(d)).length,c.ic]),['all','All items',DROPS.filter(dropLive).length,'hangeri']];
+ const showCols=cid==='all'?COLLS:[colOf(cid)];
+ return `<div class="stcol-tabs hs" role="tablist">${tabs.map(([id,n,cnt,icon])=>`<button role="tab" aria-selected="${cid===id}" class="stcol-tab nw ${cid===id?'on':''}" data-do="stCol:${id}">${ic(icon||'star',22)}<span>${esc(n)}</span><span class="bdg">${cnt}</span></button>`).join('')}</div>`
+  +showCols.map(c=>{const items=DROPS.filter(d=>(d.col||'partner')===c.id&&dropLive(d));if(!items.length)return '';
+   return `<div class="stcol-sec"><div class="stcol-hero" style="--cc:${c.c};background-image:linear-gradient(125deg,rgba(14,24,56,.88),rgba(14,24,56,.54)),url(${bgURL(c.bg||'city',960,320)})"><div class="stcol-htxt"><span class="stcol-pill nw">${ic(c.ic||'star',20)} ${esc(c.tag||'COLLECTION')}</span><h2>${esc(c.n)}</h2><p>${esc(c.d)}</p></div><div class="stcol-hact">${c.id==='replica99'?`<div class="row wrap gap6">${btn('Match Alex 99%','stTwin:alex','sun s')}${btn('Match Camille 99%','stTwin:camille','s')}</div>`:''}${btn('Open in Wardrobe','goCol:'+c.id,'go s',{i:'hangeri'})}</div></div>
+    <div class="stcol-grid">${items.map(stColCard).join('')}</div></div>`;}).join('');}
+P['me-store']=()=>{U.stT??='cols';const p=MeU(),pg=pageOf(REWARDS.filter(r=>r.on),'rsp',8);
+ return `<section class="store"><div class="awn"></div><div class="stoh"><div><h1 class="ltr big">Avatar & Reward Store</h1><p class="stcol-sub">Featured superhero replicas, tour kits, branded shoes and court rewards.</p></div><span class="gpb">${ic('gcoin',54)}<b class="num">${p.gp}</b><small>G points</small></span></div>
+ <div class="stcol-sw">${seg('stT',[['cols','Avatar Collections'],['prizes','Prizes & Perks']])}</div>
+ ${U.stT==='cols'?stColsView():`<div class="grid g4 keep stg2">${pg.rows.map(r=>{const can=p.gp>=r.p&&r.stock!==0;return `<div class="rw ${can?'':'no'}"><span class="rwi">${ic(r.ic,92)}${r.stock!==null?pill(r.stock+' left'):''}</span><b class="el">${r.n}</b><small class="cl2 mut">${r.d}</small><small class="mut nw el rwb">${r.by}</small><button class="btn s w ${can?'sun':''}" data-do="redeem:${r.id}" ${can?'':`aria-disabled="true" data-why="You need ${r.p-p.gp} more points"`}>${ic('gcoin',22)}${r.p}</button></div>`;}).join('')}</div>${pg.nav}`}</section>
+ <div class="grid g2" style="margin-top:22px">${board('Ways to earn','gcoin',WAYS.map(w=>`<div class="li">${ic(w[0],42)}<span class="f1"><b>${w[1]}</b><small class="mut" style="display:block">${w[2]}</small></span></div>`).join('')+`<div class="row bf">${btn('Invite a friend','inv','go',{i:'user-plus'})}</div>`)}${board('My codes','ticket',CODES.map(c=>`<div class="li">${ic('ticket',42)}<span class="f1"><b class="num" style="font-size:18px">${c.c}</b><small class="mut" style="display:block">${c.n}</small></span>${pill(c.st,c.st==='Ready'?'leaf':'')}</div>`).join('')+`<p class="mut sm">Show a code to the host to get your prize.</p>`)}</div>`;};META['me-store']={app:'me',title:'Avatar Store'};
+A.stCol=id=>{U.stC=id;sfx('move');upd();};
+A.stWear=id=>{const d=DROPS.find(x=>x.id===id);if(!d)return;LK();wPush();if(d.cat==='bg'&&d.bg)U.lkB=d.bg;else for(const k in d.look)U.lk[k]=d.look[k];U.lkC='sets';U.lkS.sets=d.col||'all';U.lkM='star';U.lkP=(U.lkP||0)+1;sfx('win');toast((owned(d)?'Wearing ':'Trying on ')+d.n,'ok','hangeri');go('me-look');};
+A.stTwin=id=>{A.wtwin(id);go('me-look');};
 A.redeem=id=>{const r=REWARDS.find(x=>x.id===id),p=MeU();ask('Get '+r.n+'?',`This uses ${r.p} of your ${p.gp} G points. You get a code to show the host.`,'Yes, get it',()=>{p.gp-=r.p;if(r.stock)r.stock--;const c='R-'+FAIR.newSeed().slice(0,6).toUpperCase();CODES.unshift({c,n:r.n,d:0,st:'Ready'});log('Rewards','Player took a prize',r.n+' '+c);confetti();dlg({title:'Here is your code',icon:r.ic,body:`<div class="ctr col">${ic(r.ic,130,'bob')}<b class="num" style="font-size:36px">${c}</b><p class="mut">Show it to the host to get your ${r.n.toLowerCase()}.</p></div>`,foot:btn('Got it','close','go w')});sfx('win');upd();},{icon:r.ic});};
 A.inv=()=>toast('Your invite link is copied: tarag.ph/i/migs','ok','crew');
 P['me-badges']=()=>{const K=KUDOS.map((k,i)=>({...k,got:[6,0,2,9,1,3,8,0,0,2,1,0,4,1,0,5,0,0,7,1][i]})).filter(k=>k.got).sort((a,b)=>b.got-a.got);U.bdT??='st';return mhd('Stamps and badges','Stamps for playing, badges for titles, kudos from players.',seg('bdT',[['st','Stamps',10],['vb','<span class="vbn">Venue badges</span><span class="vbc">Badges</span>',badgesOf(ME)],['ku','Kudos',44]]))+(U.bdT==='vb'?badgeCase(ME):U.bdT==='st'?birdCards(ME)+stampGrid(BADGES):`<div class="grid g5 keep">${K.map(k=>kcard(k,{x:`<span class="kcn num">${k.got}</span>`})).join('')}</div>`);};META['me-badges']={app:'me',title:'Stamps'};
@@ -6727,26 +6879,38 @@ const HATS_=[['No hat',{hat:'',cb:0}],['Cap',{hat:'cap',cb:0}],['Reverse cap',{h
 const IDLEN=['Calm','Boxer','Cool','Racket flip','Big stretch','Watch check','Warm up','Ball bounce','Groove'],WINM=[['jump','Jump for joy'],['star','Star pose'],['pump','Fist pump'],['dance','Dance'],['guitar','Racket guitar'],['flex','Flex'],['spin','Spin'],['trophy','Hold the cup']],LOSEM=[['sad','Head down'],['cry','Cry'],['shrug','Shrug']],PICKM=[['star','Star pose'],['guitar','Racket guitar'],['flex','Flex'],['spin','Spin'],['point','Point and wink'],['bow','Bow'],['wave','Wave']];
 const MOODN=[['','Smile','smile'],['happy','Happy','happy'],['joy','Yes!','joy'],['focus','Focus','focus'],['wink','Wink','wink'],['wow','Wow','wow'],['love','Love','love'],['sad','Sad','sad'],['cry','Cry','cry']];
 /* ---- released avatar collections & partner items. hosts manage them in HQ > Avatar items ---- */
-const COLLS=[
- {id:'replica99',n:'99% Replica',tag:'MANILA 125 TOUR',ic:'trophy',bg:'court',c:'#E83E6B',d:'Center-court kits, sculpted tour ponytails and pro frames inspired by Alex vs Camille at Rizal Memorial.'},
- {id:'summer26',n:'Summer 2026',tag:'SEASON RELEASE',ic:'sun',bg:'sunset',c:'#FF8A2B',d:'Breathable baywalk pair uniforms, wrap skorts, tropical wave prints and UV shields for Manila heat.'},
- {id:'doom26',n:'Iron Monarch',tag:'HERO COLLECTION',ic:'shield',bg:'city',c:'#125E3F',d:'Brushed titanium faceplate mask, emerald armored cowl hood, golden cloak clasps and steel tour frame.'},
+let COLLS=[
+ {id:'doom26',n:'Doomsday Heroes',tag:'SUPERHERO REPLICA',ic:'shield',bg:'city',c:'#125E3F',d:'Avengers: Doomsday inspired hero replicas — Doctor Iron emerald armor, Mark-85 crimson suit, Star Captain, Thunder God, Web Slinger & Shadow King.'},
+ {id:'replica99',n:'99% Replica',tag:'MANILA 125 TOUR',ic:'trophy',bg:'court',c:'#3E2EE6',d:'Center-court kits, sculpted tour ponytails and pro frames modeled from Alex vs Camille at Rizal Memorial.'},
+ {id:'shoes26',n:'Pro Shoe Locker',tag:'COURT FOOTWEAR',ic:'shoe',bg:'comic',c:'#17AEE8',d:'Branded court shoes inspired by tour favorites: NYKE, A-SICKS, ADIDAZ, ON-COURT, NEW COURT & BABO-PRO.'},
+ {id:'summer26',n:'Summer 2026',tag:'SEASON RELEASE',ic:'sun',bg:'sunset',c:'#FF8A2B',d:'Breathable baywalk kits, cropped polos, wrap skorts, tropical wave prints and UV shields for Manila heat.'},
  {id:'partner',n:'Partners & Fiesta',tag:'CLUB & BRANDS',ic:'gift',bg:'fiesta',c:'#8450F2',d:'Partner drops, tournament rewards and Filipino heritage outfits.'}];
-const colOf=id=>COLLS.find(c=>c.id===id)||COLLS[3];
+const colOf=id=>COLLS.find(c=>c.id===id)||COLLS[COLLS.length-1];
 let DROPS=[
+ /* Doomsday Heroes (Avengers: Doomsday inspired superhero replicas — original spoof names, zero copyright logos) */
+ {id:'c_doom1',n:'Doctor Iron',by:'',col:'doom26',cat:'sets',look:{hat:'doomhood',cb:0,hatc:'#125E3F',hatc2:'#0B3D28',e:'doommask',ec:'#B4C0D0',lc:'#141824',a:['cape','clasp'],ac:{cape:'#125E3F',clasp:'#FFC83D'},tt:'u_doom',tp:'',t:'#2B3344',t2:'#125E3F',t3:'#FFC83D',b:'#1B2230',b2:'#125E3F',wb:'#8D99AE',shk:'high',sh:'#2B3344',sh2:'#8D99AE',sh3:'#125E3F',g:'racket',gk:'tour',gc:'#7E8B9E',gc2:'#125E3F',gr:'#1B2230',s1:'#43C435',s2:'#B4C0D0',dp:'#FFC83D'},how:['free'],from:-4,to:240,max:0,got:214,st:'live'},
+ {id:'c_iron',n:'Mark-85 Armor',by:'',col:'doom26',cat:'sets',look:{hat:'',cb:0,e:'shield',ec:'#FFC21F',lc:'#38BDF8',a:['clasp'],ac:{clasp:'#38BDF8'},tt:'zip',tp:'block',t:'#C91E32',t2:'#F5B82E',t3:'#38BDF8',b:'#991526',bk:'pants',b2:'#F5B82E',wb:'#F5B82E',shk:'high',shb:'nyke',sh:'#C91E32',sh2:'#F5B82E',sh3:'#38BDF8',g:'racket',gk:'tour',gc:'#C91E32',gc2:'#F5B82E',gr:'#FFFFFF',s1:'#38BDF8',s2:'#F5B82E',dp:'#38BDF8'},how:['free'],from:-4,to:240,max:0,got:192,st:'live'},
+ {id:'c_cap',n:'Star Captain',by:'',col:'doom26',cat:'sets',look:{hat:'cap',cb:0,hatc:'#1B4FD8',hatc2:'#FFFFFF',e:'',a:[],tt:'jersey',tp:'stripes',t:'#1B4FD8',t2:'#FFFFFF',t3:'#D92638',b:'#162C6B',bk:'pants',b2:'#D92638',wb:'#D92638',shk:'high',shb:'adidaz',sh:'#D92638',sh2:'#FFFFFF',sh3:'#1B4FD8',g:'paddle',gk:'round',gc:'#D92638',gc2:'#1B4FD8',gr:'#FFFFFF',gp:'dots',gb:''},how:['free'],from:-4,to:240,max:0,got:176,st:'live'},
+ {id:'c_thor',n:'Thunder God',by:'',col:'doom26',cat:'sets',look:{hat:'',cb:0,h:'layered',hc:'#E5B85B',hc2:'#8397B3',e:'',a:['cape','clasp'],ac:{cape:'#C91E32',clasp:'#D4DEEC'},tt:'zip',tp:'side',t:'#252D3D',t2:'#94A3B8',t3:'#38BDF8',b:'#1A202C',bk:'pants',b2:'#94A3B8',wb:'#64748B',shk:'high',sh:'#252D3D',sh2:'#C91E32',sh3:'#94A3B8',g:'racket',gk:'wide',gc:'#94A3B8',gc2:'#38BDF8',gr:'#5A3420',s1:'#38BDF8',s2:'#FFFFFF',dp:'#38BDF8'},how:['gp',120],from:-4,to:240,max:150,got:98,st:'live'},
+ {id:'c_spidey',n:'Web Slinger',by:'',col:'doom26',cat:'sets',look:{hat:'',cb:0,e:'shield',ec:'#181C24',lc:'#FFFFFF',a:[],tt:'zip',tp:'zigzag',t:'#DF2035',t2:'#1B4FD8',t3:'#181C24',b:'#1B4FD8',bk:'leggings',b2:'#DF2035',wb:'#DF2035',shk:'high',shb:'nyke',sh:'#DF2035',sh2:'#1B4FD8',sh3:'#FFFFFF'},how:['gp',100],from:-4,to:240,max:200,got:144,st:'live'},
+ {id:'c_panther',n:'Shadow King',by:'',col:'doom26',cat:'sets',look:{hat:'',cb:0,e:'rect',ec:'#161822',lc:'#8450F2',a:['chain'],ac:{chain:'#D4DEEC'},tt:'zip',tp:'bolt',t:'#161822',t2:'#8450F2',t3:'#CBD5E1',b:'#12141C',bk:'pants',b2:'#8450F2',wb:'#8450F2',shk:'run',shb:'babopro',sh:'#161822',sh2:'#8450F2',sh3:'#CBD5E1'},how:['gp',140],from:-4,to:240,max:120,got:83,st:'live'},
+ {id:'c_doom3',n:'Doom Steel 98',by:'',col:'doom26',cat:'gear',look:{g:'racket',gk:'tour',gc:'#7E8B9E',gc2:'#125E3F',gr:'#1B2230',s1:'#43C435',s2:'#B4C0D0',dp:'#FFC83D',gb:''},how:['free'],from:-4,to:240,max:0,got:95,st:'live'},
  /* 99% Pro Replica Collection (WTA 125 Manila inspired) */
- {id:'c_alex',n:'Alex 125 Set',by:'',col:'replica99',cat:'sets',look:{h:'alexpony',hc:'#17151C',hc2:'#1E1A26',hc3:'#2D2736',hat:'',e:'',a:['hoops','chain'],ac:{hoops:'#E8EEF5',chain:'#F2C14E'},wb:'#6B60E8',tape:1,tt:'u_slam',tp:'',t:'#3E2EE6',t2:'#9E96F5',t3:'#D8F53C',lg:'',sh:'#E2F64B',sh2:'#161820',sh3:'#D8F53C',so:'#161820',g:'racket',gk:'tour',gc:'#252A33',gc2:'#D8F53C',gr:'#FFFFFF',s1:'#222630',s2:'#222630',dp:'#D8F53C',gb:''},how:['free'],from:-10,to:365,max:0,got:184,st:'live'},
- {id:'c_cami',n:'Camille 125',by:'',col:'replica99',cat:'sets',look:{h:'camipony',hc:'#4A3020',hc2:'#1DA852',hc3:'#9A6D3E',hat:'visor',cb:0,hatc:'#FF6400',hatc2:'#FF6400',e:'',a:['hoops','chain'],ac:{hoops:'#F2C14E',chain:'#F2C14E'},wb:'#FF6400',tt:'u_pro',tp:'',t:'#FF6400',t2:'#FFFFFF',lg:'',sh:'#FFFFFF',sh2:'#181C24',sh3:'#FFFFFF',so:'#FFFFFF',g:'racket',gk:'classic',gc:'#428BE8',gc2:'#152442',gr:'#FFFFFF',s1:'#232B3A',s2:'#232B3A',dp:'#152442',gb:''},how:['free'],from:-10,to:365,max:0,got:149,st:'live'},
+ {id:'c_alex',n:'Alex 125 Set',by:'',col:'replica99',cat:'sets',look:{h:'alexpony',hc:'#17151C',hc2:'#1E1A26',hc3:'#2D2736',hat:'',e:'',a:['hoops','chain'],ac:{hoops:'#E8EEF5',chain:'#F2C14E'},wb:'#6B60E8',tape:1,tt:'u_slam',tp:'',t:'#3E2EE6',t2:'#9E96F5',t3:'#D8F53C',lg:'',shk:'run',shb:'nyke',sh:'#E2F64B',sh2:'#161820',sh3:'#D8F53C',so:'#161820',g:'racket',gk:'tour',gc:'#252A33',gc2:'#D8F53C',gr:'#FFFFFF',s1:'#222630',s2:'#222630',dp:'#D8F53C',gb:''},how:['free'],from:-10,to:365,max:0,got:184,st:'live'},
+ {id:'c_cami',n:'Camille 125',by:'',col:'replica99',cat:'sets',look:{h:'camipony',hc:'#4A3020',hc2:'#1DA852',hc3:'#9A6D3E',hat:'visor',cb:0,hatc:'#FF6400',hatc2:'#FF6400',e:'',a:['hoops','chain'],ac:{hoops:'#F2C14E',chain:'#F2C14E'},wb:'#FF6400',tt:'u_pro',tp:'',t:'#FF6400',t2:'#FFFFFF',lg:'',shk:'shoe',shb:'adidaz',sh:'#FFFFFF',sh2:'#181C24',sh3:'#FFFFFF',so:'#FFFFFF',g:'racket',gk:'classic',gc:'#428BE8',gc2:'#152442',gr:'#FFFFFF',s1:'#232B3A',s2:'#232B3A',dp:'#152442',gb:''},how:['free'],from:-10,to:365,max:0,got:149,st:'live'},
  {id:'c_aero',n:'Aero Spin 98',by:'',col:'replica99',cat:'gear',look:{g:'racket',gk:'tour',gc:'#252A33',gc2:'#D8F53C',gr:'#FFFFFF',s1:'#222630',s2:'#222630',dp:'#D8F53C',gb:'',gbc:''},how:['free'],from:-10,to:365,max:0,got:162,st:'live'},
  {id:'c_drive',n:'Drive Blue 100',by:'',col:'replica99',cat:'gear',look:{g:'racket',gk:'classic',gc:'#428BE8',gc2:'#152442',gr:'#FFFFFF',s1:'#232B3A',s2:'#232B3A',dp:'#152442',gb:'',gbc:''},how:['free'],from:-10,to:365,max:0,got:131,st:'live'},
+ /* Pro Shoe Locker (Spoof Branded Court Shoes) */
+ {id:'s_nyke',n:'NYKE Vapor 12',by:'',col:'shoes26',cat:'sets',look:{shk:'run',shb:'nyke',sh:'#E2F64B',sh2:'#161820',sh3:'#D8F53C',so:'#161820'},how:['free'],from:-10,to:365,max:0,got:152,st:'live'},
+ {id:'s_asicks',n:'A-SICKS Gel 9',by:'',col:'shoes26',cat:'sets',look:{shk:'run',shb:'asicks',sh:'#FFFFFF',sh2:'#0EA5A4',sh3:'#FF5563',so:'#FFFFFF'},how:['free'],from:-10,to:365,max:0,got:139,st:'live'},
+ {id:'s_adidaz',n:'ADIDAZ Barri X',by:'',col:'shoes26',cat:'sets',look:{shk:'shoe',shb:'adidaz',sh:'#FFFFFF',sh2:'#181C24',sh3:'#E5EAF2',so:'#FFFFFF'},how:['free'],from:-10,to:365,max:0,got:128,st:'live'},
+ {id:'s_on',n:'ON-COURT Ace',by:'',col:'shoes26',cat:'sets',look:{shk:'run',shb:'oncourt',sh:'#F8FAFC',sh2:'#38BDF8',sh3:'#FFC21F',so:'#FFFFFF'},how:['gp',60],from:-10,to:365,max:0,got:84,st:'live'},
+ {id:'s_nc',n:'NEW COURT 996',by:'',col:'shoes26',cat:'sets',look:{shk:'shoe',shb:'newcourt',sh:'#1E3A5F',sh2:'#CBD5E1',sh3:'#FFFFFF',so:'#FFFFFF'},how:['gp',60],from:-10,to:365,max:0,got:71,st:'live'},
+ {id:'s_babo',n:'BABO-PRO Jet',by:'',col:'shoes26',cat:'sets',look:{shk:'run',shb:'babopro',sh:'#232836',sh2:'#D8F53C',sh3:'#17AEE8',so:'#232836'},how:['gp',75],from:-10,to:365,max:0,got:63,st:'live'},
  /* Summer 2026 Collection */
- {id:'c_sum1',n:"Summer '26 Kit",by:'',col:'summer26',cat:'sets',look:{hat:'visor',cb:0,hatc:'#FFFFFF',hatc2:'#12BFA8',e:'shield',ec:'#FFFFFF',lc:'#17AEE8',tt:'u_tropics',tp:'waves',t:'#FF6B4A',t2:'#12BFA8',t3:'#FFC21F',b:'#FFF6E8',b2:'#12BFA8',wb:'#FFFFFF',sh:'#FFFFFF',sh2:'#FF6B4A',sh3:'#12BFA8'},how:['free'],from:-5,to:180,max:0,got:112,st:'live'},
- {id:'c_sum2',n:'Baywalk Breeze',by:'',col:'summer26',cat:'sets',look:{hat:'bucket',cb:0,hatc:'#FFF3C9',hatc2:'#12BFA8',e:'browline',ec:'#3A2320',lc:'#20264A',tt:'u_club',tp:'',t:'#12BFA8',t2:'#FFF3C9',t3:'#FFC21F',b:'#FFFFFF',b2:'#12BFA8',sh:'#FFFFFF',sh2:'#12BFA8',it:'buko'},how:['free'],from:-5,to:180,max:0,got:87,st:'live'},
+ {id:'c_sum1',n:'Summer 26 Kit',by:'',col:'summer26',cat:'sets',look:{hat:'visor',cb:0,hatc:'#FFFFFF',hatc2:'#12BFA8',e:'shield',ec:'#FFFFFF',lc:'#17AEE8',tt:'u_tropics',tp:'waves',t:'#FF6B4A',t2:'#12BFA8',t3:'#FFC21F',b:'#FFF6E8',b2:'#12BFA8',wb:'#FFFFFF',shk:'run',shb:'asicks',sh:'#FFFFFF',sh2:'#FF6B4A',sh3:'#12BFA8'},how:['free'],from:-5,to:180,max:0,got:112,st:'live'},
+ {id:'c_sum2',n:'Baywalk Polo',by:'',col:'summer26',cat:'sets',look:{hat:'bucket',cb:0,hatc:'#FFF3C9',hatc2:'#12BFA8',e:'browline',ec:'#3A2320',lc:'#20264A',tt:'polo',tp:'',t:'#12BFA8',t2:'#FFF3C9',t3:'#FFC21F',b:'#FFFFFF',bk:'pleat',b2:'#12BFA8',shk:'run',shb:'oncourt',sh:'#FFFFFF',sh2:'#12BFA8',it:'buko'},how:['free'],from:-5,to:180,max:0,got:87,st:'live'},
  {id:'c_sum3',n:'Coral Wave 100',by:'',col:'summer26',cat:'gear',look:{g:'racket',gk:'wide',gc:'#12BFA8',gc2:'#FF6B4A',gr:'#FFFFFF',s1:'#FFC21F',s2:'#FFFFFF',dp:'#FF6B4A',gb:''},how:['gp',80],from:-5,to:180,max:0,got:46,st:'live'},
- /* Iron Monarch (Dr. Doom / Hero Inspired Collection) */
- {id:'c_doom1',n:'Iron Monarch',by:'',col:'doom26',cat:'sets',look:{hat:'doomhood',cb:0,hatc:'#125E3F',hatc2:'#0B3D28',e:'doommask',ec:'#B4C0D0',lc:'#141824',a:['cape','clasp'],ac:{cape:'#125E3F',clasp:'#FFC83D'},tt:'u_doom',tp:'',t:'#2B3344',t2:'#125E3F',t3:'#FFC83D',b:'#1B2230',b2:'#125E3F',wb:'#8D99AE',shk:'high',sh:'#2B3344',sh2:'#8D99AE',sh3:'#125E3F',g:'racket',gk:'tour',gc:'#7E8B9E',gc2:'#125E3F',gr:'#1B2230',s1:'#43C435',s2:'#B4C0D0',dp:'#FFC83D'},how:['free'],from:-4,to:240,max:0,got:168,st:'live'},
- {id:'c_doom2',n:'Monarch Guard',by:'',col:'doom26',cat:'sets',look:{hat:'',cb:0,h:'slick',hc:'#8D96A8',e:'doommask',ec:'#C9D3E6',lc:'#141824',a:['clasp','chain'],ac:{clasp:'#FFC83D',chain:'#FFC83D'},tt:'u_club',tp:'',t:'#125E3F',t2:'#8D99AE',t3:'#FFC83D',b:'#26304F',b2:'#8D99AE',wb:'#125E3F',shk:'high',sh:'#26304F',sh2:'#FFC83D'},how:['gp',120],from:-4,to:240,max:100,got:42,st:'live'},
- {id:'c_doom3',n:'Doom Steel 98',by:'',col:'doom26',cat:'gear',look:{g:'racket',gk:'tour',gc:'#7E8B9E',gc2:'#125E3F',gr:'#1B2230',s1:'#43C435',s2:'#B4C0D0',dp:'#FFC83D',gb:''},how:['free'],from:-4,to:240,max:0,got:95,st:'live'},
  /* Partner & Fiesta Drops */
  {id:'d1',n:'Kapihan hat',by:'coffee',col:'partner',cat:'hat',look:{hat:'bucket',cb:0,hatc:'#6B3516',hatc2:'#FF9A3D'},how:['play','mp8'],from:-9,to:12,max:0,got:41,st:'live'},
  {id:'d2',n:'Hub Pro',by:'racket',col:'partner',cat:'sets',look:{hat:'knot',cb:0,hatc:'#E8283C',tt:'tee',tp:'sash',t:'#FFFFFF',t2:'#E8283C',t3:'#FFC21F',lg:'',b:'#1B2C5E',bk:'shorts',sh:'#E8283C',sh2:'#FFFFFF',wb:'#E8283C',g:'racket',gk:'tour',gc:'#E8283C',gc2:'#FFFFFF',s1:'#FFC21F',s2:'#FFFFFF',gb:'sw_racket',gbc:'#E8283C'},how:['gp',150],from:-20,to:40,max:100,got:63,st:'live'},
@@ -6758,7 +6922,7 @@ let DROPS=[
  {id:'d8',n:'Araw shirt',by:'bread',col:'partner',cat:'wear',look:{tt:'tee',tp:'sun',t:'#FFC21F',t2:'#FF7A1F',t3:'#FFFFFF',lg:'',lb:'sp_bread'},how:['code','PANDESAL'],from:-5,to:25,max:200,got:75,st:'live'},
  {id:'d9',n:'Barong night',by:'',col:'partner',cat:'sets',look:{tt:'barong',tp:'',t:'#FFF6E2',lg:'',b:'#26304F',bk:'pants',sh:'#26304F',sh2:'#FFC83D',hat:'',cb:0},how:['games',20],from:-60,to:400,max:0,got:19,st:'live'},
  {id:'d10',n:'Fiesta terno',by:'',col:'partner',cat:'sets',look:{tt:'terno',tp:'',t:'#FF5563',t2:'#FFC21F',lg:'',b:'#CF2A45',bk:'skirt',hat:'flower',cb:0,hatc:'#FFC21F',a:['hoops'],sh:'#FFC83D'},how:['games',20],from:-60,to:400,max:0,got:22,st:'live'},
- {id:'d11',n:'Pasko set',by:'',col:'partner',cat:'sets',look:{hat:'santa',cb:0,hatc:'#E0263C',hatc2:'#FFFFFF',tt:'zip',tp:'',t:'#E0263C',t2:'#FFFFFF',lg:'tg',b:'#1F9130',bk:'pants',sh:'#26304F'},how:['free'],from:-9,to:12,max:0,got:130,st:'live'},
+ {id:'d11',n:'Pasko set',by:'',col:'partner',cat:'sets',look:{hat:'santa',cb:0,hatc:'#E0263C',hatc2:'#FFFFFF',tt:'zip',tp:'',t:'#E0263C',t2:'#FFFFFF',lg:'',b:'#1F9130',bk:'pants',sh:'#26304F'},how:['free'],from:-9,to:12,max:0,got:130,st:'live'},
  {id:'d12',n:'Winner wings',by:'',col:'partner',cat:'extra',look:{a:['wings']},how:['win','smash'],from:-60,to:90,max:4,got:3,st:'live'},
  {id:'d13',n:'Hub red frame',by:'racket',col:'partner',cat:'gear',look:{g:'racket',gk:'tour',gc:'#E8283C',gc2:'#1B2C5E',gr:'#FFFFFF',s1:'#FFC21F',s2:'#FFC21F',gb:'sw_racket',gbc:'#E8283C'},how:['gp',90],from:-20,to:40,max:0,got:34,st:'live'},
  {id:'d14',n:'Buko paddle',by:'buko',col:'summer26',cat:'gear',look:{g:'paddle',gk:'round',gc:'#1FB96B',gc2:'#E9FFD6',gr:'#26304F',gp:'leaves',gb:'sw_buko',gbc:''},how:['gp',90],from:0,to:20,max:50,got:18,st:'live'},
@@ -6796,19 +6960,15 @@ const bgCv=(id,w,h)=>{const c=document.createElement('canvas');c.width=w;c.heigh
 const bgURL=(id,w=420,h=560)=>{const s=id.startsWith('sp:')&&spons(id.slice(3).replace('!','')),k='bg'+id+w+'x'+h+(s?s.c1+s.n+(s.img?.length||0):'');return lazy(k,w,h,()=>bgCv(id,w,h));};
 const bgOf=p=>{const P_=typeof p==='string'?PL(p):p;return P_.bgd||BGS_[hash(P_.id)%9][0];};
 /* ---- the big live avatar. camera moves to the part you change. drag to turn ---- */
-const DCAM={face:[2.40,2.3,2.05],hair:[2.52,2.8,2.35],hat:[2.62,3.0,2.65],body:[1.80,4.5,3.2],pair:[1.82,4.75,4.55],feet:[1.0,2.7,1.9]};
-const pairMate=L=>{const fem=L.gn==='F',femH=new Set(['alexpony','camipony','sleekpony','bubble','curtpony','long','wavy','bangs','half','clong','pig','sbraid','tbraid','hime','layered','sidewave','tuckbob','wispy','claw','lowbun','bun']),mascH=new Set(['buzz','crop','edgar','ivy','caesar','fade','side','slick','quiff','pomp','flat','under']);
- return{...L,gn:fem?'M':'F',f:fem?L.f:'',h:fem?(femH.has(L.h)?'quiff':L.h||'quiff'):(mascH.has(L.h)?'sleekpony':L.h||'sleekpony'),a:(L.a||[]).filter(x=>!fem||!['samp','pearls','dangle','sclip','hoops'].includes(x))};};
-SCN.dress=o=>{const a=new Actor(lookFor(o.p),{move:o.move||'idle',mood:o.mood||null}),b=new Actor(pairMate(lookFor(o.p)),{move:'idle',mood:o.mood||null});let cy=(DCAM[o.pair?'pair':o.f]||DCAM.body)[0],H0=(DCAM[o.pair?'pair':o.f]||DCAM.body)[1],W0=(DCAM[o.pair?'pair':o.f]||DCAM.body)[2],spin=0,vel=0,drag=null,rest=0,tx=0,gx=0;const yaw0=()=>o.back?Math.PI-.35:o.f==='body'||!o.f?-.18:-.10;let yw=yaw0();
- const syncB=L=>{const m=pairMate(L),r=b.rig;b.L=m;b.rig=new Rig(m);for(const k of['lagH','vH','lagT','vT'])if(r[k])b.rig[k]=r[k];};
- return{a,b,pick:1,fps:55,set(n){if(JSON.stringify(n.p)!==JSON.stringify(o.p)){const r=a.rig;a.L=n.p;a.v=n.p.mi??a.v;a.rig=new Rig(n.p);for(const k of['lagH','vH','lagT','vT'])a.rig[k]=r[k];syncB(n.p);}else if(n.pair&&!o.pair)syncB(n.p);if(n.move!==o.move||n.pop!==o.pop){a.play(n.move||'idle',{force:1,loop:!MOVE[n.move||'idle']?.[0],then:'idle'});b.play(n.move||'idle',{force:1,loop:!MOVE[n.move||'idle']?.[0],then:'idle'});}a.mood=b.mood=n.mood||null;o=n;return true;},
- frame(t,dt,w,h){const pr=!!o.pair,q=DCAM[pr?'pair':o.f]||DCAM.body,k=dt?Math.min(1,dt*6):1;cy+=(q[0]-cy)*k;H0+=(q[1]-H0)*k;W0+=(q[2]-W0)*k;gx+=(tx-gx)*k;if(!drag){spin+=vel*dt;vel*=Math.pow(.05,dt);rest+=dt;if(rest>2.4){spin=((spin+Math.PI)%PI2+PI2)%PI2-Math.PI;spin+=(0-spin)*Math.min(1,dt*2.5);}}yw+=(yaw0()-yw)*k;
-  const fem=a.L.gn==='F';a.R.x=pr?(fem?-.64:.64):0;a.gx=gx*.05;a.R.yaw=(pr?(fem?.14:-.14):yw)+spin+gx*.12;a.tick(dt);
-  if(pr){b.R.x=fem?.64:-.64;b.gx=gx*.05;b.R.yaw=(fem?-.14:.14)+spin+gx*.12;b.tick(dt);}
+const DCAM={face:[2.66,2.35,2.05],hair:[2.78,2.85,2.35],hat:[2.88,3.05,2.65],body:[2.02,4.85,3.25],feet:[.58,1.82,1.42]};
+SCN.dress=o=>{const a=new Actor(lookFor(o.p),{move:o.move||'idle',mood:o.mood||null});let cy=(DCAM[o.f]||DCAM.body)[0],H0=(DCAM[o.f]||DCAM.body)[1],W0=(DCAM[o.f]||DCAM.body)[2],spin=0,vel=0,drag=null,rest=0,tx=0,gx=0;const yaw0=()=>o.back?Math.PI-.35:o.f==='body'||!o.f?-.18:-.10;let yw=yaw0();
+ return{a,pick:1,fps:55,set(n){if(JSON.stringify(n.p)!==JSON.stringify(o.p)){const r=a.rig;a.L=n.p;a.v=n.p.mi??a.v;a.rig=new Rig(n.p);for(const k of['lagH','vH','lagT','vT'])a.rig[k]=r[k];}if(n.move!==o.move||n.pop!==o.pop)a.play(n.move||'idle',{force:1,loop:!MOVE[n.move||'idle']?.[0],then:'idle'});a.mood=n.mood||null;o=n;return true;},
+ frame(t,dt,w,h){const q=DCAM[o.f]||DCAM.body,k=dt?Math.min(1,dt*6):1;cy+=(q[0]-cy)*k;H0+=(q[1]-H0)*k;W0+=(q[2]-W0)*k;gx+=(tx-gx)*k;if(!drag){spin+=vel*dt;vel*=Math.pow(.05,dt);rest+=dt;if(rest>2.4){spin=((spin+Math.PI)%PI2+PI2)%PI2-Math.PI;spin+=(0-spin)*Math.min(1,dt*2.5);}}yw+=(yaw0()-yw)*k;
+  a.R.x=0;a.gx=gx*.05;a.R.yaw=yw+spin+gx*.12;a.tick(dt);
   const H=Math.max(H0,W0/(w/h)),d=H/2/Math.tan(9*Math.PI/180);G3.begin(w,h,{light:'studio'});G3.cam([0,cy+d*.09,d],[0,cy,0],{fov:18});
-  if(pr){G3.ground(-.64,0,2.1,1.35,.01,FXU.dot,[.03,.05,.2,.38]);G3.ground(.64,0,2.1,1.35,.01,FXU.dot,[.03,.05,.2,.38]);}else G3.ground(0,0,2.5,1.5,.01,FXU.dot,[.03,.05,.2,.40]);
-  G3.flush(fxTex(),{nowrite:1});const sh=shOf('studio',.10);a.draw({sh});if(pr)b.draw({sh});},
- move(x){tx=x*2-1;if(drag){}},leave(){tx=0;},down(x,y,e){drag={x:e.clientX,s:spin,l:e.clientX,m:0};vel=0;const mv=v=>{const dx=v.clientX-drag.l;drag.l=v.clientX;drag.m+=Math.abs(dx);spin+=dx*.012;vel=dx*.5;rest=0;G3.again();},up=()=>{removeEventListener('pointermove',mv);removeEventListener('pointerup',up);removeEventListener('pointercancel',up);drag=null;rest=0;};addEventListener('pointermove',mv);addEventListener('pointerup',up);addEventListener('pointercancel',up);},tap(){sfx('hit');const m=a.L.mp||PICKS[a.v%PICKS.length];a.play(m,{force:1,then:'idle'});if(o.pair)b.play(m,{force:1,then:'idle'});}};};
+  G3.ground(0,0,2.5,1.5,.01,FXU.dot,[.03,.05,.2,.40]);
+  G3.flush(fxTex(),{nowrite:1});const sh=shOf('studio',.10);a.draw({sh});},
+ move(x){tx=x*2-1;if(drag){}},leave(){tx=0;},down(x,y,e){drag={x:e.clientX,s:spin,l:e.clientX,m:0};vel=0;const mv=v=>{const dx=v.clientX-drag.l;drag.l=v.clientX;drag.m+=Math.abs(dx);spin+=dx*.012;vel=dx*.5;rest=0;G3.again();},up=()=>{removeEventListener('pointermove',mv);removeEventListener('pointerup',up);removeEventListener('pointercancel',up);drag=null;rest=0;};addEventListener('pointermove',mv);addEventListener('pointerup',up);addEventListener('pointercancel',up);},tap(){sfx('hit');const m=a.L.mp||PICKS[a.v%PICKS.length];a.play(m,{force:1,then:'idle'});}};};
 /* ---- a racket or paddle alone, turning slowly ---- */
 const GF=['g','gk','gc','gc2','gr','dp','gb','gbc','gp','s1','s2'],gearOf=L=>{const o={};GF.forEach(k=>{if(L[k])o[k]=L[k];});o.g=o.g||'racket';return o;},_gm=new Map();
 function gearMesh(L){const k=JSON.stringify(gearOf(L));let m=_gm.get(k);if(m)return m;G3.Bld.reset();(L.g==='paddle'?gearPaddle:gearRacket)(L,0);m=G3.Bld.done();logoSync();_gm.set(k,m);if(_gm.size>50){const[a,b]=_gm.entries().next().value;_gm.delete(a);G3.free(b);}return m;}
@@ -6821,77 +6981,103 @@ function gearShot(L,w=220,h=220){const c=document.createElement('canvas');c.widt
 const gearPic=(L,s=220,alt='')=>thumb('g'+s+JSON.stringify(gearOf(L)),()=>gearShot(gearOf(L),s,s),alt);
 /* ---- page state ---- */
 let WO=[];/* what each tile does; made again on every repaint */
-const LK=()=>{if(!U.lk){U.lk=JSON.parse(JSON.stringify(lookOf(ME)));U.lk.gn??=PL(ME)?.sex||'M';U.lkB=bgOf(ME);U.lkH=[];U.lkC??='hair';U.lkS??={};}return U.lk;};
+const LK=()=>{if(!U.lk){U.lk=JSON.parse(JSON.stringify(lookOf(ME)));U.lk.gn??=PL(ME)?.sex||'M';U.lkB=bgOf(ME);U.lkH=[];U.lkC??='build';U.lkS??={};}return U.lk;};
 const same=(a,b)=>JSON.stringify(a||'')===JSON.stringify(b||'')||(!a||a.length===0)&&(!b||b.length===0);
 const has=(L,P_)=>Object.entries(P_).every(([k,v])=>same(L[k],v));
 const wPush=()=>{U.lkH.push(JSON.stringify([U.lk,U.lkB]));if(U.lkH.length>40)U.lkH.shift();};
 const wSet=(P_,o={})=>{const L=LK();wPush();for(const k in P_)L[k]=P_[k];if(P_.h!==undefined&&(L.hat==='hijab'||L.hat==='doomhood'))L.hat='';if(o.pop){U.lkP=(U.lkP||0)+1;U.lkM=o.pop;}sfx('move');upd();};
-const tile=(n,o)=>{WO.push(o);const L=o.L||LK(),d=o.d,lock=d&&!owned(d),on=o.bg?U.lkB===o.bg:o.on??has(L,o.p);return `<button class="wdt ${on?'on':''} ${lock?'lk':''} ${d?'pt':''}" data-do="wp:${WO.length-1}" aria-pressed="${on}" aria-label="${esc(n)}${lock?', '+esc(howTxt(d)):''}" data-tip="${esc(n)}${lock?'. '+esc(howTxt(d)):''}"><span class="wdq">${o.pic||lookThumb(o.lk||{...L,...(o.d?.cat==='hair'||o.p?.h!==undefined?{hat:L.hat==='hijab'||L.hat==='doomhood'?'':L.hat}:{}),...o.p},o.s,n)}${d&&d.by?spLogo(d.by,'wdp'):''}${lock?`<i class="wdl">${g(o.lic||'lock-simple')}</i>`:''}</span><b class="el">${esc(n)}</b></button>`;};
+const tile=(n,o)=>{WO.push(o);const L=o.L||LK(),d=o.d,lock=d&&!owned(d),on=o.bg?U.lkB===o.bg:o.on??has(L,o.p);return `<button class="wdt ${on?'on':''} ${lock?'lk':''} ${d?'pt':''}" data-do="wp:${WO.length-1}" aria-pressed="${on}" aria-label="${esc(n)}${lock?', '+esc(howTxt(d)):''}" data-tip="${esc(n)}${on?' (tap to remove)':''}${lock?'. '+esc(howTxt(d)):''}"><span class="wdq">${o.pic||lookThumb(o.lk||{...L,...(o.d?.cat==='hair'||o.p?.h!==undefined?{hat:L.hat==='hijab'||L.hat==='doomhood'?'':L.hat}:{}),...o.p},o.s,n)}${d&&d.by?spLogo(d.by,'wdp'):''}${lock?`<i class="wdl">${g(o.lic||'lock-simple')}</i>`:''}</span><b class="el">${esc(n)}</b></button>`;};
 const tiles=(L_,s,x={})=>`<div class="wts ${x.c||''}">${L_.map(([n,p,o])=>tile(n,{p,s,...x.o,...o})).join('')}</div>`;
 const wDrops=(cat,s,x={})=>DROPS.filter(d=>d.cat===cat&&dropLive(d)).map(d=>[d.n,d.look,{d,...x,...(x.pic?{pic:x.pic(d)}:{})}]);
 const swat=(k,A_,t,o={})=>{const L=o.L||LK(),v=L[k]||o.def||'';return `<div class="wcol"><b class="nw">${t}</b><div class="sws">${o.none?`<button class="sw no ${!L[k]?'on':''}" data-do="wc:${o.t||'lk'}:${k}:" aria-label="${t}: automatic" data-tip="Automatic">${g('x')}</button>`:''}${A_.map(c=>`<button class="sw ${v.toLowerCase()===c.toLowerCase()?'on':''}" style="--c:${c}" data-do="wc:${o.t||'lk'}:${k}:${c}" aria-label="${t} ${c}"></button>`).join('')}<label class="sw any ${v&&!A_.some(c=>c.toLowerCase()===v.toLowerCase())?'on':''}" style="--c:${v||'#ffffff'}" data-tip="Any color">${g('palette')}<input type="color" value="${v||'#ffffff'}" data-in="wcx:${o.t||'lk'}:${k}" aria-label="${t}, any color"></label></div></div>`;};
-const slid=(k,t,a,b,o={})=>{const L=o.L||LK();return `<label class="wsl"><b class="nw">${t}</b><small class="nw">${a}</small><input type="range" min="${o.min??-2}" max="${o.max??2}" step="${o.st??1}" value="${L[k]??o.def??0}" data-in="wsl:${o.t||'lk'}:${k}"><small class="nw">${b}</small></label>`;};
-const FS_={crop:'face',h:150},HS_={crop:'head',h:150},BS_={crop:'full',h:170,zoom:1.62,cy:1.15,gear:false},XS_={crop:'full',h:170,zoom:1.32,cy:1.55,gear:false};
+const slid=(k,t,a,b,o={})=>{const L=o.L||LK(),val=L[k]??o.def??0;return `<label class="wsl"><b class="nw">${t}${o.val?` <span class="mut" style="font-weight:700">· ${o.val(val)}</span>`:''}</b><small class="nw">${a}</small><input type="range" min="${o.min??-2}" max="${o.max??2}" step="${o.st??1}" value="${val}" data-in="wsl:${o.t||'lk'}:${k}"><small class="nw">${b}</small></label>`;};
+const FS_={crop:'face',h:150},HS_={crop:'head',h:150},BS_={crop:'full',h:170,zoom:1.62,cy:1.30,gear:false},XS_={crop:'full',h:170,zoom:1.32,cy:1.72,gear:false};
 const CLN={ss:'Smashers',nt:'Katipunan',pc:'Pickle Crew',wd:'Dawgz'};
 const lgOpts=k=>[['None',{[k]:''}],['G!',{[k]:'tg'}],['Tara, G!',{[k]:'tgw'}],['Pinas',{[k]:'pinas'}],...Object.keys(LOGOS).filter(x=>x.startsWith('cu_')).map(x=>[(U.avCust?.[x]||'Custom logo'),{[k]:x}]),...CLUBS.filter(c=>LOGOS['cl_'+c.id]).map(c=>[CLN[c.id]||c.n,{[k]:'cl_'+c.id}])];
 const acT=(k,n)=>{const a=LK().a||[],on=a.includes(k),isFace=['nasal','mask','headmic'].includes(k),isHead=HEAD_ACC.has(k);return[n,{a:on?a.filter(x=>x!==k):[...a,k]},{on,lk:{...LK(),a:[k],g:'',...(isFace?{e:''}:{})},s:k==='cape'||k==='wings'||k==='bag'?{...XS_,yaw:2.75}:isFace?FS_:isHead?HS_:XS_}];};
 const mkT=(k,n)=>{const a=LK().mk||[],on=a.includes(k);return[n,{mk:on?a.filter(x=>x!==k):[...a,k]},{on,lk:{...LK(),mk:[k],bl:0},s:FS_}];};
 const EYEW=[['','None'],['round','Round'],['square','Square'],['browline','Clubmaster'],['wire','Thin wire'],['rect','Narrow 90s'],['cat','Cat eye'],['avi','Aviator'],['shades','Shades'],['sport','Sport'],['shield','Tour shield'],['doommask','Iron mask'],['heart','Hearts']];
-const TOPS=[['','T-shirt'],['slam','Slam bodice'],['polo','Polo'],['jersey','Jersey'],['tank','Tank'],['vee','V-neck'],['hood','Hoodie'],['zip','Jacket'],['ruf','Ruffles'],['bow','Ribbon'],['dress','Dress'],['barong','Barong'],['terno','Terno']];
-const PAIRS_=[['u_slam','Manila Slam'],['u_pro','99% Tour'],['u_tropics',"Summer '26"],['u_club','Club Crest'],['u_heritage','Filipiniana'],['u_doom','Iron Monarch']];
+const TOPS=[['','T-shirt'],['polo','Polo'],['slam','Slam bodice'],['jersey','Jersey'],['tank','Tank'],['vee','V-neck'],['hood','Hoodie'],['zip','Jacket'],['ruf','Ruffles'],['bow','Ribbon'],['dress','Dress'],['barong','Barong'],['terno','Terno']];
+const KITS_=[['u_slam','Manila Slam'],['u_pro','99% Tour'],['u_tropics','Summer 26'],['u_club','Club Polo'],['u_heritage','Filipiniana'],['u_doom','Doomsday']];
 const BOTS=[['','Shorts'],['mini','Short shorts'],['long','Long shorts'],['two','Two in one'],['pants','Pants'],['leggings','Leggings'],['skirt','Tennis skirt'],['pleat','Pleats'],['tier','Layers'],['tutu','Tutu'],['wrap','Wrap']];
-const SHOEN=[['','Court shoes'],['run','Running'],['high','High tops'],['mary','Mary Janes'],['slip','Slip-ons']],BT_={crop:'full',h:170,zoom:1.62,cy:.70,gear:false};
+const SHOEN=[['','Court shoes'],['run','Running'],['high','High tops'],['mary','Mary Janes'],['slip','Slip-ons']],BT_={crop:'full',h:170,zoom:1.62,cy:.82,gear:false};
 /* the hand that does not hold the racket */
 const freeHand=()=>LK().hd==='L'?'Right hand':'Left hand',handSw=()=>`<div class="wcol"><b class="nw">You play with your</b><div class="seg">${[['','Right hand'],['L','Left hand']].map(([k,n])=>`<button class="${(LK().hd||'')===k?'on':''}" data-do="whand:${k}">${n}</button>`).join('')}</div></div>`;
-const HN_={crop:'full',h:170,zoom:1.75,cy:1.45,gear:false},handL=k=>ITEMS[k]?.r?tiles([['No logo',{itl:''}],['G!',{itl:'tg'}],...lgOpts('itl').filter(o=>o[1].itl&&!['tg','tgw','pinas'].includes(o[1].itl)).slice(0,4)],HN_):'';
+const HN_={crop:'full',h:170,zoom:1.75,cy:1.62,gear:false},handL=k=>ITEMS[k]?.r?tiles([['No logo',{itl:''}],['G!',{itl:'tg'}],...lgOpts('itl').filter(o=>o[1].itl&&!['tg','tgw','pinas'].includes(o[1].itl)).slice(0,4)],HN_):'';
 const eyewearUI=()=>tiles(one('e',EYEW),FS_)+(LK().e?swat('ec',CLOX,'Frame / mask',{def:LK().e==='doommask'?'#B4C0D0':'#26304F'})+(['shades','sport','avi','heart','shield','rect','browline','doommask'].includes(LK().e)?swat('lc',CLOX,'Lens / visor',{def:'#26304F'}):''):'');
-const figUI=()=>{const L=LK(),gn=L.gn||'M',bt=L.bt||'';return `<div class="row wrap btw" style="gap:10px"><div class="wcol"><b class="nw">Figure silhouette</b><div class="seg">${[['F','Female'],['M','Male']].map(([k,n])=>`<button class="${gn===k?'on':''}" data-do="wfig:${k}">${n}</button>`).join('')}</div></div><button class="btn s ${U.lkPair?'sun':'sea'}" data-do="wpair">${g('users')}<span class="nw">${U.lkPair?'Pair F+M: On':'Preview Pair (F+M)'}</span></button></div>`
- +`<b>Body type</b>`+tiles([['Slim (Sexy)',{bt:'slim'},{on:bt==='slim'}],['Medium',{bt:'medium'},{on:!bt||bt==='medium'||bt==='regular'}],['Big',{bt:'big'},{on:bt==='big'||bt==='round'}],['Athletic',{bt:'strong'},{on:bt==='strong'}]],XS_)
- +`<div class="wsls">${slid('tall','Stature / height','Compact','Tall',{min:.94,max:1.06,st:.01,def:1})}</div>`;};
+const bwWord=(v,fem)=>v<=22?(fem?'Curvy / Sculpted':'Lean'):v<=40?'Slim':v<=60?'Balanced':v<=80?(fem?'Soft / Broad':'Athletic / Broad'):'Full';
+const buildUI=()=>{const L=LK(),gn=L.gn||PL(ME)?.sex||'M',fem=gn==='F',bw=bodyWeightOf(L),own=PL(ME)?.roles?.includes('owner');
+ return (own?`<div class="wcol"><b class="nw">Owner preview: figure</b><div class="seg">${[['F','Female'],['M','Male']].map(([k,n])=>`<button class="${gn===k?'on':''}" data-do="wfig:${k}">${n}</button>`).join('')}</div></div>`:'')
+  +`<div class="wsls">${slid('bw',fem?'Body build & curves':'Body build',fem?'Curvy':'Lean','Full',{min:0,max:100,st:2,def:bw,val:v=>bwWord(+v,fem)})}</div>`
+  +`<b>Quick presets</b>`+tiles([[fem?'Curvy':'Lean',{bw:10,bt:'slim'},{on:bw<=22}],['Slim',{bw:30,bt:'slim'},{on:bw>22&&bw<=40}],['Balanced',{bw:50,bt:'medium'},{on:bw>40&&bw<=62}],['Broad',{bw:74,bt:'strong'},{on:bw>62&&bw<=84}],['Full',{bw:96,bt:'big'},{on:bw>84}]],XS_);};
+const heightUI=()=>{const L=LK();
+ return `<div class="wsls">${slid('tall','Height','Compact','Tall',{min:.80,max:1.22,st:.02,def:1,val:v=>Math.round(148+(+v-.80)*110)+' cm'})}${slid('leg','Leg length','Standard','Long legs',{min:.86,max:1.16,st:.02,def:1,val:v=>Math.round(+v*100)+'%'})}</div>`
+  +`<b>Height presets</b>`+tiles([['Compact',{tall:.84,leg:.92},{on:(L.tall||1)<=.90}],['Average',{tall:1.00,leg:1.00},{on:(L.tall||1)>.90&&(L.tall||1)<1.10}],['Tall',{tall:1.16,leg:1.08},{on:(L.tall||1)>=1.10&&(L.tall||1)<1.20}],['Super tall',{tall:1.22,leg:1.14},{on:(L.tall||1)>=1.20}]],XS_);};
+const shoeUI=()=>{const L=LK();
+ return `<b>Branded court shoes</b><div class="wts">${SHOE_BRANDS.map(b=>tile(b.n,{p:{shb:b.id,shk:b.shk,sh:b.sh,sh2:b.sh2,sh3:b.sh3},s:{...BS_,zoom:2.4,cy:.36},on:L.shb===b.id})).join('')}</div>`
+  +`<b>Shoe style</b>`+tiles(one('shk',SHOEN),{...BS_,zoom:2.4,cy:.36})
+  +swat('sh',CLOX,'Shoe color',{def:'#FFFFFF'})+swat('sh2',CLOX,'Second color',{none:1})+swat('sh3',CLOX,'Sole',{def:'#FFFFFF'})+swat('so',CLOX,'Socks',{def:'#FFFFFF'});};
 const colSec=c=>{const L_=DROPS.filter(d=>(d.col||'partner')===c.id&&dropLive(d));if(!L_.length)return '';
- return `<div class="wcol-hd" style="--cc:${c.c}"><div class="wcol-top"><span class="wcol-tag nw">${ic(c.ic,22)} ${esc(c.tag)}</span>${c.id==='replica99'?`<span class="row gap6">${btn('Match Alex 99%','wtwin:alex','s sun')}${btn('Match Camille 99%','wtwin:camille','s')}</span>`:`<button class="btn s ${U.lkPair?'sun':''}" data-do="wpair">${g('users')}<span class="nw">${U.lkPair?'Pair F+M: On':'Pair F+M'}</span></button>`}</div><h3>${esc(c.n)} Collection</h3><p>${esc(c.d)}</p></div><div class="wdset">${L_.map(setC).join('')}</div>`;};
-const colView=id=>`<div class="wcol-ai">${ic('sparkle',40)}<span class="f1"><b>AI Flat-Layout 3D Studio</b><small>Upload a flat layout or reference photo + sponsor logo to generate 3D gear (4-digit PIN).</small></span>${btn('AI Studio','avStudio','sun s',{i:'sparkle'})}</div>`+(id==='all'?COLLS.map(colSec).join(''):colSec(colOf(id)));
+ return `<div class="wcol-hd" style="--cc:${c.c}"><div class="wcol-top"><span class="wcol-tag nw">${ic(c.ic,22)} ${esc(c.tag)}</span>${c.id==='replica99'?`<span class="row gap6">${btn('Match Alex 99%','wtwin:alex','s sun')}${btn('Match Camille 99%','wtwin:camille','s')}</span>`:''}</div><h3>${esc(c.n)}</h3><p>${esc(c.d)}</p></div><div class="wdset">${L_.map(setC).join('')}</div>`;};
+const colView=id=>id==='all'?COLLS.map(colSec).join(''):colSec(colOf(id));
 /* category: [name, icon, camera, {part: [name, html]}] */
 const WARD={
+ build:['Body','star','body',{weight:['Build',buildUI],height:['Height',heightUI]}],
+ face:['Face','facei','face',{skin:['Skin & shape',()=>swat('s',SKINX,'Skin color')+`<b>Face shape</b>`+tiles(one('fs',[['','Round'],['oval','Oval'],['square','Square'],['long','Long'],['heart','Heart / V'],['wide','Wide']]),HS_)+`<b>Cheeks</b>`+tiles([['Blush',{bl:''},{on:LK().bl!==0}],['No blush',{bl:0},{on:LK().bl===0}]],FS_)],eyes:['Eyes',()=>`<b>Cultural & expressive</b>`+tiles(one('ey',[['pinoy','Pinoy'],['asian','East Asian'],['chinito','Chinito'],['south','South Asian'],['euro','Euro bright'],['almond','Almond'],['amber','Amber lash'],['fox','Fox lift']]),FS_)+`<b>Classic styles</b>`+tiles(one('ey',[['','Classic'],['round','Round'],['lash','Lashes'],['iris','Brown'],['hazel','Hazel'],['narrow','Narrow'],['sleepy','Sleepy'],['bold','Bold line'],['small','Small'],['cat','Cat line'],['spark','Sparkle'],['wise','Wise']]),FS_)+`<div class="wsls">${slid('ez','Size','Small','Big')}${slid('es','Space','Close','Wide')}${slid('eh','Height','Low','High')}</div>`],brows:['Brows & nose',()=>`<b>Brows</b>`+tiles(one('br',[['','Normal'],['thick','Thick'],['arch','Arch'],['straight','Straight'],['bushy','Bushy'],['short','Short'],['soft','Soft'],['slit','Slit']]),FS_)+`<div class="wsls">${slid('bh','Brow height','Low','High')}</div>`+swat('brc',HAIRX,'Brow color',{none:1})+`<b>Nose</b>`+tiles(one('n',[['','Button'],['wide','Wide'],['long','Long'],['up','Turned up'],['tiny','Tiny'],['round','Round']]),FS_)],mouth:['Mouth & beard',()=>`<b>Mouth</b>`+tiles(one('m',[['','Smile'],['grin','Grin'],['smirk','Smirk'],['little','Little'],['flat','Straight'],['lips','Lips'],['kit','Kitten'],['teeth','Big teeth']]),FS_)+`<div class="wsls">${slid('mh','Mouth height','Low','High')}</div><b>Beard</b>`+tiles(one('f',[['','None'],['stubble','Stubble'],['stache','Mustache'],['handle','Handlebar'],['goatee','Goatee'],['beard','Full beard'],['mutton','Sideburns']]),FS_)],acc:['Accessories',()=>`<b>Eyewear & masks</b>`+eyewearUI()+`<b>Face, ear & neck</b>`+tiles([acT('studs','Studs'),acT('hoops','Hoops'),acT('samp','Sampaguita'),acT('pearls','Pearl drops'),acT('dangle','Bolt drops'),acT('sclip','Flower clip'),acT('nasal','Nasal strip'),acT('mask','Sport mask'),acT('headmic','Caster mic'),acT('chain','Court chain'),acT('clasp','Gold clasps')],HS_)+(LK().a||[]).filter(k=>k!=='medal').map(k=>acSw(k)).join('')],marks:['Marks',()=>tiles([mkT('freckles','Freckles'),mkT('mole','Mole'),mkT('dimples','Dimples'),mkT('eyeblack','Eye black'),mkT('beauty','Beauty mark'),mkT('lines','Age lines'),mkT('flag','Flag paint'),mkT('stripes','Game stripes'),mkT('plaster','Plaster')],FS_)+`<p class="mut">You can wear more than one.</p>`]}],
  hair:['Hair','crew','hair',{all:['All',()=>hairT(Object.values(HAIRS_).flat())],...Object.fromEntries(Object.entries(HAIRS_).map(([k,L_])=>[k,[k,()=>hairT(L_)]])),color:['Color & fit',()=>swat('hc',HAIRX,'Hair color')+swat('hc3',HAIRX,'Highlights & roots',{none:1})+swat('hc2',CLOX,'Hair tie',{def:'#FF5563'})+`<div class="wsls">${slid('hv','Hair volume','Sleek','Full',{min:-2,max:3})}${slid('hl','Hairline','Lower','Higher',{min:-2,max:2})}</div><b>From drops</b>`+tiles(wDrops('hair',HS_),HS_)]}],
- face:['Face','facei','face',{skin:['Skin and shape',()=>swat('s',SKINX,'Skin color')+`<b>Face shape</b>`+tiles(one('fs',[['','Round'],['oval','Oval'],['square','Square'],['long','Long'],['heart','Heart'],['wide','Wide']]),HS_)+`<b>Cheeks</b>`+tiles([['Blush',{bl:''},{on:LK().bl!==0}],['No blush',{bl:0},{on:LK().bl===0}]],FS_)],eyes:['Eyes',()=>tiles(one('ey',[['','Classic'],['almond','Almond'],['amber','Amber lash'],['round','Round'],['lash','Lashes'],['iris','Brown'],['hazel','Hazel'],['narrow','Narrow'],['sleepy','Sleepy'],['bold','Bold line'],['small','Small'],['cat','Cat line'],['spark','Sparkle'],['wise','Wise']]),FS_)+`<div class="wsls">${slid('ez','Size','Small','Big')}${slid('es','Space','Close','Wide')}${slid('eh','Height','Low','High')}</div>`],brows:['Brows and nose',()=>`<b>Brows</b>`+tiles(one('br',[['','Normal'],['thick','Thick'],['arch','Arch'],['straight','Straight'],['bushy','Bushy'],['short','Short'],['soft','Soft'],['slit','Slit']]),FS_)+`<div class="wsls">${slid('bh','Brow height','Low','High')}</div>`+swat('brc',HAIRX,'Brow color',{none:1})+`<b>Nose</b>`+tiles(one('n',[['','Button'],['wide','Wide'],['long','Long'],['up','Turned up'],['tiny','Tiny'],['round','Round']]),FS_)],mouth:['Mouth and beard',()=>`<b>Mouth</b>`+tiles(one('m',[['','Smile'],['grin','Grin'],['smirk','Smirk'],['little','Little'],['flat','Straight'],['lips','Lips'],['kit','Kitten'],['teeth','Big teeth']]),FS_)+`<div class="wsls">${slid('mh','Mouth height','Low','High')}</div><b>Beard</b>`+tiles(one('f',[['','None'],['stubble','Stubble'],['stache','Mustache'],['handle','Handlebar'],['goatee','Goatee'],['beard','Full beard'],['mutton','Sideburns']]),FS_)],acc:['Accessories',()=>`<b>Eyewear & masks</b>`+eyewearUI()+`<b>Face, ear & neck</b>`+tiles([acT('studs','Studs'),acT('hoops','Hoops'),acT('samp','Sampaguita'),acT('pearls','Pearl drops'),acT('dangle','Bolt drops'),acT('sclip','Flower clip'),acT('nasal','Nasal strip'),acT('mask','Sport mask'),acT('headmic','Caster mic'),acT('chain','Court chain'),acT('clasp','Gold clasps')],HS_)+(LK().a||[]).filter(k=>k!=='medal').map(k=>acSw(k)).join('')],marks:['Marks',()=>tiles([mkT('freckles','Freckles'),mkT('mole','Mole'),mkT('dimples','Dimples'),mkT('eyeblack','Eye black'),mkT('beauty','Beauty mark'),mkT('lines','Age lines'),mkT('flag','Flag paint'),mkT('stripes','Game stripes'),mkT('plaster','Plaster')],FS_)+`<p class="mut">You can wear more than one.</p>`]}],
  hat:['Hats','crown','hat',{hats:['Hats',()=>tiles([...HATS_,...wDrops('hat',HS_)],HS_)+(LK().hat?swat('hatc',CLOX,'Hat color',{def:'#FF5563'})+swat('hatc2',CLOX,'Second color',{none:1}):'')],logo:['Hat logo',()=>LK().hat&&['cap','visor','band','knot'].includes(LK().hat)&&!LK().cb?tiles(lgOpts('lh'),HS_):`<div class="tip sea">${ic('info',38)}<span>A logo fits on a cap, a visor or a headband. Pick one of these first.</span></div>`],eye:['Glasses',eyewearUI]}],
- wear:['Clothes','shirt','body',{build:['Body',figUI],pair:['Pair kits',()=>`<div class="row wrap btw" style="gap:8px"><small class="mut f1" style="font-weight:700">One uniform ID adapts automatically to Female (dress / skort) and Male (jersey / shorts) silhouettes.</small><button class="btn s ${U.lkPair?'sun':'sea'}" data-do="wpair">${g('users')}<span class="nw">${U.lkPair?'Pair F+M: On':'Show F+M Pair'}</span></button></div>`+tiles(one('tt',PAIRS_),BS_)+swat('t',CLOX,'Main color')+swat('t2',CLOX,'Trim color',{none:1})+swat('b',CLOX,'Skort / shorts',{none:1})],top:['Tops',()=>tiles([...one('tt',TOPS),...wDrops('wear',BS_)],BS_)+swat('t',CLOX,'Main color')+swat('t2',CLOX,'Second color',{none:1})+swat('t3',CLOX,'Third color',{def:'#FFFFFF'})+`<div class="tip sea">${ic('info',38)}<span>Want a custom top from a flat layout? Tap the sparkle button on the stage.</span></div>`],print:['Print',()=>tiles([['Plain',{tp:''}],...PRINTS.map(p=>[p[0].toUpperCase()+p.slice(1),{tp:p}])],BS_)],logo:['Logo',()=>`<b>On the chest</b>`+tiles(lgOpts('lg'),BS_)+`<b>On the back</b>`+tiles(lgOpts('lb'),{...BS_,yaw:Math.PI-.3})],bot:['Bottoms',()=>LK().tt==='dress'||(PAIR_UNI[LK().tt]&&LK().gn==='F'&&PAIR_UNI[LK().tt].F.dr)?`<div class="tip sea">${ic('info',38)}<span>This dress has its own pleated skirt. Switch to Male figure or another top to change bottoms.</span></div>`:(PAIR_UNI[LK().tt]?`<div class="tip sea">${ic('info',38)}<span>Wearing <b>${PAIR_UNI[LK().tt].n}</b>. You can recolor the coordinated skort / shorts below, or pick a standalone top first.</span></div>`:`<b>Shorts and pants</b>`+tiles(one('bk',BOTS.slice(0,6)),BT_)+`<b>Skirts</b>`+tiles(one('bk',BOTS.slice(6)),BT_))+swat('b',CLOX,'Main color',{def:'#1B2C5E'})+swat('b2',CLOX,'Second color',{none:1})],shoe:['Shoes',()=>tiles(one('shk',SHOEN),{...BS_,zoom:2.3,cy:.32})+swat('sh',CLOX,'Shoe color',{def:'#FFFFFF'})+swat('sh2',CLOX,'Second color',{none:1})+swat('sh3',CLOX,'Sole',{def:'#FFFFFF'})+swat('so',CLOX,'Socks',{def:'#FFFFFF'})]}],
+ wear:['Clothes','shirt','body',{top:['Tops',()=>tiles([...one('tt',TOPS),...wDrops('wear',BS_)],BS_)+swat('t',CLOX,'Main color')+swat('t2',CLOX,'Second color',{none:1})+swat('t3',CLOX,'Third color',{def:'#FFFFFF'})+`<small class="mut">Tip: Polo shirts & dresses adapt automatically to Female vs Male silhouettes.</small>`],bot:['Bottoms',()=>LK().tt==='dress'&&LK().gn==='F'||(PAIR_UNI[LK().tt]&&LK().gn==='F'&&PAIR_UNI[LK().tt].F.dr)?`<div class="tip sea">${ic('info',38)}<span>This dress includes its own athletic skirt. Pick another top to mix & match bottoms.</span></div>`:`<b>Shorts and pants</b>`+tiles(one('bk',BOTS.slice(0,6)),BT_)+(LK().gn==='F'?`<b>Athletic skirts</b>`+tiles(one('bk',BOTS.slice(6)),BT_):'')+swat('b',CLOX,'Main color',{def:'#1B2C5E'})+swat('b2',CLOX,'Second color',{none:1})],kits:['Team kits',()=>`<small class="mut">One kit adapts automatically — cropped/skirt cut on Female, tailored jersey/shorts on Male.</small>`+tiles(one('tt',KITS_),BS_)+swat('t',CLOX,'Main color')+swat('t2',CLOX,'Trim color',{none:1})+swat('b',CLOX,'Shorts / skort',{none:1})],print:['Print',()=>tiles([['Plain',{tp:''}],...PRINTS.map(p=>[p[0].toUpperCase()+p.slice(1),{tp:p}])],BS_)],logo:['Logo',()=>`<b>On the chest</b>`+tiles(lgOpts('lg'),BS_)+`<b>On the back</b>`+tiles(lgOpts('lb'),{...BS_,yaw:Math.PI-.3})]}],
+ shoe:['Shoes','shoe','feet',{brands:['Shoes',shoeUI]}],
  hand:['In hand','drink','body',{item:['In your hand',()=>handSw()+`<b>${freeHand()}: what do you hold?</b>`+tiles([['Nothing',{it:''}],...Object.entries(ITEMS).map(([k,v])=>[v.n,{it:k,itl:''}]),...wDrops('hand',HN_)],HN_)+(LK().it?swat('itc',CLOX,'Color',{none:1})+(ITEMS[LK().it]?.r&&!DROPS.some(d=>d.cat==='hand'&&has(LK(),d.look))?`<b>Logo on it</b>`+handL(LK().it):''):'')+`<div class="tip sea">${ic('info',38)}<span>You hold it when you stand and walk. In a match your hand is free.</span></div>`]}],
  extra:['Extras','star','body',{put:['Extras',()=>tiles([acT('studs','Studs'),acT('hoops','Hoops'),acT('samp','Sampaguita'),acT('pearls','Pearl drops'),acT('dangle','Bolt drops'),acT('sclip','Flower clip'),acT('nasal','Nasal strip'),acT('mask','Sport mask'),acT('headmic','Caster mic'),acT('chain','Court chain'),acT('clasp','Gold clasps'),acT('lei','Garland'),acT('medal','Medal'),acT('towel','Towel'),acT('bag','Racket bag'),acT('cape','Cape'),...wDrops('extra',XS_).map(([n,p,o])=>[n,{a:(LK().a||[]).includes('wings')?(LK().a||[]).filter(x=>x!=='wings'):[...(LK().a||[]),'wings']},{...o,on:(LK().a||[]).includes('wings'),lk:{...LK(),a:['wings'],g:''},s:{...XS_,yaw:2.75}}])],XS_)+swat('wb',CLOX,'Wristbands',{none:1})+(LK().a||[]).filter(k=>k!=='medal').map(k=>acSw(k)).join('')]}],
  gear:['Racket','racketi','body',{mine:['Rackets',()=>handSw()+`<b>My rackets</b><div class="wts">${GEAR.map(x=>tile(x.n,{p:gearPatch(x),pic:gearPic(x.look,170,x.n),on:has(LK(),x.look)})).join('')}<a class="wdt add" href="#me-gear"><span class="wdq">${g('plus')}</span><b class="el">Build one</b></a></div><b>From collections</b>`+tiles(wDrops('gear',XS_,{pic:d=>gearPic(d.look,170,d.n)}),XS_)+`<div class="tip sea">${ic('racketi',40)}<span>In the racket builder you pick the frame, the strings, the tension, the grip and the logo.</span></div>`]}],
  move:['Moves','controller','body',{all:['Moves',()=>`<b>How you stand</b><div class="wmv">${IDLEN.map((n,i)=>mvB('mi',i,n)).join('')}</div><b>When people pick you</b><div class="wmv">${PICKM.map(([k,n])=>mvB('mp',k,n)).join('')}</div><b>When you win</b><div class="wmv">${WINM.map(([k,n])=>mvB('mw',k,n)).join('')}</div><b>When you lose</b><div class="wmv">${LOSEM.map(([k,n])=>mvB('ml',k,n)).join('')}</div>`]}],
  bg:['Backdrop','city','body',{free:['Backdrops',()=>`<div class="wts bgs">${BGS_.map(([id,n])=>tile(n,{bg:id,pic:`<img alt="" src="${bgURL(id,150,190)}">`,d:bgOK(id)?null:{how:BGLOCK[id],by:''}})).join('')}</div><b>From partners</b><div class="wts bgs">${adL('bg').map(s=>tile(s.n,{bg:'sp:'+s.id,d:bgDrop('sp:'+s.id),pic:`<img alt="" src="${bgURL('sp:'+s.id,150,190)}">`})).join('')}</div>`]}],
- sets:['Drops','hangeri','body',{all:['All drops',()=>colView('all')],replica99:['99% Replica',()=>colView('replica99')],summer26:['Summer 2026',()=>colView('summer26')],doom26:['Iron Monarch',()=>colView('doom26')],partner:['Partners',()=>colView('partner')],mine:['My outfits',()=>{const S=store.get('fits',[]);return `<div class="wts big">${S.map((s,i)=>tile('Outfit '+(i+1),{p:s,s:{crop:'full',h:230},lk:s,on:false,fit:i})).join('')}${S.length<6?`<button class="wdt add" data-do="wfit"><span class="wdq">${g('plus')}</span><b class="el">Save this look</b></button>`:''}</div><p class="mut">Up to 6 outfits. Pick one before a game.</p>`;}]}]};
+ sets:['Drops','hangeri','body',{all:['All drops',()=>colView('all')],mine:['My outfits',()=>{const S=store.get('fits',[]);return `<div class="wts big">${S.map((s,i)=>tile('Outfit '+(i+1),{p:s,s:{crop:'full',h:230},lk:s,on:false,fit:i})).join('')}${S.length<6?`<button class="wdt add" data-do="wfit"><span class="wdq">${g('plus')}</span><b class="el">Save this look</b></button>`:''}</div><p class="mut">Up to 6 outfits. Pick one before a game.</p>`;}]}]};
 const hairT=L_=>tiles(one('h',L_),HS_,{o:{hat:0}});
 const acSw=k=>{const L=LK(),v=(L.ac||{})[k]||'',nm={studs:'Studs',hoops:'Hoops',towel:'Towel',cape:'Cape',bag:'Bag',wings:'Wings',samp:'Sampaguita',pearls:'Pearl drops',dangle:'Bolt drops',sclip:'Flower clip',nasal:'Nasal strip',mask:'Sport mask',headmic:'Caster mic',chain:'Court chain',clasp:'Gold clasps',lei:'Garland'}[k]||k;return `<div class="wcol"><b class="nw">${nm}</b><div class="sws">${CLOX.map(c=>`<button class="sw ${v===c?'on':''}" style="--c:${c}" data-do="wac:${k}:${c}" aria-label="${nm} ${c}"></button>`).join('')}</div></div>`;};
 const mvB=(k,v,n)=>{const L=LK(),on=String(L[k]??'')===String(v);return `<button class="opt nw ${on?'on':''}" data-do="wmv:${k}:${v}"><b>${n}</b></button>`;};
 const setC=d=>{WO.push(d.cat==='bg'?{bg:d.bg,d}:{p:d.look,d});const lock=!owned(d),on=d.cat==='bg'?U.lkB===d.bg:has(LK(),d.look),L={...LK(),...d.look,a:d.look.a||LK().a||[],mk:LK().mk},cl=colOf(d.col),
  pic=d.cat==='gear'?gearPic(d.look,220,d.n):d.cat==='bg'?`<img alt="${esc(d.n)}" src="${bgURL(d.bg,210,260)}" style="height:100%;width:100%;object-fit:cover;bottom:0">`:d.cat==='hat'||d.cat==='hair'?lookThumb({...L,...(d.cat==='hair'?{hat:''}:{})},{crop:'head',h:220},d.n):lookThumb(L,{crop:'full',h:260,pose:'star',t:1},d.n);
- return `<div class="wdc ${on?'on':''}"><button class="wdi" style="background-image:url(${bgURL(d.by?'sp:'+d.by+'!':cl.bg||'comic',210,260)})" data-do="wp:${WO.length-1}" aria-label="Try on ${esc(d.n)}" data-tip="Try it on">${pic}${lock?`<i class="wdl">${g('lock-simple')}</i>`:''}${dropEnd(d)&&lock?`<i class="wde nw">${dropEnd(d)}</i>`:''}</button><b class="el">${esc(d.n)}</b><small class="el">${lock?howTxt(d):cl.n}</small>${lock?btn({gp:'Get it',code:'Type the code',play:'See the event',win:'See the event',top:'See the ranks',games:'Find a game'}[d.how[0]]||'Get it','wget:'+d.id,'s sun w'):btn(on?'Wearing it':'Wear it','wp:'+(WO.length-1),(on?'':'go ')+'s w')}</div>`;};
+ return `<div class="wdc ${on?'on':''}"><button class="wdi" style="background-image:url(${bgURL(d.by?'sp:'+d.by+'!':cl.bg||'comic',210,260)})" data-do="wp:${WO.length-1}" aria-label="Try on ${esc(d.n)}" data-tip="${on?'Tap to take off':'Try it on'}">${pic}${lock?`<i class="wdl">${g('lock-simple')}</i>`:''}${dropEnd(d)&&lock?`<i class="wde nw">${dropEnd(d)}</i>`:''}</button><b class="el">${esc(d.n)}</b><small class="el">${lock?howTxt(d):cl.n}</small>${lock?btn({gp:'Get it',code:'Type the code',play:'See the event',win:'See the event',top:'See the ranks',games:'Find a game'}[d.how[0]]||'Get it','wget:'+d.id,'s sun w'):btn(on?'Take off':'Wear it','wp:'+(WO.length-1),(on?'':'go ')+'s w')}</div>`;};
 /* items you are only trying on */
 const trying=()=>DROPS.filter(d=>d.cat!=='bg'&&!owned(d)&&has(U.lk,d.look)).concat(U.lkB&&!bgOK(U.lkB)?[bgDrop(U.lkB)||{id:'bg',n:'this backdrop',how:BGLOCK[U.lkB]}]:[]);
-P['me-look']=()=>{LK();WO=[];const c=U.lkC in WARD?U.lkC:'hair',W_=WARD[c],ks=Object.keys(W_[3]),s=ks.includes(U.lkS[c])?U.lkS[c]:ks[0],T=trying(),f=c==='wear'&&s==='shoe'?'feet':W_[2],back=c==='wear'&&s==='logo'&&U.lkBk||c==='extra'&&(U.lk.a||[]).some(a=>a==='wings'||a==='cape')&&U.lkBk,pairOn=!!U.lkPair&&f==='body';
- const inner=W_[3][s][1]();
- return `<div class="wrd"><section class="wstg" style="--bg:url(${bgURL(U.lkB,420,560)})">${live('dress',{p:{...U.lk,g:c==='face'||c==='hair'||c==='hat'?'':U.lk.g},f,pair:pairOn?1:0,move:U.lkM||'idle',mood:U.lkMd||'',pop:U.lkP||0,back:back?1:0},'','','Your avatar. Drag to turn, tap to see a move')}
-  <span class="wsv">${btn('Save','wsave','go s')}</span>${pairOn?`<button class="wpair-b nw" data-do="wpair">${g('users')} Female + Male Pair</button>`:''}<div class="wsp">${pad('arrow-counter-clockwise','wundo','Undo','')}${pad('shuffle','wrnd','Surprise me','')}${pad('users','wpair','Toggle Female + Male pair view',U.lkPair?'on':'')}${pad('camera','selfie','Start from a photo','on')}${pad('sparkle','avStudio','AI flat-layout 3D builder (PIN)','sun')}</div>
+P['me-look']=()=>{LK();WO=[];const c=U.lkC in WARD?U.lkC:'build',W_=WARD[c];
+ const subMap=c==='sets'?{all:['All',()=>colView('all')],...Object.fromEntries(COLLS.map(cl=>[cl.id,[cl.n,()=>colView(cl.id)]])),mine:WARD.sets[3].mine}:W_[3];
+ const ks=Object.keys(subMap),s=ks.includes(U.lkS[c])?U.lkS[c]:ks[0],T=trying(),f=W_[2],back=!!U.lkBk;
+ const inner=subMap[s][1]();
+ return `<div class="wrd"><section class="wstg" style="--bg:url(${bgURL(U.lkB,420,560)})">${live('dress',{p:{...U.lk,g:c==='face'||c==='hair'||c==='hat'?'':U.lk.g},f,move:U.lkM||'idle',mood:U.lkMd||'',pop:U.lkP||0,back:back?1:0},'','','Your avatar. Drag to turn, tap to see a move')}
+  <span class="wsv">${btn('Save','wsave','go s')}</span><div class="wsp">${pad('arrow-counter-clockwise','wundo','Undo','')}${pad('arrow-clockwise','wback',back?'See front':'See back',back?'on':'')}${pad('shuffle','wrnd','Surprise me','')}${pad('camera','selfie','Start from a photo','on')}${pad('trash','wclear','Reset avatar to blank','')}</div>
   <div class="wmd" role="group" aria-label="Mood">${MOODN.map(([k,n,m])=>`<button class="${(U.lkMd||'')===k?'on':''}" data-do="wmood:${k}" aria-label="${n}" data-tip="${n}">${lookThumb({...U.lk,hat:'',g:''},{crop:'face',h:92,mood:m,zoom:.92},n)}</button>`).join('')}</div></section>
  <section class="board wpan"><nav class="wcat" aria-label="Parts">${Object.entries(WARD).map(([k,v])=>`<button class="${k===c?'on':''}" data-do="wcat:${k}" aria-pressed="${k===c}">${ic(v[1],42)}<b class="nw">${v[0]}</b></button>`).join('')}</nav>
-  <div class="wsub hs" ${ks.length<2&&c!=='extra'?'hidden':''}>${ks.length<2?'':ks.map(k=>`<button class="chip nw ${k===s?'on':''}" data-do="wsub:${c}:${k}">${W_[3][k][0]}</button>`).join('')}${c==='wear'&&s==='logo'||c==='extra'?`<button class="chip nw ml" data-do="wback">${U.lkBk?'See the front':'See the back'}</button>`:''}</div>
+  <div class="wsub hs" ${ks.length<2?'hidden':''}>${ks.length<2?'':ks.map(k=>`<button class="chip nw ${k===s?'on':''}" data-do="wsub:${c}:${k}">${subMap[k][0]}</button>`).join('')}</div>
   <div class="wbody scr" tabindex="0">${inner}</div>
   ${T.length?`<div class="wtry">${ic('lock',38)}<span class="f1"><b class="el">Trying on: ${esc(T[0].n)}</b><small class="el">${howTxt(T[0])} to keep it</small></span>${T[0].id!=='bg'?btn('Get it','wget:'+T[0].id,'sun s'):''}${btn('Take it off','woff','s')}</div>`:''}
-  <div class="row bf wfoot">${btn('Save my avatar','wsave','go l')}${btn('Back to saved','wreset','l')}<a class="btn l ghost hidem" href="#player-${ME}">See my page</a></div></section></div>`;};META['me-look']={app:'me',title:'Avatar'};
+  <div class="row bf wfoot">${btn('Save','wsave','go l')}${btn('Reset','wclear','l')}${btn('Revert','wreset','l ghost')}<a class="btn l ghost hidem" href="#player-${ME}">My page</a></div></section></div>`;};META['me-look']={app:'me',title:'Avatar'};
 Object.assign(A,{wcat(k){U.lkC=k;U.lkM='idle';sfx('move');upd();const b=$('.wbody');if(b)b.scrollTop=0;},wsub(c,k){U.lkS[c]=k;sfx('move');upd();const b=$('.wbody');if(b)b.scrollTop=0;},wback(){U.lkBk=!U.lkBk;sfx('move');upd();},
- wfig(g_){wSet({gn:g_==='F'?'F':'M'});},wpair(){U.lkPair=!U.lkPair;if(U.lkPair&&['face','hair','hat'].includes(U.lkC))U.lkC='wear';sfx('move');upd();},
- wtwin(id){const p=PL(id);if(!p)return;LK();wPush();U.lk=JSON.parse(JSON.stringify(p.look));U.lkB='court';U.lkPair=false;U.lkP=(U.lkP||0)+1;U.lkM='star';sfx('win');toast(`99% ${p.nick} Manila 125 look loaded!`,'ok','star');upd();},
+ wfig(g_){if(!PL(ME)?.roles?.includes('owner'))return;wSet({gn:g_==='F'?'F':'M'});},
+ wtwin(id){const p=PL(id);if(!p)return;LK();wPush();U.lk=JSON.parse(JSON.stringify(p.look));U.lkB='court';U.lkP=(U.lkP||0)+1;U.lkM='star';sfx('win');toast(`99% ${p.nick} Manila 125 look loaded!`,'ok','star');upd();},
  goCol(id){talkEnd?.();LK();U.lkC='sets';U.lkS.sets=COLLS.some(c=>c.id===id)?id:'all';go('me-look');},
- wp(n){const o=WO[+n];if(!o)return;if(o.bg){wPush();U.lkB=o.bg;sfx('move');return upd();}if(o.fit!==undefined){wPush();U.lk=JSON.parse(JSON.stringify(o.p));sfx('ok');return upd();}wSet(o.p,o.d?{pop:'star'}:{});},
+ wp(n){const o=WO[+n];if(!o)return;if(o.bg){wPush();U.lkB=o.bg;sfx('move');return upd();}if(o.fit!==undefined){wPush();U.lk=JSON.parse(JSON.stringify(o.p));sfx('ok');return upd();}
+  const L=LK(),on=o.on??has(L,o.p);
+  /* Clicking an already-selected item unselects / removes it cleanly */
+  if(on&&o.p){
+   const off={};let hit=0;
+   if(o.d){for(const k of Object.keys(o.p)){if(['hat','e','it','tp','lg','lb','lh','gb','shb','tape'].includes(k)){off[k]='';hit=1;}else if(k==='a'){off.a=[];hit=1;}else if(k==='g'){GF.forEach(q=>off[q]='');hit=1;}}if(o.p.tt){off.tt='tee';off.t='#FFFFFF';off.t2='';off.b='#1B2C5E';off.bk='shorts';hit=1;}}
+   else{for(const[k,v]of Object.entries(o.p)){if(v!==''&&v!==null&&v!==undefined){
+    if(k==='h'&&v!=='none'){off.h='none';hit=1;}
+    else if(['hat','e','f','it','tp','lg','lb','lh','itl','shb','gb','wb'].includes(k)){off[k]='';if(k==='hat')off.cb=0;hit=1;}
+    else if(k==='g'){GF.forEach(q=>off[q]='');hit=1;}}}}
+   if(hit)return wSet(off);
+  }
+  wSet(o.p,o.d?{pop:'star'}:{});},
  wc(t,k,...v){const c=v.slice(0,-2).join(':');if(t==='gb'){U.gb.look[k]=c;sfx('move');return upd();}wSet({[k]:c});},wcx(v,t,k){if(t==='gb')U.gb.look[k]=v;else U.lk[k]=v;clearTimeout(A._wt);A._wt=setTimeout(upd,60);},
- wsl(v,t,k){if(t==='gb')U.gb[k]=+v;else U.lk[k]=+v;sfx('tick');upd();},wac(k,c){wSet({ac:{...(U.lk.ac||{}),[k]:c}});},
+ wsl(v,t,k){if(t==='gb')U.gb[k]=+v;else{U.lk[k]=+v;if(k==='bw')U.lk.bt=+v<=28?'slim':+v<=60?'medium':+v<=82?'strong':'big';}sfx('tick');upd();},wac(k,c){wSet({ac:{...(U.lk.ac||{}),[k]:c}});},
  wmv(k,v){const L=LK();wPush();if(k==='mi')L.mi=+v;else L[k]=v;U.lkM=k==='mi'?'idle':v;U.lkP=(U.lkP||0)+1;sfx('hit');upd();},wmood(k){U.lkMd=k;sfx('move');upd();},
  whand(k){wSet({hd:k||''});PL(ME).hand=k==='L'?'Left':'Right';},
  wundo(){const q=U.lkH.pop();if(!q)return toast('Nothing to undo','info');[U.lk,U.lkB]=JSON.parse(q);sfx('undo');upd();},
- wrnd(){wPush();const r=Math.random,k=a=>a[r()*a.length|0],F_=Object.values(HAIRS_).flat().map(x=>x[0]);U.lk={...U.lk,...RND(),gn:U.lk.gn||PL(ME)?.sex||'M',bt:k(['slim','medium','big','strong']),h:k(F_),hc:r()<.8?k(HAIRX.slice(0,6)):k(HAIRX),s:U.lk.s,tt:r()<.35?k(PAIRS_)[0]:(k(TOPS)[0]||'tee'),tp:r()<.5?k(PRINTS):'',t2:k(CLOX),t3:k(CLOX),bk:k(BOTS)[0]||'shorts',shk:k(SHOEN)[0],it:r()<.4?k(Object.keys(ITEMS)):'',itl:'',itc:'',sh:k(CLOX),lg:r()<.3?'tg':'',lb:'',lh:'',f:U.lk.gn==='F'?'':(r()<.2?k(['stache','goatee','beard']):''),ey:k(EYES),br:k(BROWS),fs:k(Object.keys(FSHAPE)),a:r()<.35?[k(['studs','hoops','towel','samp','pearls','sclip','chain','lei'])]:[],e:r()<.25?k(['round','square','browline','wire','shades','sport','shield']):'',mi:r()*9|0};U.lkP=(U.lkP||0)+1;U.lkM='spin';sfx('coin');upd();},
+ wrnd(){wPush();const r=Math.random,k=a=>a[r()*a.length|0],F_=Object.values(HAIRS_).flat().map(x=>x[0]),gn=U.lk.gn||PL(ME)?.sex||'M',bw=Math.round(r()*100);U.lk={...U.lk,...RND(),gn,bw,bt:bw<=28?'slim':bw<=60?'medium':bw<=82?'strong':'big',tall:+(0.86+r()*0.30).toFixed(2),leg:+(0.92+r()*0.18).toFixed(2),h:k(F_),hc:r()<.8?k(HAIRX.slice(0,6)):k(HAIRX),s:U.lk.s,tt:k(TOPS)[0]||'tee',tp:r()<.4?k(PRINTS):'',t2:k(CLOX),t3:k(CLOX),bk:gn==='F'?k(BOTS)[0]||'pleat':k(BOTS.slice(0,6))[0]||'shorts',shk:k(SHOEN)[0],shb:r()<.6?k(SHOE_BRANDS).id:'',it:r()<.3?k(Object.keys(ITEMS)):'',itl:'',itc:'',sh:k(CLOX),lg:'',lb:'',lh:'',f:gn==='F'?'':(r()<.2?k(['stache','goatee','beard']):''),ey:k(EYES),br:k(BROWS),fs:k(Object.keys(FSHAPE)),a:r()<.3?[k(['studs','hoops','towel','samp','pearls','sclip','chain'])]:[],e:r()<.22?k(['round','square','browline','wire','shades','sport','shield']):'',mi:r()*9|0};U.lkP=(U.lkP||0)+1;U.lkM='spin';sfx('coin');upd();},
+ wclear(){const L=LK(),gn=L.gn||PL(ME)?.sex||'M',sk=L.s||'#E9A874';wPush();U.lk={gn,s:sk,fs:'',ey:'pinoy',br:'normal',m:'smile',bl:1,h:gn==='F'?'sleekpony':'crop',hc:'#1F1A24',hc2:'',hc3:'',hat:'',cb:0,e:'',f:'',a:[],mk:[],tt:'tee',tp:'',t:'#FFFFFF',t2:'#2F62E0',t3:'#FFFFFF',bk:'shorts',b:'#1B2C5E',b2:'',shk:'shoe',shb:'',sh:'#FFFFFF',sh2:'#2F62E0',sh3:'#FFFFFF',so:'#FFFFFF',lg:'',lb:'',lh:'',it:'',itl:'',wb:'',g:'',bw:46,bt:'medium',tall:1,leg:1,mi:0};U.lkB='ube';U.lkMd='';U.lkBk=false;sfx('undo');toast('Avatar cleared to clean base (Undo restores)','info');upd();},
  wreset(){wPush();U.lk=JSON.parse(JSON.stringify(lookOf(ME)));U.lkB=bgOf(ME);toast('Back to your saved avatar','info');upd();},woff(){const S=lookOf(ME);wPush();for(const d of trying()){if(d.id==='bg'||d.cat==='bg'){U.lkB=bgOf(ME);continue;}for(const k in d.look)U.lk[k]=S[k]??'';}sfx('undo');upd();},
  wfit(){const S=store.get('fits',[]);S.push(JSON.parse(JSON.stringify(U.lk)));store.set('fits',S);toast('Outfit '+S.length+' saved','ok','hangeri');upd();},
  wsave(){const T=trying();if(T.length)return ask('Save without this item?',`You are only trying on <b>${esc(T[0].n)}</b>. ${howTxt(T[0])} to keep it. We can save the rest now.`,'Save the rest',()=>{A.woff();A.wsave();},{icon:'lock'});const p=PL(ME);p.look=JSON.parse(JSON.stringify(U.lk));p.bgd=U.lkB;store.set('mylook',p.look);store.set('mybg',U.lkB);const x=GEAR.find(z=>has(p.look,z.look));if(x)GEAR.forEach(z=>z.main=z===x);confetti(1200);U.lkM=p.look.mw||'jump';U.lkP=(U.lkP||0)+1;toast('Saved. The TV and the courts use it now','ok','crew');sfx('win');upd();},
@@ -8959,17 +9145,25 @@ function itCard(d){const s=itSt(d),run=s==='ended';
  <div class="it-num"><b class="nw">${d.max?`${d.got} of ${d.max}`:`${d.got} taken`}</b><small class="el">${d.max?'copies':'no limit'}</small></div>${d.max?bar(d.got,d.max,d.got>=d.max?'coral':'leaf'):'<div class="it-inf" aria-hidden="true"></div>'}
  <div class="it-who">${d.got?avs(itOwners(d),4,28):''}<small class="el">${d.got?itWearing(d)+' wear it':'No one has it yet'}</small></div>
  <div class="it-acts">${btn('Edit','itEdit:'+d.id,'s f1',{i:'pencil-simple'})}${run?pad('arrow-clockwise','itAgain:'+d.id,'Run it again'):d.st==='paused'?pad('play','itPause:'+d.id,'Start '+d.n,'on'):pad('pause','itPause:'+d.id,'Pause '+d.n)}${pad('copy','itDup:'+d.id,'Copy '+d.n)}</div></div></article>`;}
+const IT_COL_IC=['shield','trophy','sun','shoe','gift','star','flame','crown'];
+const IT_COL_C=['#125E3F','#3E2EE6','#17AEE8','#FF8A2B','#8450F2','#FF5563','#E8283C','#14305C'];
+function itColsUI(F){
+ return `<section class="board itcol-box"><div class="bh">${ic('hangeri',36)}<h2>Collections</h2><span class="cnt">${COLLS.length}</span><span class="ml">${btn('New','itColNew','go s',{i:'plus',tip:'New collection'})}</span></div>
+ <div class="itcol-grid">${COLLS.map(c=>{const cnt=DROPS.filter(d=>(d.col||'partner')===c.id).length,on=F.col===c.id;
+  return `<div class="itcol-card ${on?'on':''}" style="--cc:${c.c}"><button class="itcol-main" data-do="itF:col:${on?'all':c.id}" aria-pressed="${on}"><span class="itcol-ic">${ic(c.ic||'star',30)}</span><span class="itcol-meta"><b>${esc(c.n)}</b><small>${cnt} ${cnt===1?'item':'items'}</small></span></button>${pad('pencil-simple','itColEdit:'+c.id,'Edit '+c.n,'s')}</div>`;}).join('')}</div></section>`;}
 function itList(){const F=U.itf??={tab:'live',by:'all',k:'all',col:'all'};F.col??='all';DROPS.forEach(itSt);
+ const own=PL(ME)?.roles?.includes('owner');
  const inTab=(d,t)=>{const s=itSt(d);return t==='live'?s==='live'||s==='paused':s===t;},match=d=>(F.col==='all'||(d.col||'partner')===F.col)&&(F.by==='all'||(F.by==='tg'?!d.by:d.by===F.by))&&(F.k==='all'||itKind(d)===F.k),L=DROPS.filter(d=>inTab(d,F.tab)&&match(d)).sort((a,b)=>(b.at||0)-(a.at||0)),pg=pageOf(L,'itpg',innerWidth<700?6:10),
  best=[...DROPS].sort((a,b)=>b.got-a.got)[0],bys=[...new Set(DROPS.map(d=>d.by).filter(x=>x&&spons(x)))];
- return phd('Avatar items','Collections, partner drops and event gear players can wear.',`<div class="row wrap gap8">${btn('AI 3D Studio','avStudio','sun',{i:'sparkle'})}${btn('New item','itNew','go',{i:'plus'})}</div>`)
+ return phd('Avatar items','Collections, partner drops and event gear players can wear.',`<div class="row wrap gap8">${own?btn('AI 3D Studio','avStudio','sun',{i:'sparkle'}):''}${btn('New item','itNew','go',{i:'plus'})}</div>`)
  +`<div class="it-stats">${stat('hangeri',DROPS.filter(d=>itSt(d)==='live').length,'Items in the shop now')}${stat('gift',sum(DROPS,d=>d.mo||0),'Copies taken in 30 days')}${best&&best.got?stat('crown',esc(best.n),`Top item, ${best.got} players`):stat('crown','None yet','Top item')}</div>
+ ${itColsUI(F)}
  <section class="board it-shop"><div class="it-bar"><div class="seg" role="tablist">${[['live','Live'],['soon','Soon'],['ended','Ended']].map(([k,n])=>`<button role="tab" aria-selected="${F.tab===k}" class="${F.tab===k?'on':''}" data-do="itF:tab:${k}">${n}<span class="bdg">${DROPS.filter(d=>inTab(d,k)&&match(d)).length}</span></button>`).join('')}</div>
  <span class="it-fil">${sel(F.col,[['all','All collections'],...COLLS.map(c=>[c.id,c.n])],'itSel:col',{l:'Collection'})}${sel(F.by,[['all','All partners'],['tg','Tara G! items'],...bys.map(b=>[b,spons(b).n])],'itSel:by',{l:'Partner'})}${sel(F.k,[['all','All kinds'],...Object.entries(IT_K).map(([k,v])=>[k,v.n]),...(DROPS.some(d=>d.cat==='extra')?[['extra','Extra']]:[])],'itSel:k',{l:'Kind'})}</span></div>
  ${L.length?`<div class="it-shelf">${pg.rows.map(itCard).join('')}</div>${pg.nav}`:empty('dink_think','Nothing on this shelf',F.col!=='all'||F.by!=='all'||F.k!=='all'?'No item fits these filters.':F.tab==='soon'?'Items with a later start date show here.':F.tab==='ended'?'Finished items show here.':'Make the first item.',F.col!=='all'||F.by!=='all'||F.k!=='all'?btn('Show all','itClear','sea'):btn('New item','itNew','go',{i:'plus'}))}</section>`;}
 /* ---------- the 4 step maker ---------- */
-const itDef=k=>JSON.parse(JSON.stringify({set:{hat:'cap',cb:0,hatc:'#FF5563',hatc2:'',lh:'',tt:'tee',tp:'',t:'#FFFFFF',t2:'#2F62E0',t3:'#FFC21F',lg:'tg',lb:'',b:'#1B2C5E',bk:'shorts',sh:'#FFFFFF',sh2:'#2F62E0'},hat:{hat:'cap',cb:0,hatc:'#FF5563',hatc2:'',lh:'tg'},shirt:{tt:'tee',tp:'',t:'#FFFFFF',t2:'#2F62E0',t3:'#FFC21F',lg:'tg',lb:''},racket:{g:'racket',gk:'classic',gc:'#17AEE8',gc2:'#1B2C5E',gr:'#FFFFFF',s1:'#FFFFFF',s2:'#FFFFFF',gb:'tg',gbc:'#1B2C5E'},paddle:{g:'paddle',gk:'classic',gc:'#17AEE8',gc2:'#FFFFFF',gr:'#26304F',gp:'',gb:'tgw',gbc:''},hand:{it:'matcha',itl:'tg',itc:''},hair:{hc:'#8450F2'},bg:{}}[k]));
-const itNewDraft=()=>({id:null,step:1,kind:'set',n:'',by:'',col:'partner',look:itDef('set'),bg:'comic',how:'free',v:{gp:100,ev:'',top:10,games:20,code:''},from:0,to:30,day:false,dayEv:'',limit:false,max:50,got:0,st:'',who:'migs',back:false,part:'hat',snap:''});
+const itDef=k=>JSON.parse(JSON.stringify({set:{hat:'cap',cb:0,hatc:'#FF5563',hatc2:'',lh:'',tt:'tee',tp:'',t:'#FFFFFF',t2:'#2F62E0',t3:'#FFC21F',lg:'',lb:'',b:'#1B2C5E',bk:'shorts',sh:'#FFFFFF',sh2:'#2F62E0'},hat:{hat:'cap',cb:0,hatc:'#FF5563',hatc2:'',lh:''},shirt:{tt:'tee',tp:'',t:'#FFFFFF',t2:'#2F62E0',t3:'#FFC21F',lg:'',lb:''},racket:{g:'racket',gk:'classic',gc:'#17AEE8',gc2:'#1B2C5E',gr:'#FFFFFF',s1:'#FFFFFF',s2:'#FFFFFF',gb:'',gbc:''},paddle:{g:'paddle',gk:'classic',gc:'#17AEE8',gc2:'#FFFFFF',gr:'#26304F',gp:'',gb:'',gbc:''},hand:{it:'matcha',itl:'',itc:''},hair:{hc:'#8450F2'},bg:{}}[k]));
+const itNewDraft=()=>({id:null,step:1,kind:'set',n:'',by:'',col:COLLS[0]?.id||'partner',look:itDef('set'),bg:'comic',how:'free',v:{gp:100,ev:'',top:10,games:20,code:''},from:0,to:30,day:false,dayEv:'',limit:false,max:50,got:0,st:'',who:'migs',back:false,part:'hat',snap:''});
 const itEvents=()=>EVENTS.filter(e=>e.state!=='cancelled').sort((a,b)=>(a.d<0)-(b.d<0)||a.d-b.d);
 function itDraftOf(d){const X=itNewDraft(),[h,v]=d.how;Object.assign(X,{id:d.id,kind:itKind(d),n:d.n,by:d.by,col:d.col||'partner',look:JSON.parse(JSON.stringify(d.look)),bg:d.bg||'comic',how:h,from:d.from,to:d.to,day:!!d.day,dayEv:d.day||'',limit:!!d.max,max:d.max||50,got:d.got,st:d.st,step:1});delete X.look.bg;if(h==='gp')X.v.gp=v;if(h==='play'||h==='win')X.v.ev=v;if(h==='top')X.v.top=v;if(h==='games')X.v.games=v;if(h==='code')X.v.code=v;X.part=itParts(X)[0]?.[0]||'';X.snap=itSnap(X);return X;}
 const itSnap=X=>JSON.stringify([X.kind,X.n,X.by,X.col,X.look,X.bg,X.how,X.v,X.from,X.to,X.day,X.dayEv,X.limit,X.max]);
@@ -8983,7 +9177,7 @@ function itErr(X,step){if(step===1){if(!X.n.trim())return'Give the item a name';
   if(X.day){if(!EV(X.dayEv))return'Pick the event day';}else if(X.to<X.from)return'The end date is before the start date';if(X.limit&&!(Number.isInteger(+X.max)&&+X.max>=1))return'Type how many copies';if(X.limit&&+X.max<X.got)return`${X.got} players have it already. The limit cannot be lower`;}return'';}
 /* what the avatar in the preview wears */
 function itLook(X){const who=X.who,P_=lookOf(who),L={...P_,...X.look,a:X.look.a||P_.a||[]};if(!X.look.g&&['hat','hair','set','shirt','bg','extra','hand'].includes(X.kind))L.g='';if(X.kind==='hair'&&P_.hat!=='hijab')L.hat='';return L;}
-const IT_WHO=[['migs','Short hair'],['ana','Long hair'],['amina','Hijab'],['lia','Curly']];
+const IT_WHO=[['migs','Male'],['ana','Female'],['amina','Hijab'],['lia','Curly']];
 function itPreview(X){const k=X.kind,gear=k==='racket'||k==='paddle',canBack=!gear&&k!=='bg'&&k!=='hair';
  return `<section class="it-stg ${gear?'gear':''}" style="background-image:url(${bgURL(k==='bg'?X.bg:X.by&&spons(X.by)?'sp:'+X.by:'comic',420,560)})">
  ${gear?`<div class="it-cv" data-k="itpv-gear">${live('gear',{p:gearOf(X.look)},'','','The '+k+'. Drag to turn')}</div>`:`<div class="it-cv" data-k="itpv-av">${live('dress',{p:itLook(X),f:k==='hat'?'hat':k==='hair'?'hair':'body',move:'idle',back:X.back&&canBack?1:0},'','','A player wearing the item. Drag to turn')}</div>`}
@@ -9000,13 +9194,13 @@ function itLogoUI(X){const L=X.look,places=[...(X.kind==='hand'&&ITEMS[L.it]?.r?
  const s=X.by&&spons(X.by),gearL=k=>k==='gb';
  const row=([k,n])=>{const off=k==='lh'&&(!['cap','visor','band','knot'].includes(L.hat)||L.cb);const opts=s?[['','No logo'],[gearL(k)?'sw_'+s.id:'sp_'+s.id,gearL(k)?'Partner logo':'Color badge'],...(gearL(k)?[]:[['sw_'+s.id,'White logo']])]:[['','No logo'],['tg','G!'],['tgw','Tara, G!'],['pinas','Pinas']];
   return `<div class="it-col"><b class="nw">${n}</b>${off?`<p class="mut sm">A logo fits on a cap, visor or headband.</p>`:`<div class="it-chips">${opts.map(([v,t])=>`<button class="it-chip nw ${(L[k]||'')===v?'on':''}" data-do="itLg:${k}:${v}">${t}</button>`).join('')}</div>`}</div>`;};
- return (s?`<div class="it-lgh">${spLogo(s.id,'big')}<span class="sm mut">The logo comes from the partner. Pick where it goes.</span></div>`:`<div class="tip sea">${ic('info',34)}<span>Tara G! items use our own logos. Pick a partner in step 1 to use theirs.</span></div>`)+places.map(row).join('')+(X.kind==='racket'&&L.gb?itSw('gbc','Logo color'):'');}
-function itDesign(X){const k=X.kind,L=X.look,parts=itParts(X),p=parts.some(q=>q[0]===X.part)?X.part:parts[0][0],s=X.by&&spons(X.by);
+ return (s?`<div class="it-lgh">${spLogo(s.id,'big')}<span class="sm mut">The logo comes from the partner. Pick where it goes.</span></div>`:`<div class="tip sea">${ic('info',34)}<span>Logos are off by default. Turn one on only if you want branding, or pick a partner in Step 1.</span></div>`)+places.map(row).join('')+(X.kind==='racket'&&L.gb?itSw('gbc','Logo color'):'');}
+function itDesign(X){const k=X.kind,L=X.look,parts=itParts(X),p=parts.some(q=>q[0]===X.part)?X.part:parts[0][0],s=X.by&&spons(X.by),own=PL(ME)?.roles?.includes('owner');
  const hats=HATS_.filter(h=>h[1].hat&&h[1].hat!=='hijab').map(([n,o])=>[n,o]);
  const B={hat:()=>itTiles(k==='set'?[['No hat',{hat:null,cb:null},!L.hat],...hats]:hats,{s:{crop:'head',h:150}})+(L.hat?itSw('hatc','Hat color')+itSw('hatc2','Second color',{none:1}):''),
   shirt:()=>itH('Cut')+itTiles(TOPS.map(([v,n])=>[n,{tt:v||'tee'}]),{s:{...BS_,h:150},noHat:1})+itSw('t','Main color')+itSw('t2','Second color',{none:1})+itSw('t3','Third color')+itH('Print')+`<div class="it-prints">${itTiles([['Plain',{tp:''}],...PRINTS.map(q=>[itCap(q),{tp:q}])],{s:{...BS_,h:150},noHat:1})}</div>`,
   bot:()=>L.tt==='dress'?`<div class="tip sea">${ic('info',34)}<span>A dress has its own skirt. Pick another top to change the bottom.</span></div>`:itH('Shape')+itTiles(BOTS.map(([v,n])=>[n,{bk:v||'shorts'}]),{s:{...BT_,h:150}})+itSw('b','Main color')+itSw('b2','Second color',{none:1}),
-  shoe:()=>itH('Shape')+itTiles(SHOEN.map(([v,n])=>[n,{shk:v||'shoe'}]),{s:{...BS_,h:150,zoom:2.3,cy:.32}})+itSw('sh','Shoe color')+itSw('sh2','Second color',{none:1}),
+  shoe:()=>itH('Brand')+itTiles([['None',{shb:''}],...SHOE_BRANDS.map(b=>[b.n,{shb:b.id,shk:b.shk,sh:b.sh,sh2:b.sh2,sh3:b.sh3}])],{s:{...BS_,h:150,zoom:2.3,cy:.34}})+itH('Shape')+itTiles(SHOEN.map(([v,n])=>[n,{shk:v||'shoe'}]),{s:{...BS_,h:150,zoom:2.3,cy:.34}})+itSw('sh','Shoe color')+itSw('sh2','Second color',{none:1}),
   hand:()=>itH('What is it?')+itTiles(Object.entries(ITEMS).map(([v,q])=>[q.n,{it:v,...(q.r?{}:{itl:''})}]),{s:HN_})+itSw('itc','Color',{none:1})+(ITEMS[L.it]?.r?'':`<p class="mut sm">A logo fits on the matcha, the coffee cup and the water bottle.</p>`),
   racket:()=>`<div class="it-row"><span><b>Add a racket or paddle</b><small class="mut">It comes with the set.</small></span>${tgl(!!L.g,'itGear','Add a racket')}</div>`+(L.g?`<div class="it-chips">${[['racket','Tennis racket'],['paddle','Pickleball paddle']].map(([v,n])=>`<button class="it-chip nw ${L.g===v?'on':''}" data-do="itGT:${v}">${n}</button>`).join('')}</div>`+(L.g==='paddle'?B.face():B.frame()):''),
   frame:()=>itH('Head shape')+itTiles([['Classic',{gk:'classic'}],['Tour',{gk:'tour'}],['Big head',{gk:'wide'}]],{gear:1})+itSw('gc','Frame color')+itSw('gc2','Second color')+itSw('gr','Grip color')+itSw('s1','Strings'),
@@ -9015,7 +9209,8 @@ function itDesign(X){const k=X.kind,L=X.look,parts=itParts(X),p=parts.some(q=>q[
   hair:()=>itSw('hc','Hair color',{cols:[...HAIRX,'#36C9A0','#FF8A2B']})+itSw('hc2','Hair tie color',{none:1})+(lookOf(X.who).hat==='hijab'?`<div class="tip sea">${ic('info',34)}<span>This player wears a hijab, so the hair is covered. Try another player.</span></div>`:''),
   bg:()=>`<div class="wts bgs">${[...(s?[['sp:'+s.id,s.n]]:[]),...BGS_].map(([id,n])=>`<button class="wdt ${X.bg===id?'on':''}" data-do="itBg:${id}" aria-pressed="${X.bg===id}" aria-label="${esc(n)}"><span class="wdq"><img alt="" src="${bgURL(id,150,190)}"></span><b class="el">${esc(n)}</b></button>`).join('')}</div>`,
   extra:()=>`<div class="tip sea">${ic('info',34)}<span>This is a special extra. You can change its name, how players get it and the dates.</span></div>`};
- return `${s&&k!=='bg'&&k!=='extra'?btn('Use the brand colors','itBrand','sun w',{ic:'brush'}):''}
+ return `${own?`<div class="it-aibar"><span>${ic('sparkle',28)}<b>Have a flat layout or reference photo?</b><small class="mut">Generate 3D components with Admin PIN.</small></span>${btn('AI 3D Studio','avStudio:ed','sun s',{i:'sparkle'})}</div>`:''}
+ ${s&&k!=='bg'&&k!=='extra'?btn('Use the brand colors','itBrand','sun w',{ic:'brush'}):''}
  ${parts.length>1?`<div class="seg w it-parts">${parts.map(([id,n])=>`<button class="${p===id?'on':''}" data-do="itPart:${id}">${n}</button>`).join('')}</div>`:''}<div class="it-body">${B[p]()}</div>`;}
 const itDate=n=>{const d=day(n);return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;};
 const itDayN=v=>{const[y,m,d]=v.split('-').map(Number),a=new Date(y,m-1,d,12),b=day(0,12);return Math.round((a-b)/864e5);};
@@ -9027,22 +9222,33 @@ function itGet(X){const h=X.how,evSel=(v,k)=>sel(v,[['','Pick an event'],...itEv
  ${X.day?fld('Which event',evSel(X.dayEv,'dayEv'),EV(X.dayEv)?`Players can get it on ${fD(day(EV(X.dayEv).d))} only.`:''):`<div class="it-two">${fld('From',inp(itDate(X.from),'itV:from',{t:'date'}))}${fld('To',inp(itDate(X.to),'itV:to',{t:'date'}))}</div>`}
  ${itH('Copies')}<div class="it-chips">${[[0,'No limit'],[1,'Limited copies']].map(([v,n])=>`<button class="it-chip nw ${+X.limit===v?'on':''}" data-do="itLim:${v}">${n}</button>`).join('')}</div>${X.limit?fld('How many',inp(X.max,'itV:max',{t:'number',a:'min="1" inputmode="numeric"'}),X.got?`${X.got} players have it now.`:'Rare items feel special.'):''}`;}
 function itMsg(X){const d=itObj(X),when_=d.day?`Only on ${fD(day(d.from))} (${EV(d.day).n})`:`${fD(day(d.from))} to ${fD(day(d.to))}`,[h,v]=d.how;
- return [`Hi ${d.by?itBy(d)+' team':'team'},`,'',`Your item in Tara G! is set up.`,`Item: ${d.n} (${itK(X.kind).n.toLowerCase()})`,`When: ${when_}`,`How players get it: ${h==='code'?'They type a code':howTxt(d)}`,...(h==='code'?[`Code: ${v}`]:[]),`Copies: ${d.max||'no limit'}`,'',h==='code'?'Please print the code where players can see it.':'Please share it with your customers.','','Thank you!','Tara G!'].join('\n');}
+ return [`Hi ${d.by?itBy(d)+' team':'team'},`,'',`Your item in Tara G! is set up.`,`Item: ${d.n} (${itK(X.kind).n.toLowerCase()})`,`Collection: ${colOf(d.col).n}`,`When: ${when_}`,`How players get it: ${h==='code'?'They type a code':howTxt(d)}`,...(h==='code'?[`Code: ${v}`]:[]),`Copies: ${d.max||'no limit'}`,'',h==='code'?'Please print the code where players can see it.':'Please share it with your customers.','','Thank you!','Tara G!'].join('\n');}
 function itCheck(X){const d=itObj(X),k=X.kind,locked=d.how[0]!=='free';
  const inner=`<div class="it-wpic" style="${k==='bg'?'':`background-image:url(${bgURL(d.by?'sp:'+d.by+'!':'comic',210,260)})`}">${itPic(d)}${locked?`<i class="wdl">${g('lock-simple')}</i>`:''}</div><b class="el">${esc(d.n||'No name')}</b><small class="el">${howTxt(d)}</small>`;
- const rows=[['Kind',itK(k).n],['Partner',itBy(d)],['Players get it',d.how[0]==='code'?'Code '+d.how[1]:howTxt(d)],['When',d.day?'Event day, '+fS(day(d.from)):`${fS(day(d.from))} to ${fS(day(d.to))}`],['Copies',d.max||'No limit']];
+ const rows=[['Kind',itK(k).n],['Collection',colOf(d.col).n],['Partner',itBy(d)],['Players get it',d.how[0]==='code'?'Code '+d.how[1]:howTxt(d)],['When',d.day?'Event day, '+fS(day(d.from)):`${fS(day(d.from))} to ${fS(day(d.to))}`],['Copies',d.max||'No limit']];
  return `<div class="it-chk"><div class="it-sum">${rows.map(([a,b])=>`<div><small>${a}</small><b class="el">${esc(b)}</b></div>`).join('')}</div><figure><figcaption class="nw">In the wardrobe</figcaption><div class="it-wcard">${inner}<span class="btn s w ${locked?'sun':'go'}" aria-hidden="true">${locked?({gp:'Get it',code:'Type the code',top:'See the ranks',games:'Find a game'}[d.how[0]]||'See the event'):'Wear it'}</span></div></figure></div>
  ${itSt(d)==='ended'?`<div class="tip coral">${ic('warn',34)}<span>These dates or copies are finished. The item will not show in the shop.</span></div>`:''}
  ${fld(d.by?'Message for the partner':'Message for your team',`<textarea class="inp it-msg" rows="8" readonly>${esc(itMsg(X))}</textarea>`)}${btn('Copy message','itCopyMsg','sea',{i:'copy'})}`;}
 function itEditor(arg){let X=U.itd;if(arg==='new'){if(!X||X.id)X=U.itd=itNewDraft();}else{if(!X||X.id!==arg){const d=DROPS.find(z=>z.id===arg);if(!d)return phd('Avatar items','')+`<section class="board">${empty('ace_sad','That item is gone','It may have been a test item.',lk('All items','hq-looks','go'))}</section>`;X=U.itd=itDraftOf(d);}}
- const st=X.step,names=['What is it','Design','How to get it','Check'];
+ const st=X.step,names=['What is it','Design','How to get it','Check'],own=PL(ME)?.roles?.includes('owner');
  const s1=()=>`${itH('Kind')}<div class="it-kinds">${(X.kind==='extra'?[['extra',IT_X]]:Object.entries(IT_K)).map(([k,v])=>`<button class="opt it-kind ${X.kind===k?'on':''}" data-do="itKd:${k}" aria-pressed="${X.kind===k}">${ic(v.ic,44)}<b class="nw">${v.n}</b></button>`).join('')}</div>
-  ${fld('Name',inp(X.n,'itV:n',{id:'itn',ph:'Example: Buko Splash',a:'maxlength="18" autocomplete="off"'}),'18 letters at most.')}${itH('Collection')}<div class="it-chips">${COLLS.map(c=>`<button class="it-chip nw ${(X.col||'partner')===c.id?'on':''}" data-do="itCol:${c.id}">${c.n}</button>`).join('')}</div>${itH('Partner')}<div class="it-pts"><button class="it-pt tg ${X.by?'':'on'}" data-do="itBy:" aria-pressed="${!X.by}" aria-label="Tara G! item" data-tip="Tara G! item"><img src="${IMG.mark}" alt=""></button>${bySize(SPONS).map(s=>`<button class="it-pt ${X.by===s.id?'on':''}" data-do="itBy:${s.id}" aria-pressed="${X.by===s.id}" aria-label="${esc(s.n)}" data-tip="${esc(s.n)}">${spLogo(s.id)}</button>`).join('')}</div>`;
+  ${fld('Name',inp(X.n,'itV:n',{id:'itn',ph:'Example: Buko Splash',a:'maxlength="18" autocomplete="off"'}),'18 letters at most.')}
+  <div class="row btw">${itH('Collection')}${btn('New collection','itColNew','s ghost',{i:'plus'})}</div>
+  <div class="it-chips">${COLLS.map(c=>`<button class="it-chip nw ${(X.col||'partner')===c.id?'on':''}" data-do="itCol:${c.id}">${esc(c.n)}</button>`).join('')}</div>
+  <small class="mut">Choosing a collection groups this item in the Avatar Store and Wardrobe Drops shelf.</small>
+  ${itH('Partner (optional)')}<div class="it-pts"><button class="it-pt tg ${X.by?'':'on'}" data-do="itBy:" aria-pressed="${!X.by}" aria-label="No partner (Tara G!)" data-tip="No partner">${ic('hangeri',34)}</button>${bySize(SPONS).map(s=>`<button class="it-pt ${X.by===s.id?'on':''}" data-do="itBy:${s.id}" aria-pressed="${X.by===s.id}" aria-label="${esc(s.n)}" data-tip="${esc(s.n)}">${spLogo(s.id)}</button>`).join('')}</div>`;
  const body=st===1?s1():st===2?itDesign(X):st===3?itGet(X):itCheck(X),err=itErr(X,st);
- return phd(X.id?'Edit item':'New item',X.id?esc(X.n):'Four short steps.',btn('All items','itCancel','s',{i:'arrow-left'}))+
+ return phd(X.id?'Edit item':'New item',X.id?esc(X.n):'Four short steps.',`<div class="row wrap gap8">${own?btn('AI 3D Studio','avStudio:ed','sun s',{i:'sparkle'}):''}${btn('All items','itCancel','s',{i:'arrow-left'})}</div>`)+
  `<div class="it-ed">${itPreview(X)}<section class="board it-pan"><nav class="it-steps" aria-label="Steps">${names.map((n,i)=>`<button class="${st===i+1?'on':i+1<st?'done':''}" data-do="itStep:${i+1}" ${st===i+1?'aria-current="step"':''} aria-label="Step ${i+1}: ${n}"><i>${i+1<st?g('check'):i+1}</i><span class="nw">${n}</span></button>`).join('')}</nav>
  <h2 class="it-title">${['What is it?','Design it','How do players get it?','Check and save'][st-1]}</h2>${body}
  <div class="it-foot">${st>1?btn('Back','itStep:'+(st-1),'l',{i:'arrow-left'}):''}${err?`<small class="it-err" role="status">${err}</small>`:'<span class="f1"></span>'}${st<4?btn('Next','itStep:'+(st+1),'go l'):btn(X.id?'Save changes':'Add to shop','itSave','go l',{i:'check'})}</div></section></div>`;}
+function itColBody(){const C=U.itc;if(!C)return'';
+ return `<div class="col gap12">${fld('Collection name',inp(C.n,'itColIn:n',{id:'itcn',ph:'Example: Summer 2026',a:'maxlength="22" autocomplete="off"'}))}
+  ${fld('Short badge tag',inp(C.tag,'itColIn:tag',{ph:'Example: SUPERHERO REPLICA',a:'maxlength="20" autocomplete="off"'}))}
+  ${fld('Description',`<textarea class="inp" rows="2" data-in="itColIn:d" placeholder="Shown on the Avatar Store banner...">${esc(C.d)}</textarea>`)}
+  <div class="it-col"><b class="nw">Theme color</b><div class="it-sws">${IT_COL_C.map(c=>`<button class="sw ${C.c===c?'on':''}" style="--c:${c}" data-do="itColPick:c:${c}" aria-label="Color ${c}"></button>`).join('')}</div></div>
+  <div class="it-col"><b class="nw">Icon</b><div class="it-chips">${IT_COL_IC.map(i=>`<button class="it-chip nw ${C.ic===i?'on':''}" data-do="itColPick:ic:${i}" aria-label="Icon ${i}">${ic(i,22)}</button>`).join('')}</div></div>
+  ${fld('Store backdrop',sel(C.bg,BGS_,'itColIn:bg',{l:'Backdrop'}))}</div>`;}
 P['hq-looks']=arg=>{itLogos();return arg?itEditor(arg):itList();};META['hq-looks']={app:'hq',title:'Avatar items'};
 /* ---------- actions ---------- */
 const itGo=h=>{if(location.hash==='#'+h)upd();else go(h);};
@@ -9050,6 +9256,15 @@ const itD=id=>DROPS.find(d=>d.id===id);
 Object.assign(A,{
  itF(k,v){U.itf[k]=v;U.itpg=0;sfx('move');upd();},itSel(v,k){A.itF(k,v);},itClear(){U.itf.by='all';U.itf.k='all';U.itf.col='all';U.itpg=0;upd();},
  itNew(){U.itd=itNewDraft();itGo('hq-looks-new');},itEdit(id){U.itd=itDraftOf(itD(id));itGo('hq-looks-'+id);},
+ itColNew(){U.itc={id:'',n:'',tag:'NEW RELEASE',d:'',c:'#3E2EE6',bg:'city',ic:'star'};A._dlg=itColBody;dlg({title:'New collection',icon:'hangeri',body:itColBody(),foot:btn('Create collection','itColSave','go w',{i:'check'}),onClose:()=>{A._dlg=null;U.itc=null;}});},
+ itColEdit(id){const c=COLLS.find(z=>z.id===id);if(!c)return;U.itc=JSON.parse(JSON.stringify(c));A._dlg=itColBody;dlg({title:'Edit collection',icon:c.ic||'hangeri',body:itColBody(),foot:btn('Save collection','itColSave','go w',{i:'check'}),onClose:()=>{A._dlg=null;U.itc=null;}});},
+ itColIn(v,k){if(U.itc)U.itc[k]=v;},
+ itColPick(k,v){if(!U.itc)return;U.itc[k]=v;sfx('tap');upd();},
+ itColSave(){const C=U.itc;if(!C)return;const nm=C.n.trim();if(!nm)return toast('Give the collection a name','bad');
+  const tag=(C.tag||'RELEASE').trim().toUpperCase();
+  if(C.id){const t=COLLS.find(z=>z.id===C.id);if(t)Object.assign(t,{n:nm,tag,d:C.d.trim(),c:C.c,bg:C.bg,ic:C.ic});toast(nm+' updated','ok','hangeri');}
+  else{const id=nid('col');COLLS.unshift({id,n:nm,tag,d:C.d.trim()||'Custom released collection.',c:C.c,bg:C.bg,ic:C.ic});if(U.itd)U.itd.col=id;if(U.avp)U.avp.col=id;log('Avatar items','Created collection '+nm,tag);toast(nm+' collection created!','ok','hangeri');}
+  closeDlg(true);upd();},
  itPause(id){const d=itD(id),p=d.st!=='paused';d.st=p?'paused':d.from>0?'soon':'live';log('Avatar items',(p?'Paused ':'Started ')+d.n,itBy(d));toast(p?d.n+' is hidden from the shop':d.n+' is back','ok','hangeri');upd();},
  itAgain(id){const d=itD(id),full=d.max&&d.got>=d.max,more=full?d.max:0;ask('Run '+esc(d.n)+' again?',`It goes back in the shop for 30 days from today.${full?` It gets <b>${more} more copies</b>.`:''}`,'Run it',()=>{d.from=0;d.to=30;d.day='';d.st='live';if(full)d.max+=more;log('Avatar items','Ran '+d.n+' again','30 days'+(full?`, ${more} more copies`:''));toast(d.n+' is in the shop','ok','hangeri');upd();},{icon:'hangeri'});},
  itDup(id){const d=itD(id),base=d.n.slice(0,15).trim();let n=2;while(DROPS.some(z=>z.n===base+' '+n))n++;const c=JSON.parse(JSON.stringify(d));Object.assign(c,{id:nid('d'),n:base+' '+n,got:0,mo:0,at:Date.now(),st:'paused',from:Math.max(0,c.from),to:c.to<0?30:c.to,day:''});if(c.how[0]==='code'){c.how[1]=itMakeCode(c.by,c.n);}DROPS.push(c);U.itf.tab=itSt(c)==='soon'?'soon':'live';U.itpg=0;log('Avatar items','Copied '+d.n,'New item '+c.n+', paused');toast('Copy made. It is paused until you start it','ok','hangeri');upd();},
@@ -9061,7 +9276,7 @@ Object.assign(A,{
  itP(s){const X=U.itd,p=JSON.parse(decodeURIComponent(s));for(const k in p){if(p[k]===null)delete X.look[k];else X.look[k]=p[k];}if(X.kind==='set'&&p.hat&&X.look.hatc===undefined)X.look.hatc='#FF5563';if(X.kind==='set'&&p.hat===null){delete X.look.lh;delete X.look.hatc;delete X.look.hatc2;}sfx('tap');upd();},
  itC(k,c){const L=U.itd.look;if(c)L[k]=c;else L[k]='';if(k==='s1')L.s2=c;sfx('tap');upd();},itCx(v,k){const L=U.itd.look;L[k]=v;if(k==='s1')L.s2=v;clearTimeout(A._it);A._it=setTimeout(upd,70);},
  itLg(k,v){const X=U.itd;X.look[k]=v||'';if(k==='gb'){const s=X.by&&spons(X.by);X.look.gbc=v&&X.look.g!=='paddle'?(s?s.c1:'#1B2C5E'):'';}X.back=k==='lb'&&!!v;sfx('tap');upd();},
- itGear(){const L=U.itd.look;if(L.g)GF.forEach(k=>delete L[k]);else{Object.assign(L,itDef('racket'));const s=U.itd.by&&spons(U.itd.by);if(s){L.gb='sw_'+s.id;L.gbc=s.c1;}else L.gb='tg';}sfx('move');upd();},
+ itGear(){const L=U.itd.look;if(L.g)GF.forEach(k=>delete L[k]);else{Object.assign(L,itDef('racket'));const s=U.itd.by&&spons(U.itd.by);if(s){L.gb='sw_'+s.id;L.gbc=s.c1;}else L.gb='';}sfx('move');upd();},
  itGT(t){const X=U.itd,L=X.look;if(L.g===t)return;const logo=L.gb,col={gc:L.gc,gc2:L.gc2};GF.forEach(k=>delete L[k]);Object.assign(L,itDef(t),col,{gb:logo||''});if(t==='paddle')L.gbc='';sfx('move');upd();},
  itBg(id){U.itd.bg=id;sfx('move');upd();},
  itBrand(){const X=U.itd,s=spons(X.by),L=X.look,k=X.kind,dk=shadeHex(s.c1,-.45);if(!s)return;
@@ -9076,11 +9291,11 @@ Object.assign(A,{
  itCopyMsg(){itCopy(itMsg(U.itd),'Message copied');},
  itSave(){const X=U.itd;for(let s=1;s<4;s++){const e=itErr(X,s);if(e){X.step=s;upd();return toast(e,'bad');}}const o=itObj(X);let d=itD(X.id);const isNew=!d;
   if(isNew){d={...o,id:nid('d'),got:0,mo:0,at:Date.now()};DROPS.push(d);}else{const{got,mo}=d;Object.assign(d,o,{got,mo});if(!o.bg)delete d.bg;}
-  log('Avatar items',(isNew?'Made ':'Changed ')+d.n,`${itK(X.kind).n}, ${itBy(d)}, ${d.how[0]==='code'?'code '+d.how[1]:howTxt(d)}, ${d.max?d.max+' copies':'no limit'}`);
+  log('Avatar items',(isNew?'Made ':'Changed ')+d.n,`${itK(X.kind).n}, ${colOf(d.col).n}, ${itBy(d)}, ${d.how[0]==='code'?'code '+d.how[1]:howTxt(d)}, ${d.max?d.max+' copies':'no limit'}`);
   const s=itSt(d);U.itf={tab:s==='paused'?'live':s,by:'all',k:'all',col:'all'};U.itpg=0;U.itd=null;confetti(1100);toast(isNew?(s==='live'?d.n+' is in the shop':d.n+' is saved'):'Changes saved','ok','hangeri');go('hq-looks');}});
 function itSetBy(X,id){const s=id&&spons(id),L=X.look;X.by=s?id:'';const own=v=>v&&/^(sp|sw)_|^tgw?$|^pinas$/.test(v);
- for(const k of['lg','lb','lh'])if(own(L[k]))L[k]=s?(/^sw_/.test(L[k])?'sw_':'sp_')+id:/^(sp|sw)_/.test(L[k])?'tg':L[k];
- if(own(L.gb)){L.gb=s?'sw_'+id:L.g==='paddle'?'tgw':'tg';L.gbc=L.g==='paddle'?'':s?s.c1:'#1B2C5E';}
+ for(const k of['lg','lb','lh'])if(own(L[k]))L[k]=s?(/^sw_/.test(L[k])?'sw_':'sp_')+id:/^(sp|sw)_/.test(L[k])?'':L[k];
+ if(own(L.gb)){L.gb=s?'sw_'+id:'';L.gbc=L.g==='paddle'?'':s?s.c1:'';}
  if(X.kind==='bg')X.bg=s?'sp:'+id:'comic';}
 /* a code from the partner name, the item name and a count. same input, same code: no chance involved */
 function itMakeCode(by,n,id){const pre=(by&&spons(by)?spons(by).n:'TARA').toUpperCase().replace(/[^A-Z]/g,'').slice(0,4),abc='ABCDEFGHJKMNPRSTUVWXYZ';let i=1,c;do{const r=FAIR.rng(sha256(pre+'|'+(n||'item')+'|'+i++));c=pre+range(4).map(()=>abc[FAIR.int(r,abc.length)]).join('');}while(DROPS.some(d=>d.id!==id&&d.how[1]===c));return c;}
@@ -14392,30 +14607,32 @@ class River{constructor(R,k,q=1){this.R=R;this.k=k;this.T=RVT[k];this.P=rvPlan(R
 }
 
 /* ---------- avplus.js ---------- */
-/* ===== AI Flat-Layout & Reference Photo 3D Avatar Studio =====
-   Upload a flat layout or reference photo, describe what you want (top, bottom,
-   eye accessory, avatar set, pair uniform, hair, racket), optionally attach an
-   existing sponsor or custom sponsor logo, unlock with the 4-digit Admin PIN,
-   and generate 3D iterations until you accept or save to a Collection. ===== */
+/* ===== Admin-Only AI Flat-Layout & Reference Photo 3D Avatar Studio =====
+   Available ONLY to Admin/Owner inside HQ → Avatar items (creation) & HQ → AI use.
+   Upload a flat layout or reference photo, describe what you want (avatar set, top,
+   bottom, shoes, eye accessory, hair, racket), optionally attach an existing sponsor
+   or custom sponsor logo, unlock with the 4-digit Admin PIN, and generate 3D
+   iterations until you accept or save to a Collection. ===== */
 const AVP_TGTS=[
- ['set','Avatar set'],['pair','Pair uniform'],['top','Top'],['bot','Bottom'],
+ ['set','Avatar set'],['top','Top'],['bot','Bottom'],['shoe','Shoes'],
  ['eye','Eye accessory'],['hair','Hair'],['racket','Racket']];
 const AVP_PRESETS=[
- ['Summer 2026 resort','Summer 2026 coral wave pair uniform, breathable skort and UV shield','pair','summer26'],
- ['Iron Monarch hero','Iron Monarch emerald armored cowl hood, titanium faceplate mask and golden cloak clasps','set','doom26'],
- ['Manila 125 tour','Rose pink tour pro tank, white pleated skirt, white visor and aero spin racket','set','replica99'],
+ ['Doomsday hero','Doctor Iron emerald armored cowl hood, titanium faceplate mask and golden cloak clasps','set','doom26'],
+ ['Summer 2026 kit','Summer 2026 coral wave athletic kit with cropped polo for women, tailored polo for men and UV shield','set','summer26'],
+ ['Manila 125 tour','Royal indigo and periwinkle tour dress with volt lime trim and aero spin racket','set','replica99'],
+ ['Pro court shoe','NYKE tour court speed shoe in volt lime and carbon black','shoe','shoes26'],
  ['Shield eyewear','Sporty wraparound UV mirror shield glasses with neon accent frame','eye','summer26']];
 const AVP_SAMPS=[
- {id:'samp_sum',n:'Summer flat',tgt:'pair',col:'summer26',pal:['#FF6B4A','#1CC8C8','#FFD23F','#1B2C5E'],
-  prompt:'Tropical sunset wave pair uniform with coral top, aqua trim, white court shorts/skort',
-  draw(x,w,h){const g=x.createLinearGradient(0,0,w,h);g.addColorStop(0,'#FF6B4A');g.addColorStop(.55,'#FF9F43');g.addColorStop(1,'#1CC8C8');x.fillStyle=g;x.fillRect(0,0,w,h);
-   x.fillStyle='#FFFFFF';x.beginPath();x.moveTo(w*.24,h*.16);x.lineTo(w*.76,h*.16);x.lineTo(w*.86,h*.36);x.lineTo(w*.72,h*.44);x.lineTo(w*.7,h*.84);x.lineTo(w*.3,h*.84);x.lineTo(w*.28,h*.44);x.lineTo(w*.14,h*.36);x.closePath();x.fill();
-   x.fillStyle='#FF6B4A';x.fillRect(w*.3,h*.22,w*.4,h*.24);x.fillStyle='#1CC8C8';x.fillRect(w*.3,h*.46,w*.4,h*.12);x.fillStyle='#FFD23F';x.beginPath();x.arc(w*.5,h*.34,w*.09,0,7);x.fill();}},
- {id:'samp_doom',n:'Iron Monarch flat',tgt:'set',col:'doom26',pal:['#125E3F','#B8C4D4','#E3B341','#1C2430'],
-  prompt:'Iron Monarch dark emerald armored cowl hood, brushed steel faceplate mask, gold clasps',
+ {id:'samp_doom',n:'Doomsday flat',tgt:'set',col:'doom26',pal:['#125E3F','#B8C4D4','#E3B341','#1C2430'],
+  prompt:'Doctor Iron dark emerald armored cowl hood, brushed steel faceplate mask, gold clasps',
   draw(x,w,h){x.fillStyle='#1C2430';x.fillRect(0,0,w,h);x.fillStyle='#125E3F';x.beginPath();x.moveTo(w*.18,h*.12);x.lineTo(w*.82,h*.12);x.lineTo(w*.88,h*.88);x.lineTo(w*.12,h*.88);x.closePath();x.fill();
    x.fillStyle='#B8C4D4';x.beginPath();x.roundRect(w*.32,h*.2,w*.36,h*.4,18);x.fill();x.fillStyle='#1C2430';x.fillRect(w*.38,h*.34,w*.09,h*.05);x.fillRect(w*.53,h*.34,w*.09,h*.05);
    x.fillStyle='#E3B341';x.beginPath();x.arc(w*.26,h*.72,w*.07,0,7);x.arc(w*.74,h*.72,w*.07,0,7);x.fill();}},
+ {id:'samp_sum',n:'Summer flat',tgt:'set',col:'summer26',pal:['#FF6B4A','#1CC8C8','#FFD23F','#1B2C5E'],
+  prompt:'Tropical sunset wave court kit with coral polo, aqua trim, white athletic shorts or skirt',
+  draw(x,w,h){const g=x.createLinearGradient(0,0,w,h);g.addColorStop(0,'#FF6B4A');g.addColorStop(.55,'#FF9F43');g.addColorStop(1,'#1CC8C8');x.fillStyle=g;x.fillRect(0,0,w,h);
+   x.fillStyle='#FFFFFF';x.beginPath();x.moveTo(w*.24,h*.16);x.lineTo(w*.76,h*.16);x.lineTo(w*.86,h*.36);x.lineTo(w*.72,h*.44);x.lineTo(w*.7,h*.84);x.lineTo(w*.3,h*.84);x.lineTo(w*.28,h*.44);x.lineTo(w*.14,h*.36);x.closePath();x.fill();
+   x.fillStyle='#FF6B4A';x.fillRect(w*.3,h*.22,w*.4,h*.24);x.fillStyle='#1CC8C8';x.fillRect(w*.3,h*.46,w*.4,h*.12);x.fillStyle='#FFD23F';x.beginPath();x.arc(w*.5,h*.34,w*.09,0,7);x.fill();}},
  {id:'samp_pro',n:'Tour 125 flat',tgt:'set',col:'replica99',pal:['#3E2EE6','#9E96F5','#D8F53C','#151822'],
   prompt:'WTA 125 Manila royal indigo and periwinkle color-blocked high-neck zip dress with black waist panel and volt lime trim',
   draw(x,w,h){x.fillStyle='#F4F7FC';x.fillRect(0,0,w,h);
@@ -14449,16 +14666,14 @@ function avpRegisterLogo(prefix,im,label){
 
 function avpMakeSample(s){
  const c=document.createElement('canvas');c.width=192;c.height=192;s.draw(c.getContext('2d'),192,192);
- const lid=avpRegisterLogo('fl',c,s.n);
- return{name:s.n,w:192,h:192,src:c.toDataURL('image/png'),pal:s.pal.slice(),lid};}
+ return{name:s.n,w:192,h:192,src:c.toDataURL('image/png'),pal:s.pal.slice()};}
 
 function avpInit(opts={}){
  const L=LK(),sex=L.gn||(PL(ME).sex==='F'?'F':'M');
- if(!U.avp){U.avp={tgt:opts.tgt||'set',prompt:'',col:opts.col||'summer26',name:'',flat:null,
-  spOn:false,spMode:'pick',spId:SPONS[0]?.id||'',spName:'',spLogo:null,
-  pin:'',ok:false,err:'',busy:false,real:null,fig:sex,bt:L.bt||'medium',pair:false,back:false,hist:[],cur:-1};}
- else{if(opts.tgt)U.avp.tgt=opts.tgt;if(opts.col)U.avp.col=opts.col;}
- if(U.avp.tgt==='pair')U.avp.pair=true;
+ if(!U.avp){U.avp={tgt:opts.tgt||'set',prompt:'',col:opts.col||COLLS[0]?.id||'doom26',name:'',flat:null,
+  spOn:false,spMode:'pick',spId:SPONS[0]?.id||'',spName:'',spLogo:null,fromEd:!!opts.fromEd,
+  pin:'',ok:false,err:'',busy:false,real:null,fig:sex,bw:48,back:false,hist:[],cur:-1};}
+ else{if(opts.tgt)U.avp.tgt=opts.tgt;if(opts.col)U.avp.col=opts.col;U.avp.fromEd=!!opts.fromEd;}
  aiReal().then(r=>{if(U.avp){U.avp.real=r?1:0;upd();}});
  return U.avp;}
 
@@ -14480,13 +14695,19 @@ function avpSynth(S,seed){
  const br=avpBrandInfo(S),r=FAIR.rng(sha256(`${S.tgt}|${q}|${pal.join(',')}|${br.label}|${seed}`));
  const pick=L=>L[FAIR.int(r,L.length)];
  const c1=br.c1&&seed%2===1?br.c1:pal[0],c2=br.c2&&seed%2===1?br.c2:pal[1],c3=br.c3&&seed%2===1?br.c3:pal[2],c4=pal[3]||shadeHex(c1,-.45);
- const doom=/doom|monarch|iron|armor|hood|mask|avenger|cape|steel|cloak/.test(q);
+ const doom=/doom|monarch|iron|armor|hood|mask|avenger|cape|steel|cloak|hero|thor|spider|panther|captain/.test(q);
  const sum=/summer|tropical|wave|resort|beach|sunset|palm|coral|bay/.test(q);
  const tour=/alex|camille|wta|125|slam|pro|tour|manila|rizal|replica/.test(q);
  const P={},notes=[];
  if(S.tgt==='eye'){
   const e=doom?'doommask':/shield|uv|visor|sport|wrap|mirror/.test(q)?'shield':/brow|club/.test(q)?'browline':/wire|round|metal/.test(q)?'wire':/rect|y2k|narrow/.test(q)?'rect':pick(['shield','browline','wire','rect','shades','doommask']);
   P.e=e;P.ec=e==='doommask'?'#B8C4D4':c1;notes.push('3D eyewear: '+e);
+ }else if(S.tgt==='shoe'){
+  const sb=/nyke|nike|vapor/.test(q)?'nyke':/asick|asic|gel/.test(q)?'asicks':/adid/.test(q)?'adidaz':/on-?court|on /.test(q)?'oncourt':/new/.test(q)?'newcourt':/babo|jet/.test(q)?'babopro':SHOE_BRANDS[(seed-1)%SHOE_BRANDS.length].id;
+  const info=SHOE_BRANDS.find(z=>z.id===sb)||SHOE_BRANDS[0];
+  P.shb=sb;P.shk=/high|boot/.test(q)?'high':/run|vapor|gel|jet/.test(q)?'run':'shoe';
+  P.sh=c1;P.sh2=c2;P.sh3=c3;P.so='#FFFFFF';
+  notes.push('Branded court shoe: '+info.n);
  }else if(S.tgt==='hair'){
   const fem=S.fig==='F';
   const h=/bubble/.test(q)?'bubble':/claw/.test(q)?'claw':/hime/.test(q)?'hime':/bob|tuck/.test(q)?'tuckbob':/comma/.test(q)?'comma':/edgar/.test(q)?'edgar':/ivy/.test(q)?'ivy':/curl|taper/.test(q)?'tapercurl':/wave/.test(q)?'sidewave':/bun/.test(q)?'lowbun':/bang|wispy/.test(q)?'wispy':/alex/.test(q)?'alexpony':/cami/.test(q)?'camipony':/pony/.test(q)?pick(['alexpony','camipony','sleekpony','curtpony']):pick(fem?['alexpony','camipony','bubble','curtpony','claw','layered','sidewave','hime','tuckbob','wispy']:['comma','tapercurl','ivy','edgar','layered','sleekpony']);
@@ -14494,39 +14715,40 @@ function avpSynth(S,seed){
   notes.push('Sculpted 3D hair: '+h);
  }else if(S.tgt==='racket'){
   const pad=/paddle|pickle/.test(q);
-  P.g=pad?'paddle':'racket';P.gk=pad?pick(['classic','long','wide']):pick(['tour','classic','pro']);
+  P.g=pad?'paddle':'racket';P.gk=pad?pick(['classic','long','round']):pick(['tour','classic','wide']);
   P.gc=c1;P.gc2=c2;P.gr=c4;P.s1=c3;P.s2=c3;P.dp=c2;
-  if(br.gearLogo){P.gb=br.gearLogo;P.gbc=pad?'':c1;}else if(S.flat){P.gb=S.flat.lid;P.gbc='';}
+  P.gb=br.gearLogo||'';P.gbc=br.gearLogo&&!pad?c1:'';
   notes.push((pad?'Pickleball paddle':'Tennis frame')+' ('+P.gk+')');
  }else if(S.tgt==='bot'){
   const fem=S.fig==='F';
-  P.bk=/pleat|skirt/.test(q)?'skirt':/skort/.test(q)?'skort':/tight|legging/.test(q)?'tights':/pant|jogger/.test(q)?'pants':pick(fem?['skirt','skort','shorts','tights']:['shorts','pants','tights']);
-  P.b=c1;P.b2=c2;notes.push('3D bottom: '+P.bk);
+  P.bk=/pleat/.test(q)?'pleat':/skirt/.test(q)?'skirt':/wrap/.test(q)?'wrap':/tight|legging/.test(q)?'leggings':/pant|jogger/.test(q)?'pants':pick(fem?['pleat','skirt','wrap','shorts','leggings']:['shorts','pants','leggings']);
+  P.b=c1;P.b2=c2;notes.push('3D bottom: '+P.bk+' (adapts for Male/Female)');
  }else{
-  const isPair=S.tgt==='pair'||/pair|couple|match|team|duo/.test(q);
-  const tops=isPair?['u_tropics','u_slam','u_club','u_pro','u_heritage','u_doom']:['slam','tank','polo','tee','crop','hoodie','jacket','jersey','dress','u_tropics','u_slam','u_pro'];
-  let tt=doom?(isPair?'u_doom':'u_doom'):sum?(isPair?'u_tropics':'u_tropics'):tour?(isPair?'u_slam':'slam'):/dress/.test(q)?'dress':/hood/.test(q)?'hoodie':/jacket/.test(q)?'jacket':/polo/.test(q)?'polo':/crop/.test(q)?'crop':/tank/.test(q)?'tank':tops[(seed-1)%tops.length];
-  if(S.tgt==='top'&&PAIR_UNI[tt]&&!isPair)tt=pick(['slam','tank','polo','tee','crop','jacket']);
-  const prints=doom?['v','split','band','']:sum?['waves','leaves','rays','fade']:['side','v','stripe','band','split',''];
+  const tops=['polo','slam','tank','tee','zip','hoodie','jersey','dress','u_tropics','u_slam','u_doom'];
+  let tt=doom?'u_doom':sum?'polo':tour?'u_slam':/dress/.test(q)?'dress':/hood/.test(q)?'hoodie':/jacket|zip/.test(q)?'zip':/polo/.test(q)?'polo':/tank/.test(q)?'tank':/jersey/.test(q)?'jersey':tops[(seed-1)%tops.length];
+  const prints=doom?['bolt','block','side','']:sum?['waves','leaves','sun','']:['side','stripe','band','split',''];
   P.tt=tt;P.tp=prints[(seed-1)%prints.length];P.t=c1;P.t2=c2;P.t3=c3;
-  if(br.logo){P.lg=br.logo;P.lb=br.backLogo;}else if(S.flat&&seed%2===1){P.lg=S.flat.lid;}
+  /* Never stamp a logo unless Sponsored is explicitly toggled ON */
+  P.lg=br.logo||'';P.lb=br.backLogo||'';P.lh='';
   if(S.tgt!=='top'){
-   P.bk=S.fig==='F'?pick(['skirt','skort','shorts']):'shorts';P.b=doom?'#1B2330':c4;P.b2=c2;
-   P.sh='#FFFFFF';P.sh2=c1;P.sh3=c3;P.so='#FFFFFF';
-   if(doom){P.hat='doomhood';P.hatc=c1;P.hatc2=shadeHex(c1,-.35);P.e='doommask';P.ec='#B8C4D4';P.a=['clasp'];P.ac={clasp:c3};}
+   P.bk=S.fig==='F'?pick(['pleat','skirt','wrap','shorts']):'shorts';P.b=doom?'#1B2330':c4;P.b2=c2;
+   P.shk='run';P.shb=SHOE_BRANDS[seed%SHOE_BRANDS.length].id;P.sh='#FFFFFF';P.sh2=c1;P.sh3=c3;P.so='#FFFFFF';
+   if(doom){P.hat='doomhood';P.hatc=c1;P.hatc2=shadeHex(c1,-.35);P.e='doommask';P.ec='#B8C4D4';P.a=['cape','clasp'];P.ac={cape:c1,clasp:c3};}
    else if(sum){P.hat=pick(['visor','cap','bucket','']);P.hatc=c2;P.hatc2=c1;P.e=pick(['shield','shades','']);P.ec=c1;if(br.hatLogo&&P.hat)P.lh=br.hatLogo;}
-   else if(tour){P.hat='visor';P.hatc='#FFFFFF';P.hatc2=c1;P.wb='#FFFFFF';P.g='racket';P.gk='tour';P.gc=c4;P.gc2=c3;P.gr='#FFFFFF';}
+   else if(tour){P.hat='visor';P.hatc='#FFFFFF';P.hatc2=c1;P.wb='#FFFFFF';P.g='racket';P.gk='tour';P.gc=c4;P.gc2=c3;P.gr='#FFFFFF';P.gb=br.gearLogo||'';}
    else{P.hat=pick(['visor','cap','band','']);P.hatc=c1;P.hatc2=c2;if(br.hatLogo&&P.hat)P.lh=br.hatLogo;}
   }
-  notes.push((PAIR_UNI[tt]?'Pair uniform ':'3D cut ')+tt+(P.tp?' + '+P.tp+' print':''));
+  notes.push('3D cut '+tt+(P.tp?' + '+P.tp+' print':'')+' (auto Male/Female fit)');
  }
  if(br.label)notes.push('Sponsored by '+br.label);
- if(S.flat)notes.push('Sampled palette from '+S.flat.name);
+ else notes.push('No logo (clean)');
+ if(S.flat)notes.push('Palette from '+S.flat.name);
  return{patch:P,note:notes.join(' · ')};}
 
 function avpPreviewLook(S){
  const base=JSON.parse(JSON.stringify(LK()));
- base.gn=S.fig;base.bt=S.bt;
+ base.gn=S.fig;base.bw=S.bw;base.bt=S.bw<=25?'slim':S.bw<=65?'medium':'big';
+ base.lg='';base.lb='';base.lh='';
  const v=S.hist[S.cur];
  if(v)Object.assign(base,v.patch);
  return base;}
@@ -14534,38 +14756,38 @@ function avpPreviewLook(S){
 function avpBody(){
  const S=U.avp;if(!S)return'';
  const L=avpPreviewLook(S),{inT,outT}=avpTokEst(S),tot=inT+outT,cost=aiPeso(aiCost(inT,outT)),over=aiUsed()+tot>AIC.cap;
- const v=S.hist[S.cur],isR=S.tgt==='racket',isFace=S.tgt==='eye'||S.tgt==='hair';
- const stage=isR?live('gear',{p:L},'avp3d'):live('dress',{p:L,f:isFace?'face':'body',pair:S.pair&&!isFace,back:S.back,bg:colOf(S.col).bg},'avp3d');
- const br=avpBrandInfo(S);
+ const v=S.hist[S.cur],isR=S.tgt==='racket',isFace=S.tgt==='eye'||S.tgt==='hair',isShoe=S.tgt==='shoe';
+ const stage=isR?live('gear',{p:L},'avp3d'):live('dress',{p:L,f:isFace?'face':isShoe?'feet':'body',back:S.back,bg:colOf(S.col).bg},'avp3d');
+ const fem=S.fig==='F';
  return `<div class="avp-grid">
   <div class="avp-left">
    <div class="avp-stage">
     ${stage}
     <div class="avp-toptag">
-     <span class="avp-badge">${v?`Draft #${S.cur+1} of ${S.hist.length}`:'Live 3D preview'}</span>
+     <span class="avp-badge">${v?`Draft #${S.cur+1} of ${S.hist.length}`:'Admin 3D preview'}</span>
      <span class="avp-badge ${S.ok?'ok':'lk'}">${S.ok?'PIN unlocked':'PIN locked'}</span>
     </div>
-    ${isR?'':`<div class="avp-flip">${pad('flip','avpBack',S.back?'Front':'Back','s'+(S.back?' on':''))}</div>`}
+    ${isR?'':`<div class="avp-flip">${pad('arrow-clockwise','avpBack',S.back?'Front':'Back','s'+(S.back?' on':''))}</div>`}
    </div>
    ${isR?'':`<div class="avp-ctrl">
-    <div class="avp-seg">${[['F','Female'],['M','Male'],['P','Pair']].map(([k,n])=>`<button class="${(k==='P'?S.pair:!S.pair&&S.fig===k)?'on':''}" data-do="avpFig:${k}">${n}</button>`).join('')}</div>
-    <div class="avp-seg">${[['slim','Slim'],['medium','Med'],['big','Big']].map(([k,n])=>`<button class="${S.bt===k?'on':''}" data-do="avpBt:${k}">${n}</button>`).join('')}</div>
+    <div class="avp-seg">${[['F','Female'],['M','Male']].map(([k,n])=>`<button class="${S.fig===k?'on':''}" data-do="avpFig:${k}">${n}</button>`).join('')}</div>
+    <div class="avp-seg">${[[12,fem?'Curvy':'Lean'],[48,'Balanced'],[92,'Full']].map(([k,n])=>`<button class="${S.bw===k?'on':''}" data-do="avpBw:${k}">${n}</button>`).join('')}</div>
    </div>`}
    ${S.hist.length?`<div class="avp-hist"><small class="mut" style="font-weight:800">Versions:</small>${S.hist.map((h,i)=>`<button class="avp-ver ${i===S.cur?'on':''}" data-do="avpVer:${i}">#${i+1}</button>`).join('')}</div>`:''}
-   <div class="avp-note"><b>${v?`Variant #${S.cur+1} (${v.real?'AI generated':'Local 3D preview'})`:'Ready to generate'}</b>${esc(v?v.note:'Upload a flat layout or pick a sample flat, describe the gear, unlock with the 4-digit PIN, and click Generate until you like the 3D result.')}</div>
+   <div class="avp-note"><b>${v?`Variant #${S.cur+1} (${v.real?'AI generated':'Local 3D preview'})`:'Admin Avatar Creator'}</b>${esc(v?v.note:'Upload a flat layout or reference photo, describe the item, unlock with the 4-digit Admin PIN, and generate until it looks right. Switch Female/Male above to check both cuts.')}</div>
    ${v?`<div class="avp-sec">
     <div class="avp-sec-h"><span>Accept & save this 3D design</span></div>
+    ${inp(S.name,'avpIn:name',{ph:'Item name (18 chars)',a:'maxlength="18" autocomplete="off"'})}
     <div class="avp-save">
-     ${inp(S.name,'avpIn:name',{ph:'Item name (18 chars)',a:'maxlength="18" autocomplete="off"'})}
      ${sel(S.col,COLLS.map(c=>[c.id,c.n]),'avpIn:col',{l:'Collection'})}
-     ${btn('Save to drop','avpSave','go s',{i:'check'})}
+     ${btn('Publish','avpSave','go s',{i:'check'})}
     </div>
-    <div class="row wrap" style="gap:8px">${btn('Accept & wear now','avpWear','go w',{i:'hangeri'})}</div>
+    <div class="row wrap" style="gap:8px">${btn('Open in item editor','avpToEd','sun w',{i:'pencil-simple'})}</div>
    </div>`:''}
   </div>
   <div class="avp-right">
    <div class="avp-sec">
-    <div class="avp-sec-h"><span>1. What to create</span><small class="mut">3D component</small></div>
+    <div class="avp-sec-h"><span>1. Component to create</span><small class="mut">Admin only</small></div>
     <div class="avp-chips">${AVP_TGTS.map(([k,n])=>`<button class="avp-chip ${S.tgt===k?'on':''}" data-do="avpTgt:${k}">${n}</button>`).join('')}</div>
    </div>
    <div class="avp-sec">
@@ -14577,13 +14799,13 @@ function avpBody(){
        <label class="btn s">${ic('cam',20)} Upload flat<input type="file" accept="image/*" hidden data-in="avpFile"></label>
       </div>
       <div class="avp-samps">${AVP_SAMPS.map(s=>`<button class="avp-chip ${S.flat?.name===s.n?'on':''}" data-do="avpSamp:${s.id}">${s.n}</button>`).join('')}</div>
-      ${S.flat?`<div class="avp-pal"><small class="mut" style="font-weight:800">Extracted colors:</small>${S.flat.pal.map(c=>`<i class="avp-sw" style="background:${c}" title="${c}"></i>`).join('')}</div>`:`<small class="mut">Upload a flat jersey sketch, eyewear photo, or try a sample flat above.</small>`}
+      ${S.flat?`<div class="avp-pal"><small class="mut" style="font-weight:800">Extracted colors:</small>${S.flat.pal.map(c=>`<i class="avp-sw" style="background:${c}" title="${c}"></i>`).join('')}</div>`:`<small class="mut">Upload a flat jersey sketch, shoe photo, eyewear reference, or try a sample flat above.</small>`}
      </div>
     </div>
    </div>
    <div class="avp-sec">
     <div class="avp-sec-h"><span>3. Describe what you want</span></div>
-    <textarea class="inp" rows="2" data-in="avpIn:prompt" placeholder="Example: Summer 2026 coral wave pair uniform with breathable skort and sponsor badge...">${esc(S.prompt)}</textarea>
+    <textarea class="inp" rows="2" data-in="avpIn:prompt" placeholder="Example: Doctor Iron dark emerald hooded armor set with steel mask and gold clasps...">${esc(S.prompt)}</textarea>
     <div class="avp-chips">${AVP_PRESETS.map((p,i)=>`<button class="avp-chip" data-do="avpPre:${i}">${p[0]}</button>`).join('')}</div>
    </div>
    <div class="avp-sec">
@@ -14596,7 +14818,7 @@ function avpBody(){
         ${inp(S.spName,'avpIn:spName',{ph:'Sponsor brand name',a:'maxlength="16" autocomplete="off"'})}
         <label class="btn s">${ic('cam',20)} ${S.spLogo?'Replace logo':'Upload PNG / JPG logo'}<input type="file" accept="image/*" hidden data-in="avpSpFile"></label>
        </div>
-      </div>`}`:`<small class="mut">Turn on to base colors and chest/cap/racket branding on a Tara G! sponsor or uploaded logo.</small>`}
+      </div>`}`:`<small class="mut">Off by default — no logo is stamped on the avatar unless you turn Sponsored on.</small>`}
    </div>
    <div class="avp-pinbox ${S.ok?'ok':''}">
     <div class="avp-meta"><span>${ic('lock',22)} <b>4-digit Admin PIN gate</b> (AI tokens)</span><span>~${aiN(tot)} tokens · ${cost}</span></div>
@@ -14620,22 +14842,26 @@ async function avpReadImg(file){
 
 Object.assign(A,{
  avStudio(arg){
-  const opts={};if(arg&&COLLS.some(c=>c.id===arg))opts.col=arg;else if(arg)opts.tgt=arg;
+  if(!PL(ME)?.roles?.includes('owner'))return toast('Admin only — open in HQ → Avatar items or AI use','bad','lock');
+  const opts={fromEd:arg==='ed'};
+  if(arg==='ed'&&U.itd){opts.col=U.itd.col;const kmap={set:'set',shirt:'top',racket:'racket',paddle:'racket',hair:'hair'};if(kmap[U.itd.kind])opts.tgt=kmap[U.itd.kind];}
+  else if(arg&&COLLS.some(c=>c.id===arg))opts.col=arg;
+  else if(arg&&arg!=='ed')opts.tgt=arg;
   avpInit(opts);A._dlg=avpBody;
-  dlg({title:'AI Flat-Layout 3D Studio',icon:'sparkle',size:'avp-dlg',body:avpBody(),onClose:()=>{A._dlg=null;if(U.avp){U.avp.ok=false;U.avp.pin='';U.avp.err='';}}});},
- avpTgt(k){if(!U.avp)return;U.avp.tgt=k;if(k==='pair')U.avp.pair=true;sfx('tap');upd();},
- avpFig(k){if(!U.avp)return;if(k==='P'){U.avp.pair=true;}else{U.avp.pair=false;U.avp.fig=k;}sfx('tap');upd();},
- avpBt(k){if(!U.avp)return;U.avp.bt=k;sfx('tap');upd();},
+  dlg({title:'Admin AI 3D Avatar Studio',icon:'sparkle',size:'avp-dlg',body:avpBody(),onClose:()=>{A._dlg=null;if(U.avp){U.avp.ok=false;U.avp.pin='';U.avp.err='';}}});},
+ avpTgt(k){if(!U.avp)return;U.avp.tgt=k;sfx('tap');upd();},
+ avpFig(k){if(!U.avp)return;U.avp.fig=k==='F'?'F':'M';sfx('tap');upd();},
+ avpBw(k){if(!U.avp)return;U.avp.bw=+k;sfx('tap');upd();},
  avpBack(){if(!U.avp)return;U.avp.back=!U.avp.back;sfx('tap');upd();},
  avpVer(i){if(!U.avp)return;U.avp.cur=+i;sfx('tap');upd();},
  avpIn(v,k){if(!U.avp)return;if(k==='pin'){U.avp.pin=String(v||'').replace(/\D/g,'').slice(0,4);const e=$('#avpPin');if(e&&e.value!==U.avp.pin)e.value=U.avp.pin;U.avp.err='';return;}
   U.avp[k]=v;if(k==='col')upd();},
- avpPre(i){const p=AVP_PRESETS[+i];if(!p||!U.avp)return;U.avp.prompt=p[1];U.avp.tgt=p[2];U.avp.col=p[3];if(p[2]==='pair')U.avp.pair=true;if(!U.avp.name)U.avp.name=p[0].slice(0,18);sfx('tap');upd();},
- avpSamp(id){const s=AVP_SAMPS.find(z=>z.id===id);if(!s||!U.avp)return;U.avp.flat=avpMakeSample(s);U.avp.tgt=s.tgt;U.avp.col=s.col;if(s.tgt==='pair')U.avp.pair=true;if(!U.avp.prompt)U.avp.prompt=s.prompt;if(!U.avp.name)U.avp.name=s.n.slice(0,18);sfx('ok');upd();},
+ avpPre(i){const p=AVP_PRESETS[+i];if(!p||!U.avp)return;U.avp.prompt=p[1];U.avp.tgt=p[2];U.avp.col=p[3];if(!U.avp.name)U.avp.name=p[0].slice(0,18);sfx('tap');upd();},
+ avpSamp(id){const s=AVP_SAMPS.find(z=>z.id===id);if(!s||!U.avp)return;U.avp.flat=avpMakeSample(s);U.avp.tgt=s.tgt;U.avp.col=s.col;if(!U.avp.prompt)U.avp.prompt=s.prompt;if(!U.avp.name)U.avp.name=s.n.slice(0,18);sfx('ok');upd();},
  avpFlatClr(){if(!U.avp)return;U.avp.flat=null;sfx('tap');upd();},
  async avpFile(v,el){const f=el?.files?.[0];if(el)el.value='';if(!f||!U.avp)return;if(!/^image\//.test(f.type))return toast('Pick an image file','bad');
-  try{const{im,src}=await avpReadImg(f);const pal=avpPalette(im),lid=avpRegisterLogo('fl',im,f.name);
-   U.avp.flat={name:f.name.replace(/\.[^.]+$/,'').slice(0,20),w:im.width,h:im.height,src,pal,lid};
+  try{const{im,src}=await avpReadImg(f);const pal=avpPalette(im);
+   U.avp.flat={name:f.name.replace(/\.[^.]+$/,'').slice(0,20),w:im.width,h:im.height,src,pal};
    if(!U.avp.name)U.avp.name=U.avp.flat.name.slice(0,18);sfx('ok');toast('Flat layout loaded & colors extracted','ok','brush');upd();}
   catch(e){toast('Could not read that image','bad');}},
  avpSpTgl(){if(!U.avp)return;U.avp.spOn=!U.avp.spOn;sfx('tap');upd();},
@@ -14652,37 +14878,39 @@ Object.assign(A,{
   S.ok=true;S.err='';sfx('ok');toast('AI 3D Studio unlocked','ok','sparkle');upd();},
  avpLock(){if(!U.avp)return;U.avp.ok=false;U.avp.pin='';U.avp.err='';sfx('tap');upd();},
  async avpGen(){const S=U.avp;if(!S||S.busy)return;
+  if(!PL(ME)?.roles?.includes('owner'))return toast('Admin only','bad','lock');
   if(!S.ok){S.err='Unlock with the 4-digit Admin PIN first.';sfx('bad');upd();return;}
   const{inT,outT}=avpTokEst(S);if(aiUsed()+inT+outT>AIC.cap)return toast('Over monthly token cap','bad','warn');
   S.busy=true;upd();const seed=S.hist.length+1;let res=null,isReal=false;
   try{const ai=await aiReal();
    if(ai&&typeof ai.ask==='function'){
-    const br=avpBrandInfo(S),q=`Return ONLY a JSON object with Tara G! 3D avatar look keys for target="${S.tgt}", description="${S.prompt||'sportswear'}", palette=${JSON.stringify(S.flat?.pal||[])}, sponsor="${br.label}". Valid keys: tt,tp,t,t2,t3,bk,b,b2,hat,hatc,hatc2,e,ec,h,hc,hc2,hc3,g,gk,gc,gc2,gr,s1,s2,dp,sh,sh2,sh3.`;
+    const br=avpBrandInfo(S),q=`Return ONLY a JSON object with Tara G! 3D avatar look keys for target="${S.tgt}", description="${S.prompt||'sportswear'}", palette=${JSON.stringify(S.flat?.pal||[])}, sponsor="${br.label}". Valid keys: tt,tp,t,t2,t3,bk,b,b2,hat,hatc,hatc2,e,ec,h,hc,hc2,hc3,g,gk,gc,gc2,gr,s1,s2,dp,shk,shb,sh,sh2,sh3.`;
     const raw=await ai.ask(q);const obj=aiJSON(raw);const base=avpSynth(S,seed);
     res={patch:{...base.patch,...obj},note:'AI generated · '+(S.prompt||S.tgt)};isReal=true;}}catch(e){res=null;}
-  if(!res){await new Promise(r=>setTimeout(r,380));res=avpSynth(S,seed);}
+  if(!res){await new Promise(r=>setTimeout(r,340));res=avpSynth(S,seed);}
   if(!U.avp)return;
   S.busy=false;
   S.hist.push({id:nid('v'),seed,patch:res.patch,note:res.note,real:isReal,inTok:isReal?inT:0,outTok:isReal?outT:0});
   S.cur=S.hist.length-1;
-  if(!S.name)S.name=((S.spOn&&avpBrandInfo(S).label?avpBrandInfo(S).label.split(' ')[0]+' ':'')+(S.tgt==='pair'?'Pair Kit':S.tgt==='eye'?'Pro Shade':S.tgt==='hair'?'Sculpt Hair':S.tgt==='racket'?'Pro Frame':'Custom Set')+' '+seed).slice(0,18);
+  if(!S.name)S.name=((S.spOn&&avpBrandInfo(S).label?avpBrandInfo(S).label.split(' ')[0]+' ':'')+(S.tgt==='shoe'?'Pro Shoe':S.tgt==='eye'?'Pro Shade':S.tgt==='hair'?'Sculpt Hair':S.tgt==='racket'?'Pro Frame':'Custom Set')+' '+seed).slice(0,18);
   AIL.unshift({id:nid('a'),k:'avatar',t:AIK.avatar[0],s:`${S.tgt}: ${(S.prompt||S.flat?.name||'3D draft').slice(0,36)}`,by:ME,d:0,in:isReal?inT:0,out:isReal?outT:0,st:isReal?'ok':'sample'});
   log('AI',isReal?'Generated 3D avatar component':'Generated 3D studio preview',`${S.tgt} #${seed}`);
   sfx('win');upd();},
- avpWear(){const S=U.avp,v=S?.hist?.[S.cur];if(!v)return;
-  const patch={...v.patch,gn:S.fig,bt:S.bt};
-  wSet(patch,{pop:'star'});if(S.pair)U.lkPair=true;
-  closeDlg(true);toast('3D design worn on your avatar!','ok','hangeri');},
+ avpToEd(){const S=U.avp,v=S?.hist?.[S.cur];if(!v)return;
+  const br=avpBrandInfo(S),kmap={set:'set',top:'shirt',racket:v.patch.g==='paddle'?'paddle':'racket',hair:'hair'};
+  const X=U.itd||itNewDraft();
+  X.kind=kmap[S.tgt]||'set';X.n=(S.name||X.n||'Custom 3D').trim().slice(0,18);X.col=S.col||X.col;X.by=br.by||'';
+  X.look={...itDef(X.kind),...JSON.parse(JSON.stringify(v.patch))};X.step=2;X.part=itParts(X)[0]?.[0]||'hat';X.who=S.fig==='F'?'ana':'migs';
+  U.itd=X;closeDlg(true);toast('Loaded into item editor!','ok','sparkle');go(X.id?'hq-looks-'+X.id:'hq-looks-new');},
  avpSave(){const S=U.avp,v=S?.hist?.[S.cur];if(!v)return;
   const nm=(S.name||'Custom 3D').trim().slice(0,18),br=avpBrandInfo(S);
-  const cat=S.tgt==='racket'?'gear':S.tgt==='hair'?'hair':S.tgt==='top'?'shirt':'sets';
-  const d={id:nid('c'),n:nm,by:br.by,col:S.col||'summer26',cat,look:JSON.parse(JSON.stringify(v.patch)),how:['free'],from:0,to:120,max:0,got:1,st:'live'};
+  const cat=S.tgt==='racket'?'gear':S.tgt==='hair'?'hair':S.tgt==='top'?'wear':'sets';
+  const d={id:nid('c'),n:nm,by:br.by,col:S.col||COLLS[0]?.id||'doom26',cat,look:JSON.parse(JSON.stringify(v.patch)),how:['free'],from:0,to:120,max:0,got:0,mo:0,at:Date.now(),st:'live'};
   DROPS.unshift(d);
-  wSet({...v.patch,gn:S.fig,bt:S.bt},{pop:'star'});
-  log('Avatar items','Saved AI 3D item '+nm,`Collection ${colOf(d.col).n}`);
+  log('Avatar items','Published AI 3D item '+nm,`Collection ${colOf(d.col).n}`);
   closeDlg(true);confetti(900);
-  toast(`${nm} added to ${colOf(d.col).n}!`,'ok','sparkle');
-  if(R.p==='me-look'){U.lkC='sets';U.lkS.sets=d.col;upd();}else upd();}});
+  toast(`${nm} published to ${colOf(d.col).n}!`,'ok','sparkle');
+  if(R.p==='hq-looks'){U.itf={tab:'live',by:'all',k:'all',col:d.col};U.itpg=0;go('hq-looks');}else upd();}});
 
 /* ---------- kit.js ---------- */
 /* ===== Design kit: the parts of this look, on one page ===== */
