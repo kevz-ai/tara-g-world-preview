@@ -4,7 +4,7 @@ A preview of the new Tara G! design: website, player account, host tools, queue,
 
 - **Demo data only.** All players, games, payments and partners are made up. Nothing is sent to a server.
 - It is about 15 MB, so the first load can take a moment.
-- Version: v177, 2027-01-01.
+- Version: v180, 2027-01-01.
 
 © Tara G! All rights reserved. Please do not copy or reuse the design.
 
